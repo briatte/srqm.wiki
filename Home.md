@@ -24,7 +24,9 @@ See also: [Jens Hainmueller](http://www.mit.edu/~jhainm/courses.htm), [Cosma Sha
 * [Princeton University Stata Guide](http://www.princeton.edu/wwac/academic-review/stata/)
 * [Princeton University Stata Online Help](http://dss.princeton.edu/online_help/stats_packages/stata/)
 
-### [Handbooks](http://www.stata.com/bookstore/statabooks.html)
+### Handbooks
+
+Mostly from [Stata Press](http://www.stata.com/bookstore/statabooks.html):
 
 * Michael N. Mitchell, *[Data Management Using Stata](http://books.google.com/books?id=YXopAQAAMAAJ)* (Stata Press, 2010)
 * J. Scott Long, *[The Workflow of Data Analysis Using Stata](http://books.google.com/books?id=jU1bPgAACAAJ)* (Stata Press, 2009)
@@ -34,9 +36,7 @@ See also: [Jens Hainmueller](http://www.mit.edu/~jhainm/courses.htm), [Cosma Sha
 
 ### Tutorials
 
-- [Biostatistics and Epidemiology Using Stata: A Course Manual](http://www.ccts.utah.edu/biostats/?pageId=5385)
-- [SRQM Readings](http://f.briatte.org/teaching/quanti/#docs)
-- [Stata Guide](http://f.briatte.org/teaching/quanti/guide.pdf)
+See the [SRQM Readings](http://f.briatte.org/teaching/quanti/#docs) and our take, the [Stata Guide](http://f.briatte.org/teaching/quanti/guide.pdf).
 
 # Stats
 
@@ -50,6 +50,11 @@ See also: [Jens Hainmueller](http://www.mit.edu/~jhainm/courses.htm), [Cosma Sha
 * Hadley Wickham
 
 See also: Cosma Shalizi, Stuart Soroka.
+
+### Courses
+
+* John McGready, [Statistical Reasoning In Public Health](http://www.biostat.jhsph.edu/~jmcgread/teaching.html)
+* [Biostatistics and Epidemiology Using Stata: A Course Manual](http://www.ccts.utah.edu/biostats/?pageId=5385)
 
 # Visualization
 
