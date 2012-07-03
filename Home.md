@@ -2,10 +2,17 @@ Welcome to the SRQM wiki! The [course webpage](http://f.briatte.org/teaching/qua
 
 # Math
 
+### Prefreshers
+
 * [Math Prefresher for Political Scientists](http://gking.harvard.edu/classes/math-prefresher-political-scientists) (Harvard University, 2011)
 * [Math Refresher Course](http://www.columbia.edu/~is375/Math.htm) (Columbia University Department of Political Science, 2007)
-* [Mathematics for Political Science](http://imai.princeton.edu/teaching/math.html) (Princeton, 2005)
+
+### Courses
+
+* Kosuke Imai, [Mathematics for Political Science](http://imai.princeton.edu/teaching/math.html) (Princeton, 2005)
 * [Quantitative Research in Political Science and Public Policy](http://ocw.mit.edu/courses/political-science/17-872-quantitative-research-in-political-science-and-public-policy-spring-2004/index.htm) (MIT, 2004)
+
+See also: [Jens Hainmueller](http://www.mit.edu/~jhainm/courses.htm), [Cosma Shalizi](http://cscs.umich.edu/~crshalizi/teaching/).
 
 # Software
 
@@ -27,7 +34,22 @@ Welcome to the SRQM wiki! The [course webpage](http://f.briatte.org/teaching/qua
 
 ### Tutorials
 
-See the [SRQM Readings](http://f.briatte.org/teaching/quanti/#docs) for tutorials. Our own take is the [Stata Guide](http://f.briatte.org/teaching/quanti/guide.pdf), which we tailored for the course.
+- [Biostatistics and Epidemiology Using Stata: A Course Manual](http://www.ccts.utah.edu/biostats/?pageId=5385)
+- [SRQM Readings](http://f.briatte.org/teaching/quanti/#docs)
+- [Stata Guide](http://f.briatte.org/teaching/quanti/guide.pdf)
+
+# Stats
+
+* Christopher Adolph
+* Kenneth Benoit
+* Simon Jackman and Bruce Western
+* Mark Lunt
+* Quantitative Methods (MIT, 2006/2009)
+* Rebecca Nugent
+* Gabriel Rossman
+* Hadley Wickham
+
+See also: Cosma Shalizi, Stuart Soroka.
 
 # Visualization
 
@@ -35,6 +57,11 @@ See the [SRQM Readings](http://f.briatte.org/teaching/quanti/#docs) for tutorial
 * [Robert Kosara](http://eagereyes.org/)
 * [Edward Tufte](http://www.edwardtufte.com/tufte/), *[The Visual Display of Quantitative Information](http://www.edwardtufte.com/tufte/books_vdqi)*
 * [Nathan Yau](http://flowingdata.com/), *[Visualize This](http://book.flowingdata.com/)*
+
+### Courses
+
+* Christopher Adolph, [Visualizing Data](http://faculty.washington.edu/cadolph/index.php?page=22) (University of Washington, 2012)
+* Hadley Wickham, [Data visualisation](http://had.co.nz/stat645/) (2011)
 
 ## Tools
 
