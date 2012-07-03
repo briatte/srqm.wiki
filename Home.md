@@ -4,6 +4,7 @@ Welcome to the SRQM wiki! The [course webpage](http://f.briatte.org/teaching/qua
 
 ### Prefreshers
 
+* [Math Camp](http://www.csss.washington.edu/MathCamp/Lectures/) (University of Washington, 2011)
 * [Math Prefresher for Political Scientists](http://gking.harvard.edu/classes/math-prefresher-political-scientists) (Harvard University, 2011)
 * [Math Refresher Course](http://www.columbia.edu/~is375/Math.htm) (Columbia University Department of Political Science, 2007)
 
@@ -44,7 +45,7 @@ See the [SRQM Readings](http://f.briatte.org/teaching/quanti/#docs) and our take
 
 ## R
 
-* RStudio
+* [RStudio](http://rstudio.org/)
 * [iramuteq](http://www.iramuteq.org/) (text analysis)
 
 ## Google
