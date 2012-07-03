@@ -1,4 +1,4 @@
-Welcome to the srqm wiki!
+Welcome to the SRQM wiki! The [course webpage](http://f.briatte.org/teaching/quanti/) features only a few selected links for students. This wiki lists additional resources that also cover topics like mathematics for the social sciences and visualization. More links are available from my [pinboard account](http://pinboard.in/u:phnk/) if you want to dig deeper.
 
 # Math
 
@@ -7,3 +7,13 @@ Welcome to the srqm wiki!
 * [Mathematics for Political Science](http://imai.princeton.edu/teaching/math.html) (Princeton, 2005)
 * [Quantitative Research in Political Science and Public Policy](http://ocw.mit.edu/courses/political-science/17-872-quantitative-research-in-political-science-and-public-policy-spring-2004/index.htm) (MIT, 2004)
 
+# Visualization
+
+* Robert Kosara, [Eager Eyes](http://eagereyes.org/)
+* Edward Tufte
+* Nathan Yau
+
+## Tools
+
+* [Visual.ly](http://create.visual.ly/) (infographics)
+* [Venngage](http://venngage.com/) (factsheets)
