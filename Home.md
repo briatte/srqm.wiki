@@ -14,6 +14,10 @@ Welcome to the SRQM wiki! The [course webpage](http://f.briatte.org/teaching/qua
 
 See also: [Jens Hainmueller](http://www.mit.edu/~jhainm/courses.htm), [Cosma Shalizi](http://cscs.umich.edu/~crshalizi/teaching/).
 
+### Tools
+
+* Wolfram Alpha
+
 # Software
 
 ## Stata
@@ -38,6 +42,17 @@ Mostly from [Stata Press](http://www.stata.com/bookstore/statabooks.html):
 
 See the [SRQM Readings](http://f.briatte.org/teaching/quanti/#docs) and our take, the [Stata Guide](http://f.briatte.org/teaching/quanti/guide.pdf).
 
+## R
+
+* RStudio
+* [iramuteq](http://www.iramuteq.org/) (text analysis)
+
+## Google
+
+* Fusion Tables
+* Public Data Explorer
+* Google Refine
+
 # Stats
 
 * Christopher Adolph
@@ -51,7 +66,7 @@ See the [SRQM Readings](http://f.briatte.org/teaching/quanti/#docs) and our take
 
 See also: Cosma Shalizi, Stuart Soroka.
 
-### Courses
+### Biostatistics
 
 * John McGready, [Statistical Reasoning In Public Health](http://www.biostat.jhsph.edu/~jmcgread/teaching.html)
 * [Biostatistics and Epidemiology Using Stata: A Course Manual](http://www.ccts.utah.edu/biostats/?pageId=5385)
@@ -70,5 +85,9 @@ See also: Cosma Shalizi, Stuart Soroka.
 
 ## Tools
 
+* [Gapminder Desktop](http://www.gapminder.org/desktop/) (development)
+* [Gephi](http://gephi.org/) (networks)
+* [GraphViz](http://www.graphviz.org/) (diagram syntax)
+* [TileMill](http://mapbox.com/tilemill/) (map cosmetics)
 * [Visual.ly](http://create.visual.ly/) (infographics)
 * [Venngage](http://venngage.com/) (factsheets)
