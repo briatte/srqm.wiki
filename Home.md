@@ -33,6 +33,7 @@ See also: [Jens Hainmueller](http://www.mit.edu/~jhainm/courses.htm), [Cosma Sha
 
 Mostly from [Stata Press](http://www.stata.com/bookstore/statabooks.html):
 
+* Michael N. Mitchell, *[Interpreting and Visualizing Regression Models Using Stata](http://books.google.fr/books?id=PamfuAAACAAJ)* (Stata Press, 2012)
 * Michael N. Mitchell, *[Data Management Using Stata](http://books.google.com/books?id=YXopAQAAMAAJ)* (Stata Press, 2010)
 * J. Scott Long, *[The Workflow of Data Analysis Using Stata](http://books.google.com/books?id=jU1bPgAACAAJ)* (Stata Press, 2009)
 * Alan Acock, *[A Gentle Introduction to Stata](http://books.google.com/books?id=YZIQO0acuWwC)* (Stata Press, 2008)
