@@ -1,5 +1,0 @@
-# Links
-
-* one
-* two
-* three
