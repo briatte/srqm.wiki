@@ -9,11 +9,12 @@ Welcome to the SRQM wiki!
 * [[Statistics]]
 * [[Visualization]]
 
-## [Stata](http://www.stata.com/bookstore/statabooks.html) handbooks
+## Stata books
 
-* Michael N. Mitchell, *[Interpreting and Visualizing Regression Models Using Stata](http://books.google.fr/books?id=PamfuAAACAAJ)* (Stata Press, 2012)
-* Michael N. Mitchell, *[Data Management Using Stata](http://books.google.com/books?id=YXopAQAAMAAJ)* (Stata Press, 2010)
-* J. Scott Long, *[The Workflow of Data Analysis Using Stata](http://books.google.com/books?id=jU1bPgAACAAJ)* (Stata Press, 2009)
-* Alan Acock, *[A Gentle Introduction to Stata](http://books.google.com/books?id=YZIQO0acuWwC)* (Stata Press, 2008)
-* Ulrich Kohler and Frauke Kreuter, *[Data Analysis Using Stata](http://books.google.com/books?id=4rrsRqUSls8C)* (Stata Press, 2005)
-* Michael N. Mitchell, *[A Visual Guide to Stata Graphics](http://books.google.com/books?id=D0aYj9TDjdEC)* (Stata Press, 2004)
+* Michael N. Mitchell, *[Interpreting and Visualizing Regression Models Using Stata](http://www.stata.com/bookstore/interpreting-visualizing-regression-models/)* (2012)
+* Michael N. Mitchell, *[Data Management Using Stata](http://www.stata.com/bookstore/data-management-using-stata/index.html)* (2010)
+* J. Scott Long, *[The Workflow of Data Analysis Using Stata](http://www.stata.com/bookstore/workflow-data-analysis-stata/index.html)* (2009)
+* Alan Acock, *[A Gentle Introduction to Stata](http://www.stata.com/bookstore/gentle-introduction-to-stata/index.html)* (3rd ed. 2012)
+* Ulrich Kohler and Frauke Kreuter, *[Data Analysis Using Stata](http://stata.com/bookstore/data-analysis-using-stata/)* (3rd ed. 2012)
+* Michael N. Mitchell, *[A Visual Guide to Stata Graphics](http://www.stata.com/bookstore/visual-guide-to-stata-graphics/index.html)* (3rd ed. 2012)
+
