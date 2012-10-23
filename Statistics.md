@@ -1,4 +1,3 @@
-
 * Christopher Adolph
 * Kenneth Benoit
 * Simon Jackman and Bruce Western
@@ -11,4 +10,4 @@
 
 * Mark Lunt
 * John McGready, [Statistical Reasoning In Public Health](http://www.biostat.jhsph.edu/~jmcgread/teaching.html)
-* [Biostatistics and Epidemiology Using Stata: A Course Manual](http://www.ccts.utah.edu/biostats/?pageId=5385)
+* Gregory Stoddard, [Biostatistics and Epidemiology Using Stata: A Course Manual](http://www.ccts.utah.edu/biostats/?pageId=5385)
