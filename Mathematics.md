@@ -1,4 +1,4 @@
-Some useful mathematics teaching resources for the social sciences.
+Some useful math teaching resources for the social sciences.
 
 ## Prefreshers
 
