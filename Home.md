@@ -5,9 +5,9 @@ Welcome to the SRQM wiki!
 
 ## Additional topics
 
-* [Mathematics][Math]
-* [Statistics][Stats]
-* [Visualization][Viz]
+* [[Mathematics]]
+* [[Statistics]]
+* [[Visualization]]
 
 ## [Stata](http://www.stata.com/bookstore/statabooks.html) handbooks
 
