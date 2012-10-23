@@ -13,6 +13,8 @@ The following books are published by [Stata Press](http://www.stata.com/bookstor
 
 ## Extended topics
 
+The following pages document teaching topics that are part of the methodological toolbox used in the course.
+
 * [Mathematics](math)
 * [Statistics](stats)
 * [Visualization](viz)
@@ -29,23 +31,3 @@ The following books are published by [Stata Press](http://www.stata.com/bookstor
 * Google Refine
 
 
-# Visualization
-
-* [Kaiser Fung](http://junkcharts.typepad.com/), *[Numbers Rule Your World](http://junkcharts.typepad.com/numbersruleyourworld/)*
-* [Robert Kosara](http://eagereyes.org/)
-* [Edward Tufte](http://www.edwardtufte.com/tufte/), *[The Visual Display of Quantitative Information](http://www.edwardtufte.com/tufte/books_vdqi)*
-* [Nathan Yau](http://flowingdata.com/), *[Visualize This](http://book.flowingdata.com/)*
-
-### Courses
-
-* Christopher Adolph, [Visualizing Data](http://faculty.washington.edu/cadolph/index.php?page=22) (University of Washington, 2012)
-* Hadley Wickham, [Data visualisation](http://had.co.nz/stat645/) (2011)
-
-## Tools
-
-* [Gapminder Desktop](http://www.gapminder.org/desktop/) (development)
-* [Gephi](http://gephi.org/) (networks)
-* [GraphViz](http://www.graphviz.org/) (diagram syntax)
-* [TileMill](http://mapbox.com/tilemill/) (map cosmetics)
-* [Visual.ly](http://create.visual.ly/) (infographics)
-* [Venngage](http://venngage.com/) (factsheets)
