@@ -7,10 +7,10 @@ Links on data visualization.
 * [Edward Tufte](http://www.edwardtufte.com/tufte/), *[The Visual Display of Quantitative Information](http://www.edwardtufte.com/tufte/books_vdqi)*
 * [Nathan Yau](http://flowingdata.com/), *[Visualize This](http://book.flowingdata.com/)*
 
-## Courses
+## Courses with R
 
-* Christopher Adolph, [Visualizing Data](http://faculty.washington.edu/cadolph/index.php?page=22) (University of Washington, 2012)
-* Hadley Wickham, [Data visualisation](http://had.co.nz/stat645/) (2011)
+* Christopher Adolph, [Visualizing Data](http://faculty.washington.edu/cadolph/index.php?page=22)
+* Hadley Wickham, [Data visualisation](http://had.co.nz/stat645/)
 
 ## Websites
 
