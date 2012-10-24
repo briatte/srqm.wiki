@@ -1,13 +1,23 @@
-* Christopher Adolph
+> It’s good to have both [R and Stata] at your disposal. ([Andrew Gelman, 2010](http://andrewgelman.com/2010/06/both_r_and_stat/))
+
+## Courses using R
+
+* Christopher Adolph, [Visualizing Data](http://faculty.washington.edu/cadolph/index.php?page=22)
 * Kenneth Benoit
-* Simon Jackman and Bruce Western
-* Gabriel Rossman
-* Cosma Shalizi
-* Stuart Soroka.
-* Hadley Wickham
+* Simon Jackman and Bruce Western, [Quantitative Approaches in the Social Sciences](http://jackman.stanford.edu/classes/SSMART/)
+* Cosma Shalizi, [Statistical Computing](http://www.stat.cmu.edu/~cshalizi/statcomp/)
+* Hadley Wickham, [Data Visualisation](http://had.co.nz/stat645/)
 
-## Biostatistics
+See also [this course](http://had.co.nz/stat480/), which also covers Excel and SAS.
 
-* Mark Lunt
+## Courses using Stata
+
+* Christopher Adolph, [Case-Based Statistics](http://faculty.washington.edu/cadolph/index.php?page=42)
+* Mark Lunt, [Statistical Modelling in Stata](http://personalpages.manchester.ac.uk/staff/mark.lunt/stats/stata.html)
+* Gabriel Rossman, [Distributions and Inferences](http://gabrielr.bol.ucla.edu/soc210a_f09/notes.htm)
+* Stuart Soroka
+
+### Biostatistics using Stata
+
 * John McGready, [Statistical Reasoning In Public Health](http://www.biostat.jhsph.edu/~jmcgread/teaching.html)
 * Gregory Stoddard, [Biostatistics and Epidemiology Using Stata: A Course Manual](http://www.ccts.utah.edu/biostats/?pageId=5385)
