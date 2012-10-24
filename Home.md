@@ -51,3 +51,5 @@ The selection of books below covers a broad range of health and social sciences.
 * *[Stata Journal](http://www.stata-journal.com/)*
 * [Stata questions at StackOverflow](http://stackoverflow.com/questions/tagged/stata)
 * [Stata questions at StackExchange](http://stats.stackexchange.com/questions/tagged/stata)
+
+You qualify for the title of Stata nerd as soon as you have browsed all of these links.
