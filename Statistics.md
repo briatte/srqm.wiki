@@ -3,19 +3,19 @@
 ## Courses using R
 
 * Christopher Adolph, [Visualizing Data](http://faculty.washington.edu/cadolph/index.php?page=22)
-* Kenneth Benoit
+* Kenneth Benoit, [Introduction to Quantitative Research Methods](http://www.kenbenoit.net/teaching/iqrm-msc/)
 * Simon Jackman and Bruce Western, [Quantitative Approaches in the Social Sciences](http://jackman.stanford.edu/classes/SSMART/)
 * Cosma Shalizi, [Statistical Computing](http://www.stat.cmu.edu/~cshalizi/statcomp/)
 * Hadley Wickham, [Data Visualisation](http://had.co.nz/stat645/)
 
-See also [this course](http://had.co.nz/stat480/), which also covers Excel and SAS.
+For a full panorama, see [this course](http://had.co.nz/stat480/), which covers Excel and SAS in addition to R.
 
 ## Courses using Stata
 
 * Christopher Adolph, [Case-Based Statistics](http://faculty.washington.edu/cadolph/index.php?page=42)
 * Mark Lunt, [Statistical Modelling in Stata](http://personalpages.manchester.ac.uk/staff/mark.lunt/stats/stata.html)
 * Gabriel Rossman, [Distributions and Inferences](http://gabrielr.bol.ucla.edu/soc210a_f09/notes.htm)
-* Stuart Soroka
+* Stuart Soroka, [Advanced Statistical Methods](http://www.snsoroka.com/teaching.html)
 
 ### Biostatistics using Stata
 
