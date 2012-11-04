@@ -1,4 +1,4 @@
-Welcome to the SRQM wiki, where I dump everything that is not part of the course material.
+Welcome to the [SRQM](http://f.briatte.org/teaching/quanti/) wiki, where I dump everything that is not part of the course material.
 
 * Course stuff:
   * [webpage](http://f.briatte.org/teaching/quanti/) (links to slides, do-files, datasets)
