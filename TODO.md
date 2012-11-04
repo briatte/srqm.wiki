@@ -1,5 +1,6 @@
 - debug c:\ado\plus writing error 699 (err no)
 - slides: papers on ESS and QOG?
+- redeploy [[srqm]] command
 
 ## Slides
 1. intro
