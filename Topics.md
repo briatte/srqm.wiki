@@ -1,3 +1,5 @@
+The numbers refer to the course do-files from the [Replication](https://github.com/briatte/srqm/tree/master/Replication) folder.
+
 | #   | Topics                  | Data    | Essential commands                                          |
 |:----|:------------------------|---------|:------------------------------------------------------------|
 | 1   | **Stata**               |         | Folder navigation:    `cd`, `ls`, `mkdir`                   |
