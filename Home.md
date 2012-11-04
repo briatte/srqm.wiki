@@ -1,13 +1,18 @@
-Welcome to the SRQM wiki!
+Welcome to the SRQM wiki, where I dump everything that is not part of the course material.
 
-* [Course webpage](http://f.briatte.org/teaching/quanti/)
-* [Course blog](http://srqm.tumblr.com/)
-
-## Additional topics
-
-* [[Mathematics]]
-* [[Statistics]]
-* [[Visualization]]
+* Course stuff:
+  * [webpage](http://f.briatte.org/teaching/quanti/) (links to slides, do-files, datasets)
+  * [blog](http://srqm.tumblr.com/)
+* Documentation for the course utilities stored in the `Programs` folder:
+  * [[burd]] (graph scheme)
+  * [[srqm]] (course setup)
+  * [[stab]] (summary stats)
+  * [[repl]] (student projects)
+* [[Code]] notes
+* Additional readings
+  * [[Mathematics]]
+  * [[Statistics]]
+  * [[Visualization]]
 
 ## Stata books
 
