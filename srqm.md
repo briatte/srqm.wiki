@@ -1,6 +1,6 @@
 A bunch of setup utilities:
 
-    srqm [contents packages settings redirect demo] [, clean update nolog]
+    srqm contents | packages | settings | redirect | demo [, clean update nolog]
 
 ## `srqm contents`
 
@@ -37,9 +37,9 @@ Runs the whole course.
 - If run with `clean`, runs `srqm contents, clean nolog` afterwards.
 - If run with `update`, first runs the typical `profile.do` startup sequence:
 
-    srqm folder
-    srqm packages
-    srqm settings
-    srqm redirect
+    `srqm folder`  
+    `srqm packages`  
+    `srqm settings`  
+    `srqm redirect`  
 
 These utilities hold up the course material together and limits software issues during the course. Students never run them directly but get to learn how to use the `[[stab]]` and `[[repl]]` teaching utilities.
