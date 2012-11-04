@@ -18,7 +18,7 @@ The numbers refer to the course do-files from the [Replication](https://github.c
 |     |                         |         | Normality:            `symplot`, `pnorm`, `qnorm`           |
 | 5a  | **Estimation**          | NHIS    | Confidence intervals: `ci`                                  |
 |     |                         |         | Interactions:         `gr box`, `gr dot`, `spineplot`, `sc` |
-|     |                         |         | Summary statistics:   `[stab](https://github.com/briatte/srqm/wiki/stab)`, `outreg2`                     |
+|     |                         |         | Summary statistics:   `[[stab]]`, `outreg2`                     |
 | 5b  |                         | QOG-SOC | Additional examples with country-level data. |
 | 6   | **Association**         | ESS     | Comparison of means:  `ttest`, `prtest`                     |
 |     |                         |         | Comparison of proportions: `tab, chi2`, `tabchi`, `tabodds` |
