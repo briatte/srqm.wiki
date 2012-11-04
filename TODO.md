@@ -83,3 +83,52 @@ A3:
 - data description (data & methods, 1)		-- finalized
 - results:									-- finalized: multiple regression model
 - discussion:								-- finalized: conclude
+
+* * *
+
+## Content
+
+variables
+=========
+
+measurements: metric (units), ratios (per capita), indexes
+scale: low or high dimensional, meaningful or indicative; source
+
+categorical variables (discrete with finite values; ordinal, interval, nominal): 1234 -- freq, cum freq
+continuous (count if positive integer, ratio): (0)12345.... -- summ, quantiles
+dummies (dichotomous outcome with binary coding): 01 -- mean=freq
+
+recodings
+=========
+
+- recoding missing values, reverse scaling
+- recoding variable type: con to cat, cat to cat, cat to dummy
+- plots
+
+--> s.3: show interactions with gr dot, gr hbar, spineplot
+
+distributions
+=============
+
+- stats: summ and freq
+- dv & ci: normality and transformation
+- plots
+
+--> s.4: show interactions with hist, gr hbox, serrbar
+
+## Goals
+
+Ideally, students will learn how to use the following core commands and their twins (e.g. `keep` and `drop`):
+
+- s.1: introduction
+- s.2: `lookfor`, `d`, `svyset`, `count`, `if`, `drop`
+- s.3: `fre`, `su`, `tab`, `recode`, `replace`
+- s.4: `hist`, `symplot`, `pnorm`, `gladder`, `ln`
+- s.5: [review]; `spineplot`, `ci`, `outreg2`
+- s.6: `ttest`, `prtest`, `chi2 V`, `tabchi`, `tabodds`
+- s.7: `sc`, `corr`, `gr mat`, `mkcorr`
+- s.8: `reg`, `logit`, `predict`, `rvfplot`
+- s.9: [review]; `i.`, `c.`, `#`, `outreg2`
+- s.10: `beta`, `margins`, `marginsplot`
+- s.11: [review]; `vif`, `rvpplot`
+- s.12: `bootstrap`, `cluster`, `D.`
