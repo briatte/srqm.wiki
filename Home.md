@@ -8,8 +8,8 @@ Welcome to the SRQM wiki, where I dump everything that is not part of the course
   * [[srqm]] (course setup)
   * [[stab]] (summary stats)
   * [[repl]] (student projects)
-* [[Code]] notes
-* Additional readings
+* [[Code]] notes (list of topics and essential commands)
+* Additional material
   * [[Mathematics]]
   * [[Statistics]]
   * [[Visualization]]
