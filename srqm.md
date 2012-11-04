@@ -41,3 +41,5 @@ Runs the whole course.
     srqm packages
     srqm settings
     srqm redirect
+
+These utilities hold up the course material together and limits software issues during the course. Students never run them directly but get to learn how to use the [[`stab`]] and [[`repl`]] teaching utilities.
