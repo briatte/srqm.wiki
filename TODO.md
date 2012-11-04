@@ -1,3 +1,29 @@
+- debug c:\ado\plus writing error 699 (err no)
+- slides: papers on ESS and QOG?
+
+## Slides
+1. intro
+  a. gen
+  b. course
+  c. setup
+2. building a data workflow
+  a. stata code
+  b. data
+  c. distributions: su, hist, etc.
+  -- A1
+3. hypothesis testing
+  a. ci
+  b. ttest, prtest
+  c. tab, chi2, tabchi tabodds
+  d. corr
+  -- A2
+4. regression modelling
+  a. linear
+  b. nonlinear
+  c. interactions and margins
+  d. diagnostics and extension
+  -- A3
+
 ## Emails
 
 1. A0 pre: bring laptop and empty USB key
