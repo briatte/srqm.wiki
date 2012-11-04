@@ -30,7 +30,7 @@ The numbers refer to the course do-files from the [Replication](https://github.c
 |     |                         |         | Replication material:  `[[repl]]`, `outreg2`                    |
 | 9b  |                         | EBM     | Additional examples with categorical outcomes.              |
 | 10  | **Multiple regression** | GSS     | Marginal effects:     `#`, `margins`, `marginsplot`         |
-|     |                         |         | Standardized coefficients: `estout`, `leanout`              |
+|     |                         |         | Standardized coefficients: `beta`              |
 | 11a |                         | QOG-SOC | Diagnostics:          `rvfplot`, `rvpplot`, `vif`           |
 |     |                         |         | Model estimation:     `estout`, `leanout`                   |
 | 11b |                         | ESS     | Additional examples with marginal effects. |
