@@ -22,13 +22,13 @@
 |     |                                 |         | Comparison of proportions: `tab, chi2`, `tabchi`, `tabodds` |
 | 7   | **Correlation**                 | QOG     | Correlation matrix:   `corr`, `pwcorr`, `mkcorr`            |
 |     |                                 |         | Visualization:        `sc`, `gr mat`                        |
-| 8   | **Simple regression (I)**       | QOG     | Linear regression:    `reg`, `predict`                      |
+| 8   | **Simple regression**       | QOG     | Linear regression:    `reg`, `predict`                      |
 |     |                                 |         | Logistic regression:  `logit`                               |
-| 9a  | **Simple regression (II)**      | NHIS    | Regression dummies:    `i.`                                 |
+| 9a  |       | NHIS    | Regression dummies:    `i.`                                 |
 |     |                                 |         | Replication material:  `repl`, `outreg2`                    |
 | 9b  |                                 | EBM     | Additional examples with categorical outcomes. |
-| 10  | **Multiple regression (I)**     | GSS     | Marginal effects:     `#`, `margins`, `marginsplot`         |
-| 11a | **Multiple regression (II)**    | QOG-SOC | Diagnostics:          `rvfplot`, `rvpplot`, `vif`           |
+| 10  | **Multiple regression**     | GSS     | Marginal effects:     `#`, `margins`, `marginsplot`         |
+| 11a |     | QOG-SOC | Diagnostics:          `rvfplot`, `rvpplot`, `vif`           |
 |     |                                 |         | Model estimation:     `estout`, `leanout`                   |
 | 11b |                                 | ESS     | Additional examples with marginal effects. |
 | 12  | **Extensions**                  |         | Panel clustering:     `vce(cluster)`, `xtset`               |
