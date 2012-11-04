@@ -35,7 +35,8 @@ Checks whether the `SRQM` folder can still be found by following the `$srqm_wd` 
 Runs the whole course.
 
 - If run with `clean`, runs `srqm contents, clean nolog` afterwards.
-- If run with `update`, runs the typical `profile.do` startup sequence:
+- If run with `update`, first runs the typical `profile.do` startup sequence:
+
     srqm folder
     srqm packages
     srqm settings
