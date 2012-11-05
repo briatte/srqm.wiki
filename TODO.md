@@ -1,6 +1,7 @@
-- debug c:\ado\plus writing error 699 (err no)
+- amend `check course` to support `week5a week5b` instead of `draft1` etc.
+- debug `c:\ado\plus` writing error 699 (err no)
 - slides: papers on ESS and QOG?
-- redeploy [[srqm]] command
+- redeploy `[[srqm]]` command
 
 ## Slides
 1. intro
