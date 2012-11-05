@@ -1,3 +1,3 @@
 A bunch of setup utilities, documented in the [README](https://github.com/briatte/srqm/blob/master/Programs/README.md) file of the Programs folder.
 
-These utilities hold up the course material together and limit software issues during class. Students never rarely get to run the utilities directly but get to learn how to use the `[[stab]]` and `[[repl]]` teaching utilities. At the end of the course, they run `srqm redirect, clean` to unlink Stata from the `SRQM` folder.
+These utilities hold up the course material together and limit software issues during class. Students never rarely get to run the utilities directly but get to learn how to use the `[[stab]]` and `[[repl]]` teaching utilities. At the end of the course, they run `srqm clean folder` to unlink Stata from the `SRQM` folder.
