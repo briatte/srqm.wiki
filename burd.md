@@ -1,4 +1,4 @@
-`burd` makes the [ColorBrewer](http://colorbrewer2.org/) `RdBu` diverging color scheme available in Stata. My personal preference is to start with blue rather with red (as Stata does in the default `s2color` scheme), so the scheme has been inverted and is therefore called `BuRd`.
+`burd` makes the [ColorBrewer](http://colorbrewer2.org/) `RdBu` diverging color scheme available in Stata. My personal preference is to start with blue rather than with red, as Stata does in the default `s2color` scheme, so the scheme has been inverted and called `BuRd`.
 
 Here's a scatterplot with `burd` (set as default on my system). The dashed style for `yline` and `xline` is passed by default.
 
