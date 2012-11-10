@@ -14,7 +14,7 @@ The `scheme-burd` file contains the essential scheme settings. It draws on [Edwi
 
 The qualitative colors in `scheme-burd` follow the order of `s2color` and use the color values from the 7-class diverging color schemes available in ColorBrewer. The scheme falls back on `s2color` after the ninth data class. Colors are shown at 75% intensity and were *not* tested for color blindness; sorry. Below is a comparison of `burd` and `s2color`.
 
-![Imgur](http://i.imgur.com/pO0va.png) ![Imgur](http://i.imgur.com/Yn13A.png)
+![Imgur](http://i.imgur.com/0XTHD.png) ![Imgur](http://i.imgur.com/sSjax.png)
 
     use datasets/qog2011, clear // Quality of Government data
     gr bar wdi_fr, over(ht_region) asyvars legend(pos(1) row(1) ///
@@ -58,6 +58,6 @@ And here's a more laborious example showing fertility rates by education at the 
 
 There are lots of possible tweaks, and also certainly some overkills:
 
-![Imgur](http://i.imgur.com/SeB1b)
+![Imgur](http://i.imgur.com/SeB1b.png)
 
 I like it for the moment, hope you'll also enjoy it. Students have not complained about losing `s2color` for `burd`.
