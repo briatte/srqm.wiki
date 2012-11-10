@@ -4,7 +4,7 @@ Welcome to the [SRQM](http://f.briatte.org/teaching/quanti/) wiki, where I dump 
 * The [course webpage](http://f.briatte.org/teaching/quanti/) has links to slides, do-files and other teaching material
 * The [course blog](http://srqm.tumblr.com/) links to random stats trivia of my personal taste (all disclaimers apply)
 
-A brief summary of the course is available from the [[code]] page.
+A brief summary of the course is available from the [[Code]] page. I have also half-documented the `[[burd]]` scheme that I use in class.
 
 ## Links
 
