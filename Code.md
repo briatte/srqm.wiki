@@ -26,14 +26,14 @@ The numbers refer to the course do-files from the [Replication](https://github.c
 |     |                         |         | Correlation matrixes:       `sc`, `gr mat`                   |
 | 8   | **Simple regression**   | QOG     | Linear regression:          `reg`, `predict`                 |
 |     |                         |         | Visualization:              `lfit`, `lfitci`, `rvfplot`      |
-| 9   | **Multiple regression** | GSS     | Standardized coefficients:  `beta`                           |
-|     |                         |         | Regression dummies:         `i.`                             |
+| 9   | **Multiple regression** | GSS     | Multiple regression:  `r, `beta`, `rvpplot`, `vif`           |
+|     |                         |         | Regression dummies:   `i.`                                   |
 | 10  | **Second draft**        | ESS     | Model interpretation: `leanout`                              |
 |     |                         |         | Model export:         `estout`                               |
-| 11  | **Extensions**          | QOG     | Diagnostics:          `rvpplot`, `vif`                       |
+| 11  | **Logistic regression** | QOG     | Logistic regression:  `tabodds`, `logit`                     |
 |     |                         |         | Margins:              `#`, `margins`, `marginsplot`          |
-| 12  | **Final draft**         | ESS     | Logistic regression:  `logit`                                |
-|     |                         |         | Bootstrap simulation: `bootstrap`, `clarify`                 |
+| 12  | **Final draft**         | QOG     | Panel-corrected errors: `tsset`, `xt`                        |
+|     |                         |         | Bootstrap simulation:   `bootstrap`, `clarify`               |
 
 ## Selected essential commands
 
@@ -41,14 +41,14 @@ The numbers refer to the course do-files from the [Replication](https://github.c
 2. `look for`, `d`, `svyset`, `count`, `if`, `drop`
 3. `fre`, `su`, `tab`, `recode`, `replace`
 4. `hist`, `symplot`, `pnorm`, `gladder`, `ln`
-5. [review]; `stab`, `repl`
-6. `ttest`, `prtest`, `chi2 V`, `tabchi`, `tabodds`
+5. *Review*; in-house commands: `stab`, `repl`
+6. `ttest`, `prtest`, `chi2 V`, `tabchi`
 7. `sc`, `corr`, `gr mat`, `mkcorr`
 8. `reg`, `predict`, `rvfplot`
-9. `beta`, `i.`
-10. [review]; `estout`, `leanout`
-11. `rvpplot`, `vif`, `#`, `margins`, `marginsplot`
-12. `bootstrap`, `clarify`
+9. `beta`, `i.`, `rvpplot`, `vif`
+10. *Review*; model commands: `estout`, `leanout`
+11. `tabodds`, `logit`, `#`, `margins`, `marginsplot`
+12. `tsset`, `xt`, `bootstrap`, `clarify`
 
 ## Quibbles
 
