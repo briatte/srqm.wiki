@@ -4,6 +4,7 @@
 
 * Christopher Adolph, [Visualizing Data](http://faculty.washington.edu/cadolph/index.php?page=22)
 * Kenneth Benoit, [Introduction to Quantitative Research Methods](http://www.kenbenoit.net/teaching/iqrm-msc/)
+* Christopher Gandrud, [Introduction to Social Science Data Analysis](https://github.com/christophergandrud/Introduction_to_Statistics_and_Data_Analysis_Yonsei)
 * Simon Jackman and Bruce Western, [Quantitative Approaches in the Social Sciences](http://jackman.stanford.edu/classes/SSMART/)
 * Cosma Shalizi, [Statistical Computing](http://www.stat.cmu.edu/~cshalizi/statcomp/)
 * Hadley Wickham, [Data Visualisation](http://had.co.nz/stat645/)
