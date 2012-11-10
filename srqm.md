@@ -1,1 +1,0 @@
-A bunch of setup utilities, documented in the [README](https://github.com/briatte/srqm/blob/master/Programs/README.md) file of the `Programs` folder, that run in the background through [`profile.do`](https://github.com/briatte/srqm/blob/master/profile.do). The code of the utilities is horrendous, but they save a lot of hassle in class.
