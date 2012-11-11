@@ -3,8 +3,8 @@ Welcome to the [SRQM](http://f.briatte.org/teaching/quanti/) wiki, where I dump 
 * [[BuRd]] scheme
 * [[Code]] overview
 * [[Data]] sources
-* [course webpage](http://f.briatte.org/teaching/quanti/)
-* [course blog](http://srqm.tumblr.com/)
+* [Course webpage](http://f.briatte.org/teaching/quanti/) (links to teaching material for students)
+* [Course blog](http://srqm.tumblr.com/)
 
 ## Links
 
