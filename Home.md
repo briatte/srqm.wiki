@@ -3,7 +3,7 @@ Welcome to the [SRQM](http://f.briatte.org/teaching/quanti/) wiki, where I dump 
 Apart from the links to other topics:
 
 * a brief summary of the course is available from the [[Code]] page
-* a brief overview of the `burd` scheme is available from the [[BuRd] page
+* a brief overview of the `burd` scheme is available from the [[BuRd]] page
 
 Elsewhere:
 
