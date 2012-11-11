@@ -1,0 +1,64 @@
+The following list was inspired by Robert J. Franzese, Jr., “[Empirical Strategies for Various Manifestations of Multilevel Data](http://pan.oxfordjournals.org/cgi/content/short/13/4/430),” *Political Analysis* 13:430–446, 2005; Paul Pennings *et al.*, *Doing Research in Political Science: An Introduction to Comparative Methods and Statistics*, Sage, 2005; Berenica Vejvoda, “[Selected Data Resources for Political Science Research](http://libraries.ucsd.edu/ssds/polhon.pdf),” UC San Diego [Social Science Data Services](http://libraries.ucsd.edu/ssds/); [Emiliano Grossman and Nicolas Sauger](http://emiliano-grossman.webou.net/hoprubrique.php?id_rub=26); friends, students, colleagues, etc.
+
+More sources can be identified using websites like [CKAN](http://ckan.org/), the [Council of European Social Science Data Archives](http://www.cessda.org/), [DataMarket](http://datamarket.com/), [EUROLAB](http://www.gesis.org/das-institut/kompetenzzentren/european-data-laboratory/data-resources/) and [GESIS](http://www.gesis.org/das-institut/kompetenzzentren/european-data-laboratory/data-resources/data-for-comparative-research/), [IPSAportal](http://ipsaportal.unina.it/?cat=16), the [Macro Data Guide](http://www.nsd.uib.no/macrodataguide/) and data libraries from your home universities (see e.g. the [Data Libary](http://www.ed.ac.uk/schools-departments/information-services/services/research-support/data-library) at the University of Edinburgh).
+
+### Intergovernmental organizations
+
+- [Eurostat](http://epp.eurostat.ec.europa.eu/portal/page/portal/eurostat/home/)
+- [International Monetary Fund](http://www.imf.org/external/data.htm) (IMF)
+- [World Bank](http://data.worldbank.org/) ([World Development Indicators](http://data.worldbank.org/indicator))
+- [OECD](http://www.oecd.org/) ([OECD Health](http://www.oecd.org/health/healthdata), [OECD Social Expenditure](http://www.oecd.org/els/social/expenditure))
+- [ILO](http://www.ilo.org/dyn/lfsurvey/lfsurvey.home) (labour force surveys)
+- [United Nations](http://data.un.org/) ([Statistics Division](http://unstats.un.org/unsd/databases.htm), [Millennium Development Goals](http://mdgs.un.org/))
+-  [World Health Organization](http://data.euro.who.int/) (WHO) ([Global Health Observatory](http://www.who.int/gho/en/), [WHO Health for All Database](http://data.euro.who.int/hfadb/)); [Gapminder](http://www.gapminder.org/) (excellent graphing)
+
+### Nongovermental organizations
+
+- [Freedom House](http://www.freedomhouse.org/template.cfm?page=274) (freedom of the press)
+- [Reporters Without Borders](http://en.rsf.org/) (Press Freedom Index)
+- [Transparency International](http://www.transparency.org/policy_research/surveys_indices) (corruption perception indexes)
+
+### National providers
+
+- United Kingdom:
+	- [Office of National Statistics](http://www.statistics.gov.uk/hub/index.html) (ONS)
+	- [UK Data Archive](http://www.data-archive.ac.uk/), browsable at [ESDS](http://www.esds.ac.uk/); see e.g. [British Social Attitudes](http://www.britsocat.com/) (BSA) or [British Household Panel Survey](http://www.iser.essex.ac.uk/survey/bhps) (BHPS)
+	- [Survey Question Bank](http://www.surveynet.ac.uk/) (ESRC Survey Resources Network)
+- United States:
+	- [Census Bureau](http://www.census.gov/)
+	- [General Social Survey](http://www.norc.org/GSS/GSS+Resources.htm) (GSS)
+	- [American National Election Studies](http://www.electionstudies.org/) (ANES)
+	- [Federal Reserve](http://research.stlouisfed.org/fred2/) (U.S. economic time series)
+	- [Pew Research Center for the People & the Press](http://people-press.org/)
+	- [Pew Research Center's Social & Demographic Trends](http://pewsocialtrends.org/)
+	- [Cultural Policy & the Arts National Data Archive](http://www.cpanda.org/) (CPANDA)
+- France:
+	- [INSEE](http://www.insee.fr/) (very large and detailed data)
+	- [Réseau Quételet](http://www.reseau-quetelet.cnrs.fr/spip/) (strict access conditions)
+
+### Comparative politics
+
+- [Parties and elections](http://www.parties-and-elections.de/) (elections and political parties in Europe since 1945)
+- [Comparative political data sets](http://www.ipw.unibe.ch/mitarbeiter/ru_armingeon/CPD_Set_en.asp) (politics and expenditures in OECD and European countries)
+- [ICPSR](http://www.icpsr.umich.edu/) (includes comparative datasets used by American political scientists)
+- [IPU](http://www.ipu.org/) (parliaments and electoral systems)
+- [Worldwide Elections](http://sshl.ucsd.edu/election/world.html) (electoral competition and outcomes)
+- [Comparative Study of Electoral Systems](http://www.umich.edu/~cses/)
+- [Comparative Manifestos](http://www.wzb.eu/zkd/dsl/pdf/manifesto-project.pdf) (pools parties’ election manifestos by election across several democracies)
+- [Quality of Government](http://www.qog.pol.gu.se/) (used in course)
+- [Polity IV](http://www.systemicpeace.org/polity/polity4.htm) (regime characteristics and transitions)
+- [Comparative Policy Agendas](http://www.comparativeagendas.org/) (initially an [American project](http://www.policyagendas.org/))
+
+### Comparative public opinion
+
+- [Afrobarometers](http://www.afrobarometer.org/)
+- [Eurobarometers](http://ec.europa.eu/public_opinion/index_en.htm) (EB)
+- [European Social Survey](http://www.europeansocialsurvey.org/) (ESS) (used in course)
+- [European Values Surveys](http://www.europeanvaluesstudy.eu/) (EVS) -- see [download guide](http://www.europeanvaluesstudy.eu/evs/data-and-downloads/manual_EVS_Zacat.pdf)
+- [International Social Survey Program](http://www.issp.org/) (ISSP)
+- [World Values Surveys](http://www.worldvaluessurvey.org/) (WVS)
+
+### International relations
+
+- [SIPRI](http://databases.sipri.se/) (Stockholm International Peace Research Institute; world armament and disarmament)
+- [Correlates of War](http://www.correlatesofwar.org/) (includes Militarized Interstate Disputes)
