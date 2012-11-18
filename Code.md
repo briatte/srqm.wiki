@@ -3,34 +3,34 @@ The numbers refer to the course do-files from the [Replication](https://github.c
 | #   | Topics                  | Data    | Essential commands                                           | Slides                                       |
 |:----|:------------------------|---------|:-------------------------------------------------------------|----------------------------------------------|
 | 1   | **Stata**               |         | Folder navigation:    `cd`, `ls`, `mkdir`                    | **Introduction**                             |
-|     |                         |         | File navigation:      `browse`, `do edit`                    | - Datasets and do-files                      |
-|     |                         |         | Command execution:    `do`, `run`, `log`                     | - Programming essentials                     |
-|     |                         |         | Command installation: `adopath`, `ssc install`               | - Computer setup                             |
-| 2   | **Datasets**            | NHIS    | Data load:            `use`, `clear`, `svyset`               | - Units of analysis, time structure, samples |
-|     |                         |         | Data description:     `lookfor` `d`, `codebook`, `ren`       | - Data structure and documentation           |
-|     |                         |         | Missing values:       `count`, `li`, `in`, `misstable`       | - Missing values, sample size                |
-|     |                         |         | Subsetting:           `keep`, `drop`, `if`, `mi()`           | - Logical operators                          |
-| 3   | **Variables**           | WVS     | Summarizing:          `su`, `fre`, `tab`, `tabstat`, `bys`   | - Central tendency, dispersion               |
-|     |                         |         | Tabulating:           `tab, gen()`, `tab, summ()`, `table`   | - Discrete variables, frequencies            |
-|     |                         |         | Recoding:             `gen`, `replace`, `recode`, `irecode`  | - Recodes |
-|     |                         |         | Encoding:             `la`, `decode`, `encode`               | - Strings and numbers |
-| 4   | **Distributions**       | NHIS    | Density:              `hist`, `kdensity`                     | - Probability distributions |
-|     |                         |         | Normality:            `symplot`, `pnorm`, `qnorm`, `gladder` | - Central Limit Theorem |
-|     |                         |         | Confidence intervals: `ci`, `serrbar`                        | - Estimation, standard error |
-|     |                         |         | Proportions:          `prop`, `gr bar`, `spineplot`          | - Marginal probabilities |
+|     |                         |         | File navigation:      `browse`, `do edit`                    |        |
+|     |                         |         | Command execution:    `do`, `run`, `log`                     |        |
+|     |                         |         | Command installation: `adopath`, `ssc install`               |        |
+| 2   | **Datasets**            | NHIS    | Data load:            `use`, `clear`, `svyset`               |        |
+|     |                         |         | Data description:     `lookfor` `d`, `codebook`, `ren`       |        |
+|     |                         |         | Missing values:       `count`, `li`, `in`, `misstable`       |        |
+|     |                         |         | Subsetting:           `keep`, `drop`, `if`, `mi()`           |        |
+| 3   | **Variables**           | WVS     | Summarizing:          `su`, `fre`, `tab`, `tabstat`, `bys`   |        |
+|     |                         |         | Tabulating:           `tab, gen()`, `tab, summ()`, `table`   |        |
+|     |                         |         | Recoding:             `gen`, `replace`, `recode`, `irecode`  |        |
+|     |                         |         | Encoding:             `la`, `decode`, `encode`               |        |
+| 4   | **Distributions**       | NHIS    | Density:              `hist`, `kdensity`                     |        |
+|     |                         |         | Normality:            `symplot`, `pnorm`, `qnorm`, `gladder` |        |
+|     |                         |         | Confidence intervals: `ci`, `serrbar`                        |        |
+|     |                         |         | Proportions:          `prop`, `gr bar`, `spineplot`          |        |
 | 5   | **First draft**         | NHIS    | Summary statistics:   `[[stab]]`                             | **Instructions** |
-|     |                         |         | Project replication:  `[[repl]]`                             | - Replication material |
-| 6   | **Association (1)**     | ESS     | Comparing means:        `test`, `protest`                    | - Hypotheses, *t* and binomial distributions |
-|     |                         |         | Proportions:          `tab, chi2`, `tabchi`, `spineplot`     | - Chi-squared distribution |
-| 7   | **Association (2)**     | QOG     | Correlation coefficients:   `corr`, `pwcorr`, `mkcorr`       |        |
+|     |                         |         | Project replication:  `[[repl]]`                             |        |
+| 6   | **Comparison**          | ESS     | Comparing means:        `test`, `protest`                    | old    |
+|     |                         |         | Proportions:          `tab, chi2`, `tabchi`, `spineplot`     |        |
+| 7   | **Correlation**         | QOG     | Correlation coefficients:   `corr`, `pwcorr`, `mkcorr`       | new    |
 |     |                         |         | Correlation matrixes:       `sc`, `gr mat`                   |        |
-| 8   | **Linear regression (1)** | QOG   | Simple regression:          `reg`, `predict`                 | new |
-|     |                           |       | Visualization:              `lfit`, `lfitci`, `rvfplot`      |        |
-| 9   | **Linear regression (2)** | GSS   | Multiple regression:  `r, `beta`, `rvpplot`, `vif`           | old    |
-|     |                         |         | Regression dummies:   `i.`                                   |        |
-| 10  | **Second draft**        | ESS     | Model interpretation: `leanout`                              | **Instructions** |
+| 8   | **Regression**          | QOG     | Simple regression:          `reg`, `predict`                 | new    |
+|     |                         |         | Visualization:              `lfit`, `lfitci`, `rvfplot`      |        |
+| 9   | **Second draft**        | ESS     | Model interpretation: `leanout`                              | **Instructions** |
 |     |                         |         | Model export:         `estout`                               |        |
-| 11  | **Logistic regression** | ESS     | Logistic regression:  `tabodds`, `logit`                     | old    |
+| 10  | **Linear regression**   | GSS     | Multiple regression:  `r`, `beta`, `rvpplot`, `vif`          | old    |
+|     |                         |         | Regression dummies:   `i.`                                   |        |
+| 11  | **Logistic regression** | ESS     | Odds ratios, logit:   `tabodds`, `logit`                     | old    |
 |     |                         |         | Margins:              `#`, `margins`, `marginsplot`          |        |
 | 12  | **Final draft**         | QOG     | Panel-corrected errors: `asset`, `xt`                        | **Instructions** |
 |     |                         |         | Bootstrap simulation:   `bootstrap`, `clarify`               |        |
