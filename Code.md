@@ -35,22 +35,8 @@ The numbers refer to the course do-files from the [Replication](https://github.c
 | 12  | **Final draft**         | QOG     | Panel-corrected errors: `asset`, `xt`                        | **Instructions** |
 |     |                         |         | Bootstrap simulation:   `bootstrap`, `clarify`               |        |
 
-## Selected essential commands
+## Troubleshooting
 
-1. **Intro.** `cd` `use` `clear`
-2. `look for`, `d`, `svyset`, `count`, `if`, `drop`
-3. `gen`, `fre`, `su`, `tab`, `recode`, `replace`
-4. `hist`, `symplot`, `pnorm`, `gladder`, `ln`
-5. **Review**; in-house commands: `stab`, `repl`
-6. `ttest`, `prtest`, `chi2 V`, `tabchi`
-7. `sc`, `corr`, `gr mat`, `mkcorr`
-8. `reg`, `predict`, `rvfplot`
-9. `beta`, `i.`, `rvpplot`, `vif`
-10. **Review**; model commands: `estout`, `lean out`
-11. `tabodds`, `logit`, `#`, `margins`, `marginsplot`
-12. `asset`, `xt`, `bootstrap`, `clarify`
-
-## Quibbles
-
-- the package update loops fail to see `tab_chi` (the command is `tab chi`).
-- `week8`: the `ren` group command fails on Stata < 12.
+- Week 6: the package update loop fails to see `tab_chi` (the command is `tabchi`) but still works.
+- Week 8: the `ren` group command fails on Stata < 12, you'll have to edit the code: `ren `old new`…
+- Some of the graphics are probably ugly or hard if you're colourblind. Please let me know.
