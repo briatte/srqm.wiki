@@ -26,6 +26,14 @@
   d. diagnostics and extension
   -- A3
 
+### Week 9
+
+% http://www.kenbenoit.net/courses/iqrm/IQRM_Week7_Comparing.pdf
+% http://personalpages.manchester.ac.uk/staff/mark.lunt/stats/4_Hypothesis_testing_and_power/practical.pdf
+% http://gabrielr.bol.ucla.edu/soc210a_f09/w6.pdf
+% http://gabrielr.bol.ucla.edu/soc210a_f09/w7.pdf
+% http://faculty.washington.edu/cadolph/321/321lec8.pdf
+
 ## Emails
 
 1. A0 pre: bring laptop and empty USB key
