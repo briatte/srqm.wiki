@@ -1,8 +1,14 @@
-The following list was inspired by Robert J. Franzese, Jr., “[Empirical Strategies for Various Manifestations of Multilevel Data](http://pan.oxfordjournals.org/cgi/content/short/13/4/430),” *Political Analysis* 13:430–446, 2005; Paul Pennings *et al.*, *Doing Research in Political Science: An Introduction to Comparative Methods and Statistics*, Sage, 2005; Berenica Vejvoda, “[Selected Data Resources for Political Science Research](http://libraries.ucsd.edu/ssds/polhon.pdf),” UC San Diego [Social Science Data Services](http://libraries.ucsd.edu/ssds/); [Emiliano Grossman and Nicolas Sauger](http://emiliano-grossman.webou.net/hoprubrique.php?id_rub=26); friends, students, colleagues, etc.
-
-More sources can be identified using websites like [CKAN](http://ckan.org/), the [Council of European Social Science Data Archives](http://www.cessda.org/), [DataMarket](http://datamarket.com/), [EUROLAB](http://www.gesis.org/das-institut/kompetenzzentren/european-data-laboratory/data-resources/) and [GESIS](http://www.gesis.org/das-institut/kompetenzzentren/european-data-laboratory/data-resources/data-for-comparative-research/), [ICPSR](http://www.icpsr.umich.edu/), [IPSAportal](http://ipsaportal.unina.it/?cat=16), the [Macro Data Guide](http://www.nsd.uib.no/macrodataguide/) and data libraries from your home universities (see e.g. the [Data Libary](http://www.ed.ac.uk/schools-departments/information-services/services/research-support/data-library) at the University of Edinburgh).
-
+> The following list was inspired by Robert J. Franzese, Jr., “[Empirical Strategies for Various Manifestations of Multilevel Data](http://pan.oxfordjournals.org/cgi/content/short/13/4/430),” *Political Analysis* 13:430–446, 2005; Paul Pennings *et al.*, *Doing Research in Political Science: An Introduction to Comparative Methods and Statistics*, Sage, 2005; Berenica Vejvoda, “[Selected Data Resources for Political Science Research](http://libraries.ucsd.edu/ssds/polhon.pdf),” UC San Diego [Social Science Data Services](http://libraries.ucsd.edu/ssds/); [Emiliano Grossman and Nicolas Sauger](http://emiliano-grossman.webou.net/hoprubrique.php?id_rub=26); friends, students, colleagues, etc.
+> 
 > Data sources in **bold** are used in the course. Several country-level data sources are included in the **Quality of Government** (QOG) dataset. Please consult the course material on data management before planning to merge or convert datasets!
+
+## Data repositories
+
+- [Council of European Social Science Data Archives](http://www.cessda.org/)
+- [Data Libary](http://www.ed.ac.uk/schools-departments/information-services/services/research-support/data-library) (University of Edinburgh)
+- [EUROLAB](http://www.gesis.org/das-institut/kompetenzzentren/european-data-laboratory/data-resources/) and [GESIS](http://www.gesis.org/das-institut/kompetenzzentren/european-data-laboratory/data-resources/data-for-comparative-research/)
+- [ICPSR](http://www.icpsr.umich.edu/), [IPSAportal](http://ipsaportal.unina.it/?cat=16)
+- [Macro Data Guide](http://www.nsd.uib.no/macrodataguide/)
 
 ## Intergovernmental organizations
 
@@ -25,7 +31,7 @@ More sources can be identified using websites like [CKAN](http://ckan.org/), the
 
 ## National providers
 
-> National sources includes census and polling data next to surveys. Examples shown for France, US and UK national providers.
+> National sources include census and polling data next to surveys. Examples shown for France, US and UK national providers.
 
 - United Kingdom:
 	- [British Election Study](http://www.essex.ac.uk/bes/) (BES)
@@ -56,9 +62,9 @@ More sources can be identified using websites like [CKAN](http://ckan.org/), the
 - [Comparative Policy Agendas](http://www.comparativeagendas.org/) (initially an [American project](http://www.policyagendas.org/))
 - [Comparative Political Datasets](http://www.ipw.unibe.ch/content/team/klaus_armingeon/comparative_political_data_sets/index_ger.html) (CPD; politics and expenditures in OECD and European countries)
 - [Comparative Study of Electoral Systems](http://www.umich.edu/~cses/) (CSES)
-- [National Bureau of Economic Research](http://www.nber.org/data/) (international development and trade)
 - [IPU](http://www.ipu.org/) (parliaments and electoral systems)
 - [IQSS](http://dvn.iq.harvard.edu/dvn/) (datasets used by U.S. political scientists)
+- [National Bureau of Economic Research](http://www.nber.org/data/) (international development and trade)
 - [Parties and elections](http://www.parties-and-elections.de/) (elections and political parties in Europe since 1945)
 - [Penn World Tables](https://pwt.sas.upenn.edu/) (precise estimation of real gross domestic product)
 - [Polity IV](http://www.systemicpeace.org/polity/polity4.htm) (regime characteristics and transitions)
@@ -81,4 +87,4 @@ More sources can be identified using websites like [CKAN](http://ckan.org/), the
 - [Peace Research Institute Oslo](http://www.prio.no/Data/) (PRIO; armed conflicts, conflict geography)
 - [Stockholm International Peace Research Institute](http://www.sipri.org/databases) (SIPRI; world armament and disarmament)
 
-And there's [much more to it](http://www.datawrangling.com/some-datasets-available-on-the-web) than just academic research data.
+And there's [much more to it](http://www.datawrangling.com/some-datasets-available-on-the-web) than just academic research data: try [CKAN](http://ckan.org/) and [DataMarket](http://datamarket.com/).
