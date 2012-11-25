@@ -35,7 +35,7 @@ More sources can be identified using websites like [CKAN](http://ckan.org/), the
 	- **[General Social Survey](http://www.norc.org/GSS/GSS+Resources.htm)** (GSS)
 	- [American National Election Studies](http://www.electionstudies.org/) (ANES)
 	- [Federal Reserve](http://research.stlouisfed.org/fred2/) (U.S. economic time series)
-	- [National Health Interview Survey](http://www.cdc.gov/nchs/nhis.htm) ([NHIS, NHCS/CDC](http://www.cdc.gov/nchs/))
+	- **[National Health Interview Survey](http://www.cdc.gov/nchs/nhis.htm)** ([NHIS, NHCS/CDC](http://www.cdc.gov/nchs/))
 	- [Pew Research Center for the People & the Press](http://people-press.org/)
 	- [Pew Research Center's Social & Demographic Trends](http://pewsocialtrends.org/)
 	- [Cultural Policy & the Arts National Data Archive](http://www.cpanda.org/) (CPANDA)
@@ -46,13 +46,13 @@ More sources can be identified using websites like [CKAN](http://ckan.org/), the
 ### Comparative politics
 
 - [Parties and elections](http://www.parties-and-elections.de/) (elections and political parties in Europe since 1945)
-- [Comparative Political Datasets](http://www.ipw.unibe.ch/content/team/klaus_armingeon/comparative_political_data_sets/index_ger.html) (politics and expenditures in OECD and European countries)
+- [Comparative Political Datasets](http://www.ipw.unibe.ch/content/team/klaus_armingeon/comparative_political_data_sets/index_ger.html) (CPD; politics and expenditures in OECD and European countries)
 - [ICPSR](http://www.icpsr.umich.edu/) (includes comparative datasets used by American political scientists)
 - [IPU](http://www.ipu.org/) (parliaments and electoral systems)
 - [Worldwide Elections](http://sshl.ucsd.edu/election/world.html) (electoral competition and outcomes)
-- [Comparative Study of Electoral Systems](http://www.umich.edu/~cses/)
+- [Comparative Study of Electoral Systems](http://www.umich.edu/~cses/) (CSES)
 - [Comparative Manifestos](http://www.wzb.eu/zkd/dsl/pdf/manifesto-project.pdf) (pools parties’ election manifestos by election across several democracies)
-- **[Quality of Government](http://www.qog.pol.gu.se/)**
+- **[Quality of Government](http://www.qog.pol.gu.se/)** (QOG; institutions, development and more)
 - [Polity IV](http://www.systemicpeace.org/polity/polity4.htm) (regime characteristics and transitions)
 - [Comparative Policy Agendas](http://www.comparativeagendas.org/) (initially an [American project](http://www.policyagendas.org/))
 
@@ -68,5 +68,5 @@ More sources can be identified using websites like [CKAN](http://ckan.org/), the
 ### International relations
 
 - [SIPRI](http://databases.sipri.se/) (Stockholm International Peace Research Institute; world armament and disarmament)
-- [Correlates of War](http://www.correlatesofwar.org/) (includes Militarized Interstate Disputes)
+- [Correlates of War](http://www.correlatesofwar.org/) (COW; includes Militarized Interstate Disputes)
 - [Foundational datasets](http://www.icpsr.umich.edu/icpsrweb/ICPSR/international.jsp#ir) (ICPSR)
