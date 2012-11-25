@@ -1,18 +1,18 @@
 The following list was inspired by Robert J. Franzese, Jr., “[Empirical Strategies for Various Manifestations of Multilevel Data](http://pan.oxfordjournals.org/cgi/content/short/13/4/430),” *Political Analysis* 13:430–446, 2005; Paul Pennings *et al.*, *Doing Research in Political Science: An Introduction to Comparative Methods and Statistics*, Sage, 2005; Berenica Vejvoda, “[Selected Data Resources for Political Science Research](http://libraries.ucsd.edu/ssds/polhon.pdf),” UC San Diego [Social Science Data Services](http://libraries.ucsd.edu/ssds/); [Emiliano Grossman and Nicolas Sauger](http://emiliano-grossman.webou.net/hoprubrique.php?id_rub=26); friends, students, colleagues, etc.
 
-More sources can be identified using websites like [CKAN](http://ckan.org/), the [Council of European Social Science Data Archives](http://www.cessda.org/), [DataMarket](http://datamarket.com/), [EUROLAB](http://www.gesis.org/das-institut/kompetenzzentren/european-data-laboratory/data-resources/) and [GESIS](http://www.gesis.org/das-institut/kompetenzzentren/european-data-laboratory/data-resources/data-for-comparative-research/), [IPSAportal](http://ipsaportal.unina.it/?cat=16), the [Macro Data Guide](http://www.nsd.uib.no/macrodataguide/) and data libraries from your home universities (see e.g. the [Data Libary](http://www.ed.ac.uk/schools-departments/information-services/services/research-support/data-library) at the University of Edinburgh).
+More sources can be identified using websites like [CKAN](http://ckan.org/), the [Council of European Social Science Data Archives](http://www.cessda.org/), [DataMarket](http://datamarket.com/), [EUROLAB](http://www.gesis.org/das-institut/kompetenzzentren/european-data-laboratory/data-resources/) and [GESIS](http://www.gesis.org/das-institut/kompetenzzentren/european-data-laboratory/data-resources/data-for-comparative-research/), [ICPSR](http://www.icpsr.umich.edu/), [IPSAportal](http://ipsaportal.unina.it/?cat=16), the [Macro Data Guide](http://www.nsd.uib.no/macrodataguide/) and data libraries from your home universities (see e.g. the [Data Libary](http://www.ed.ac.uk/schools-departments/information-services/services/research-support/data-library) at the University of Edinburgh).
 
 > Data sources in **bold** are used in the course. Several country-level data sources are included in the **Quality of Government** (QOG) dataset.
 
 ## Intergovernmental organizations
 
 - [Eurostat](http://epp.eurostat.ec.europa.eu/portal/page/portal/eurostat/home/)
+- [International Labour Organization](http://www.ilo.org/dyn/lfsurvey/lfsurvey.home) (labour force surveys)
 - [International Monetary Fund](http://www.imf.org/external/data.htm) (IMF)
-- [World Bank](http://data.worldbank.org/) ([World Development Indicators](http://data.worldbank.org/indicator)) ([dedicated Stata command](http://data.worldbank.org/news/accessing-world-bank-open-data-in-stata))
 - [OECD](http://www.oecd.org/) ([OECD Health](http://www.oecd.org/health/healthdata), [OECD Social Expenditure](http://www.oecd.org/els/social/expenditure))
-- [ILO](http://www.ilo.org/dyn/lfsurvey/lfsurvey.home) (labour force surveys)
 - [United Nations](http://data.un.org/) ([Statistics Division](http://unstats.un.org/unsd/databases.htm), [Millennium Development Goals](http://mdgs.un.org/))
--  [World Health Organization](http://data.euro.who.int/) (WHO) ([Global Health Observatory](http://www.who.int/gho/en/), [WHO Health for All Database](http://data.euro.who.int/hfadb/)); [Gapminder](http://www.gapminder.org/) (excellent graphing)
+- [World Bank](http://data.worldbank.org/) ([World Development Indicators](http://data.worldbank.org/indicator)) ([dedicated Stata command](http://data.worldbank.org/news/accessing-world-bank-open-data-in-stata))
+- [World Health Organization](http://data.euro.who.int/) (WHO) ([Global Health Observatory](http://www.who.int/gho/en/), [WHO Health for All Database](http://data.euro.who.int/hfadb/)); [Gapminder](http://www.gapminder.org/) (excellent graphing)
 
 ## Nongovermental organizations
 
@@ -23,7 +23,7 @@ More sources can be identified using websites like [CKAN](http://ckan.org/), the
 - [Reporters Without Borders](http://en.rsf.org/) (Press Freedom Index)
 - [Transparency International](http://www.transparency.org/policy_research/surveys_indices) (corruption perception indexes)
 
-### National providers
+## National providers
 
 > National sources includes census and polling data next to surveys. Examples shown for France, US and UK national providers.
 
@@ -49,21 +49,23 @@ More sources can be identified using websites like [CKAN](http://ckan.org/), the
 	- [INSEE](http://www.insee.fr/) (very large and detailed)
 	- [Réseau Quételet](http://www.reseau-quetelet.cnrs.fr/spip/) (strict access conditions)
 
-### Comparative politics
+## Comparative politics
 
-- [Parties and elections](http://www.parties-and-elections.de/) (elections and political parties in Europe since 1945)
+- [Center for International Development](http://www.cid.harvard.edu/ciddata/ciddata.html) (CID)
 - [Comparative Manifestos](http://www.wzb.eu/zkd/dsl/pdf/manifesto-project.pdf) (pools parties’ election manifestos by election across several democracies)
 - [Comparative Policy Agendas](http://www.comparativeagendas.org/) (initially an [American project](http://www.policyagendas.org/))
 - [Comparative Political Datasets](http://www.ipw.unibe.ch/content/team/klaus_armingeon/comparative_political_data_sets/index_ger.html) (CPD; politics and expenditures in OECD and European countries)
 - [Comparative Study of Electoral Systems](http://www.umich.edu/~cses/) (CSES)
-- [ICPSR](http://www.icpsr.umich.edu/) (includes comparative datasets used by American political scientists)
+- [National Bureau of Economic Research](http://www.nber.org/data/) (international development and trade)
 - [IPU](http://www.ipu.org/) (parliaments and electoral systems)
-- **[Quality of Government](http://www.qog.pol.gu.se/)** (QOG; institutions, development and more)
+- [IQSS](http://dvn.iq.harvard.edu/dvn/) (datasets used by U.S. political scientists)
+- [Parties and elections](http://www.parties-and-elections.de/) (elections and political parties in Europe since 1945)
 - [Penn World Tables](https://pwt.sas.upenn.edu/) (precise estimation of real gross domestic product)
 - [Polity IV](http://www.systemicpeace.org/polity/polity4.htm) (regime characteristics and transitions)
+- **[Quality of Government](http://www.qog.pol.gu.se/)** (QOG; institutions, development and more)
 - [Worldwide Elections](http://sshl.ucsd.edu/election/world.html) (electoral competition and outcomes)
 
-### Comparative public opinion
+## Comparative public opinion
 
 - [Afrobarometers](http://www.afrobarometer.org/)
 - [Eurobarometers](http://ec.europa.eu/public_opinion/index_en.htm) (EB)
@@ -72,9 +74,11 @@ More sources can be identified using websites like [CKAN](http://ckan.org/), the
 - [International Social Survey Program](http://www.issp.org/) (ISSP)
 - **[World Values Surveys](http://www.worldvaluessurvey.org/)** (WVS)
 
-### International relations
+## International relations
 
-- [Peace Research Institute Oslo](http://www.prio.no/Data/) (PRIO; armed conflicts, conflict geography)
-- [Stockholm International Peace Research Institute](http://www.sipri.org/databases) (SIPRI; world armament and disarmament)
 - [Correlates of War](http://www.correlatesofwar.org/) (COW; Militarized Interstate Disputes and more)
 - [Foundational IR datasets](http://www.icpsr.umich.edu/icpsrweb/ICPSR/international.jsp#ir) (ICPSR)
+- [Peace Research Institute Oslo](http://www.prio.no/Data/) (PRIO; armed conflicts, conflict geography)
+- [Stockholm International Peace Research Institute](http://www.sipri.org/databases) (SIPRI; world armament and disarmament)
+
+And there's [much more to it](http://www.datawrangling.com/some-datasets-available-on-the-web) than just academic research data.
