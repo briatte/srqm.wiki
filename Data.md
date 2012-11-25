@@ -2,7 +2,7 @@ The following list was inspired by Robert J. Franzese, Jr., “[Empirical Strate
 
 More sources can be identified using websites like [CKAN](http://ckan.org/), the [Council of European Social Science Data Archives](http://www.cessda.org/), [DataMarket](http://datamarket.com/), [EUROLAB](http://www.gesis.org/das-institut/kompetenzzentren/european-data-laboratory/data-resources/) and [GESIS](http://www.gesis.org/das-institut/kompetenzzentren/european-data-laboratory/data-resources/data-for-comparative-research/), [ICPSR](http://www.icpsr.umich.edu/), [IPSAportal](http://ipsaportal.unina.it/?cat=16), the [Macro Data Guide](http://www.nsd.uib.no/macrodataguide/) and data libraries from your home universities (see e.g. the [Data Libary](http://www.ed.ac.uk/schools-departments/information-services/services/research-support/data-library) at the University of Edinburgh).
 
-> Data sources in **bold** are used in the course. Several country-level data sources are included in the **Quality of Government** (QOG) dataset.
+> Data sources in **bold** are used in the course. Several country-level data sources are included in the **Quality of Government** (QOG) dataset. Please consult the course material on data management before planning to merge or convert datasets!
 
 ## Intergovernmental organizations
 
