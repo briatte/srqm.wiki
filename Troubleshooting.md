@@ -1,5 +1,17 @@
 Here's a short list of issues with the teaching material and how to solve them.
 
+### Limited versions of Stata
+
+Small Stata will not be able to open large datasets.
+
+- Fix: switch to a flavour of Stata that supports unlimited observations (IC/MP/SE).
+
+### Memory limitations
+
+The course setup set `memory` to 500MB on Stata < 12, which might fail on very old computers.
+
+- Fix: increase the RAM of your computer.
+
 ### Updating the `tab_chi` package
 
 Week 6: the package update loop fails to see `tab_chi` because the command is called `tabchi`.
