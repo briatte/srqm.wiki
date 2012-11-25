@@ -2,6 +2,8 @@ The following list was inspired by Robert J. Franzese, Jr., “[Empirical Strate
 
 More sources can be identified using websites like [CKAN](http://ckan.org/), the [Council of European Social Science Data Archives](http://www.cessda.org/), [DataMarket](http://datamarket.com/), [EUROLAB](http://www.gesis.org/das-institut/kompetenzzentren/european-data-laboratory/data-resources/) and [GESIS](http://www.gesis.org/das-institut/kompetenzzentren/european-data-laboratory/data-resources/data-for-comparative-research/), [IPSAportal](http://ipsaportal.unina.it/?cat=16), the [Macro Data Guide](http://www.nsd.uib.no/macrodataguide/) and data libraries from your home universities (see e.g. the [Data Libary](http://www.ed.ac.uk/schools-departments/information-services/services/research-support/data-library) at the University of Edinburgh).
 
+> Data sources in **bold** are used in the course.
+
 ### Intergovernmental organizations
 
 - [Eurostat](http://epp.eurostat.ec.europa.eu/portal/page/portal/eurostat/home/)
@@ -14,21 +16,26 @@ More sources can be identified using websites like [CKAN](http://ckan.org/), the
 
 ### Nongovermental organizations
 
+> There is a ong list of NGOs producing measuremes of human rights, environmental performance and so on. Press freedom indexes are shown as an example.
+
 - [Freedom House](http://www.freedomhouse.org/template.cfm?page=274) (freedom of the press)
 - [Reporters Without Borders](http://en.rsf.org/) (Press Freedom Index)
 - [Transparency International](http://www.transparency.org/policy_research/surveys_indices) (corruption perception indexes)
 
 ### National providers
 
+> National sources includes census and polling data next to surveys.
+
 - United Kingdom:
 	- [Office of National Statistics](http://www.statistics.gov.uk/hub/index.html) (ONS)
-	- [UK Data Archive](http://www.data-archive.ac.uk/), browsable at [ESDS](http://www.esds.ac.uk/); see e.g. [British Social Attitudes](http://www.britsocat.com/) (BSA) or [British Household Panel Survey](http://www.iser.essex.ac.uk/survey/bhps) (BHPS)
+	- [UK Data Archive](http://www.data-archive.ac.uk/), browsable at [ESDS](http://www.esds.ac.uk/); see e.g. [British Social Attitudes](http://www.britsocat.com/) (BSA), [British Household Panel Survey](http://www.iser.essex.ac.uk/survey/bhps) (BHPS)
 	- [Survey Question Bank](http://www.surveynet.ac.uk/) (ESRC Survey Resources Network)
 - United States:
 	- [Census Bureau](http://www.census.gov/)
-	- [General Social Survey](http://www.norc.org/GSS/GSS+Resources.htm) (GSS)
+	- **[General Social Survey](http://www.norc.org/GSS/GSS+Resources.htm)** (GSS)
 	- [American National Election Studies](http://www.electionstudies.org/) (ANES)
 	- [Federal Reserve](http://research.stlouisfed.org/fred2/) (U.S. economic time series)
+	- [National Health Interview Survey](http://www.cdc.gov/nchs/nhis.htm) ([NHIS, NHCS/CDC](http://www.cdc.gov/nchs/))
 	- [Pew Research Center for the People & the Press](http://people-press.org/)
 	- [Pew Research Center's Social & Demographic Trends](http://pewsocialtrends.org/)
 	- [Cultural Policy & the Arts National Data Archive](http://www.cpanda.org/) (CPANDA)
@@ -39,13 +46,13 @@ More sources can be identified using websites like [CKAN](http://ckan.org/), the
 ### Comparative politics
 
 - [Parties and elections](http://www.parties-and-elections.de/) (elections and political parties in Europe since 1945)
-- [Comparative political data sets](http://www.ipw.unibe.ch/mitarbeiter/ru_armingeon/CPD_Set_en.asp) (politics and expenditures in OECD and European countries)
+- [Comparative Political Datasets](http://www.ipw.unibe.ch/content/team/klaus_armingeon/comparative_political_data_sets/index_ger.html) (politics and expenditures in OECD and European countries)
 - [ICPSR](http://www.icpsr.umich.edu/) (includes comparative datasets used by American political scientists)
 - [IPU](http://www.ipu.org/) (parliaments and electoral systems)
 - [Worldwide Elections](http://sshl.ucsd.edu/election/world.html) (electoral competition and outcomes)
 - [Comparative Study of Electoral Systems](http://www.umich.edu/~cses/)
 - [Comparative Manifestos](http://www.wzb.eu/zkd/dsl/pdf/manifesto-project.pdf) (pools parties’ election manifestos by election across several democracies)
-- [Quality of Government](http://www.qog.pol.gu.se/) (used in course)
+- **[Quality of Government](http://www.qog.pol.gu.se/)**
 - [Polity IV](http://www.systemicpeace.org/polity/polity4.htm) (regime characteristics and transitions)
 - [Comparative Policy Agendas](http://www.comparativeagendas.org/) (initially an [American project](http://www.policyagendas.org/))
 
@@ -53,12 +60,13 @@ More sources can be identified using websites like [CKAN](http://ckan.org/), the
 
 - [Afrobarometers](http://www.afrobarometer.org/)
 - [Eurobarometers](http://ec.europa.eu/public_opinion/index_en.htm) (EB)
-- [European Social Survey](http://www.europeansocialsurvey.org/) (ESS) (used in course)
-- [European Values Surveys](http://www.europeanvaluesstudy.eu/) (EVS) -- see [download guide](http://www.europeanvaluesstudy.eu/evs/data-and-downloads/manual_EVS_Zacat.pdf)
+- **[European Social Survey](http://www.europeansocialsurvey.org/)** (ESS)
+- [European Values Surveys](http://www.europeanvaluesstudy.eu/) (EVS) -- see [download guide](http://www.europeanvaluesstudy.eu/evs/data-and-downloads/manual_EVS_Zacat.pdf) and EVS/WVS integrated files
 - [International Social Survey Program](http://www.issp.org/) (ISSP)
-- [World Values Surveys](http://www.worldvaluessurvey.org/) (WVS)
+- **[World Values Surveys](http://www.worldvaluessurvey.org/)** (WVS)
 
 ### International relations
 
 - [SIPRI](http://databases.sipri.se/) (Stockholm International Peace Research Institute; world armament and disarmament)
 - [Correlates of War](http://www.correlatesofwar.org/) (includes Militarized Interstate Disputes)
+- [Foundational datasets](http://www.icpsr.umich.edu/icpsrweb/ICPSR/international.jsp#ir) (ICPSR)
