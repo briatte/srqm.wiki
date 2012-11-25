@@ -10,13 +10,14 @@ Small Stata will not be able to open large datasets.
 
 The course setup set `memory` to 500MB on Stata < 12, which might fail on very old computers.
 
-- Fix: increase the RAM of your computer.
+- Fix: increase the amount of RAM on your computer (1GB should be fine).
 
 ### Updating the `tab_chi` package
 
 Week 6: the package update loop fails to see `tab_chi` because the command is called `tabchi`.
 
-- Fix: None. The loop works, it just checks `tab_chi` even if it installed.
+- Fix #1: none needed (the loop works, it just checks `tab_chi` even if it installed).
+- Fix #2: the course setup contains a small fix that avoids that issue at startup.
 
 ### Renaming multiple variables with `ren`
 
