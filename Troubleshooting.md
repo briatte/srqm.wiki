@@ -1,16 +1,22 @@
 Here's a short list of issues with the teaching material and how to solve them.
 
+### Limited disk space
+
+The course requires approximately 100MB of disk space, and Stata itself requires around 500MB of disk space. Disk errors might occur if you run either at low disk space.
+
+- Fix: increase disk space to 1GB, and ideally to 2GB or more.
+
+### Limited memory
+
+The course setup set `memory` to 500MB on Stata < 12, which might fail on very old computers.
+
+- Fix: increase the amount of RAM on your computer; 1GB should be fine.
+
 ### Limited versions of Stata
 
 Small Stata will not be able to open large datasets.
 
 - Fix: switch to a flavour of Stata that supports unlimited observations (IC/MP/SE).
-
-### Memory limitations
-
-The course setup set `memory` to 500MB on Stata < 12, which might fail on very old computers.
-
-- Fix: increase the amount of RAM on your computer (1GB should be fine).
 
 ### Updating the `tab_chi` package
 
