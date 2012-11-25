@@ -2,59 +2,66 @@ The following list was inspired by Robert J. Franzese, Jr., “[Empirical Strate
 
 More sources can be identified using websites like [CKAN](http://ckan.org/), the [Council of European Social Science Data Archives](http://www.cessda.org/), [DataMarket](http://datamarket.com/), [EUROLAB](http://www.gesis.org/das-institut/kompetenzzentren/european-data-laboratory/data-resources/) and [GESIS](http://www.gesis.org/das-institut/kompetenzzentren/european-data-laboratory/data-resources/data-for-comparative-research/), [IPSAportal](http://ipsaportal.unina.it/?cat=16), the [Macro Data Guide](http://www.nsd.uib.no/macrodataguide/) and data libraries from your home universities (see e.g. the [Data Libary](http://www.ed.ac.uk/schools-departments/information-services/services/research-support/data-library) at the University of Edinburgh).
 
-> Data sources in **bold** are used in the course.
+> Data sources in **bold** are used in the course. Several country-level data sources are included in the **Quality of Government** (QOG) dataset.
 
-### Intergovernmental organizations
+## Intergovernmental organizations
 
 - [Eurostat](http://epp.eurostat.ec.europa.eu/portal/page/portal/eurostat/home/)
 - [International Monetary Fund](http://www.imf.org/external/data.htm) (IMF)
-- [World Bank](http://data.worldbank.org/) ([World Development Indicators](http://data.worldbank.org/indicator))
+- [World Bank](http://data.worldbank.org/) ([World Development Indicators](http://data.worldbank.org/indicator)) ([dedicated Stata command](http://data.worldbank.org/news/accessing-world-bank-open-data-in-stata))
 - [OECD](http://www.oecd.org/) ([OECD Health](http://www.oecd.org/health/healthdata), [OECD Social Expenditure](http://www.oecd.org/els/social/expenditure))
 - [ILO](http://www.ilo.org/dyn/lfsurvey/lfsurvey.home) (labour force surveys)
 - [United Nations](http://data.un.org/) ([Statistics Division](http://unstats.un.org/unsd/databases.htm), [Millennium Development Goals](http://mdgs.un.org/))
 -  [World Health Organization](http://data.euro.who.int/) (WHO) ([Global Health Observatory](http://www.who.int/gho/en/), [WHO Health for All Database](http://data.euro.who.int/hfadb/)); [Gapminder](http://www.gapminder.org/) (excellent graphing)
 
-### Nongovermental organizations
+## Nongovermental organizations
 
-> There is a ong list of NGOs producing measuremes of human rights, environmental performance and so on. Press freedom indexes are shown as an example.
+> There is a long list of profit and nonprofit sources producing measures of human rights, environmental performance, good government and so on. Examples shown for press freedom and corruption perception indexes.
 
+- [Economist Intelligence Unit](http://www.eiu.com/) (good governance indicators)
 - [Freedom House](http://www.freedomhouse.org/template.cfm?page=274) (freedom of the press)
 - [Reporters Without Borders](http://en.rsf.org/) (Press Freedom Index)
 - [Transparency International](http://www.transparency.org/policy_research/surveys_indices) (corruption perception indexes)
 
 ### National providers
 
-> National sources includes census and polling data next to surveys.
+> National sources includes census and polling data next to surveys. Examples shown for France, US and UK national providers.
 
 - United Kingdom:
+	- [British Election Study](http://www.essex.ac.uk/bes/) (BES)
+	- [Data.gov.uk](http://data.gov.uk/) (open data)
+	- [ESRC Survey Question Bank](http://www.surveynet.ac.uk/) (ESRC Survey Resources Network)
 	- [Office of National Statistics](http://www.statistics.gov.uk/hub/index.html) (ONS)
-	- [UK Data Archive](http://www.data-archive.ac.uk/), browsable at [ESDS](http://www.esds.ac.uk/); see e.g. [British Social Attitudes](http://www.britsocat.com/) (BSA), [British Household Panel Survey](http://www.iser.essex.ac.uk/survey/bhps) (BHPS)
-	- [Survey Question Bank](http://www.surveynet.ac.uk/) (ESRC Survey Resources Network)
+	- [UK Data Archive](http://www.data-archive.ac.uk/) (UKDA), browsable at [ESDS](http://www.esds.ac.uk/); see e.g. [British Social Attitudes](http://www.britsocat.com/) (BSA), [British Household Panel Survey](http://www.iser.essex.ac.uk/survey/bhps) (BHPS)
 - United States:
-	- [Census Bureau](http://www.census.gov/)
-	- **[General Social Survey](http://www.norc.org/GSS/GSS+Resources.htm)** (GSS)
 	- [American National Election Studies](http://www.electionstudies.org/) (ANES)
+	- [Bureau of Labor Statistics](http://www.bls.gov/data/) (BLS)
+	- [Census Bureau](http://www.census.gov/)
+	- [Cultural Policy & the Arts National Data Archive](http://www.cpanda.org/) (CPANDA)
+	- [Data.gov](http://www.data.gov/) (open data)
 	- [Federal Reserve](http://research.stlouisfed.org/fred2/) (U.S. economic time series)
+	- **[General Social Survey](http://www.norc.org/GSS/GSS+Resources.htm)** (GSS)
 	- **[National Health Interview Survey](http://www.cdc.gov/nchs/nhis.htm)** ([NHIS, NHCS/CDC](http://www.cdc.gov/nchs/))
 	- [Pew Research Center for the People & the Press](http://people-press.org/)
 	- [Pew Research Center's Social & Demographic Trends](http://pewsocialtrends.org/)
-	- [Cultural Policy & the Arts National Data Archive](http://www.cpanda.org/) (CPANDA)
 - France:
-	- [INSEE](http://www.insee.fr/) (very large and detailed data)
+	- [Data.gouv.fr](http://www.data.gouv.fr/) (open data)
+	- [INSEE](http://www.insee.fr/) (very large and detailed)
 	- [Réseau Quételet](http://www.reseau-quetelet.cnrs.fr/spip/) (strict access conditions)
 
 ### Comparative politics
 
 - [Parties and elections](http://www.parties-and-elections.de/) (elections and political parties in Europe since 1945)
+- [Comparative Manifestos](http://www.wzb.eu/zkd/dsl/pdf/manifesto-project.pdf) (pools parties’ election manifestos by election across several democracies)
+- [Comparative Policy Agendas](http://www.comparativeagendas.org/) (initially an [American project](http://www.policyagendas.org/))
 - [Comparative Political Datasets](http://www.ipw.unibe.ch/content/team/klaus_armingeon/comparative_political_data_sets/index_ger.html) (CPD; politics and expenditures in OECD and European countries)
+- [Comparative Study of Electoral Systems](http://www.umich.edu/~cses/) (CSES)
 - [ICPSR](http://www.icpsr.umich.edu/) (includes comparative datasets used by American political scientists)
 - [IPU](http://www.ipu.org/) (parliaments and electoral systems)
-- [Worldwide Elections](http://sshl.ucsd.edu/election/world.html) (electoral competition and outcomes)
-- [Comparative Study of Electoral Systems](http://www.umich.edu/~cses/) (CSES)
-- [Comparative Manifestos](http://www.wzb.eu/zkd/dsl/pdf/manifesto-project.pdf) (pools parties’ election manifestos by election across several democracies)
 - **[Quality of Government](http://www.qog.pol.gu.se/)** (QOG; institutions, development and more)
+- [Penn World Tables](https://pwt.sas.upenn.edu/) (precise estimation of real gross domestic product)
 - [Polity IV](http://www.systemicpeace.org/polity/polity4.htm) (regime characteristics and transitions)
-- [Comparative Policy Agendas](http://www.comparativeagendas.org/) (initially an [American project](http://www.policyagendas.org/))
+- [Worldwide Elections](http://sshl.ucsd.edu/election/world.html) (electoral competition and outcomes)
 
 ### Comparative public opinion
 
@@ -67,6 +74,7 @@ More sources can be identified using websites like [CKAN](http://ckan.org/), the
 
 ### International relations
 
-- [SIPRI](http://databases.sipri.se/) (Stockholm International Peace Research Institute; world armament and disarmament)
-- [Correlates of War](http://www.correlatesofwar.org/) (COW; includes Militarized Interstate Disputes)
-- [Foundational datasets](http://www.icpsr.umich.edu/icpsrweb/ICPSR/international.jsp#ir) (ICPSR)
+- [Peace Research Institute Oslo](http://www.prio.no/Data/) (PRIO; armed conflicts, conflict geography)
+- [Stockholm International Peace Research Institute](http://www.sipri.org/databases) (SIPRI; world armament and disarmament)
+- [Correlates of War](http://www.correlatesofwar.org/) (COW; Militarized Interstate Disputes and more)
+- [Foundational IR datasets](http://www.icpsr.umich.edu/icpsrweb/ICPSR/international.jsp#ir) (ICPSR)
