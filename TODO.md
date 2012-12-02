@@ -26,6 +26,7 @@
 
 ## For Week 12, beyond OLS (2) count models
 
+- http://www.dartmouth.edu/~blnchflr/papers/02_sjoe002.pdf
 - http://www.ats.ucla.edu/stat/stata/dae/nbreg.htm
 - http://www.soc.umn.edu/~knoke/pages/NotesS8811_LogisticRegression2011.pdf
 - http://data.princeton.edu/wws509/stata/overdispersion.html
