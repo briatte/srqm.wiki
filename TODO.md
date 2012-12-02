@@ -11,6 +11,14 @@
 
 ## Week 11
 
+// http://www.stata.com/capabilities/logistic-regression/
+// http://data.princeton.edu/wws509/stata/c3s8.html
+// predict pearson resid: rsta
+// collin instead of vif?
+// lroc: http://personalpages.manchester.ac.uk/staff/mark.lunt/stats/7_Binary/slides.pdf
+// ... and http://people.umass.edu/~biep640w/pdf/5.%20%20Logistic%20Regression%20Diagnostics.pdf
+
+    cap net install collin, from("http://www.ats.ucla.edu/stat/stata/ado/analysis/")
 
 ## Emails
 
