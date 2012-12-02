@@ -17,21 +17,27 @@
 | 4  | **Distributions** | NHIS   | Density:              `hist`, `kdensity`, `gr hbox`          | **[Project template][template]**    |
 |    |                  |         | Normality:            `symplot`, `pnorm`, `qnorm`, `gladder` |                                     |
 | 5  | **Estimation**   | NHIS    | Confidence intervals: `ci`, `prop`, `serrbar`                | **Draft No. 1**                     |
-|    |                  |         | Project tools:        `stab`, `repl`                         |                                     |
+|    |                  |         | Project tools:        `stab`, `repl`                         | Prelude to hypothesis tests         |
 | 6  | **Comparison**   | ESS     | Comparing means:    `ttest`, `prtest`, `gr dot`, `gr bar`    |                                     |
 |    |                  |         | Proportions:        `chi2`, `tabchi`, `tabodds`, `spineplot` |                                     |
 | 7  | **Correlation**  | QOG     | Correlation coefficients:  `corr`, `pwcorr`, `mkcorr`        |                                     |
 |    |                  |         | Correlation matrixes:      `sc`, `gr mat`                    |                                     |
-| 8  | **Modelling**    | QOG     | Ordinary least squares:  `reg`, `i.`, `predict`, `rvfplot`   |                                     |
-|    |                  |         | Visualization:             `lfit`, `lfitci`, `lowess`        |                                     |
-| 9  | **Linear regression**   | ESS | Standardized coefficients: `beta`                         | **Draft No. 2**                     |
+| 8  | **Modelling**    | QOG     | Ordinary least squares:  `reg`, `i.`, `predict`, `rvfplot`   | **Draft No. 2**                     |
+|    |                  |         | Visualization:             `lfit`, `lfitci`, `lowess`        | Prelude to regression models        |
+| 9  | **Linear regression**   | ESS | Standardized coefficients: `beta`                         |                                     |
 |    |                         |     | Model interpretation:      `leanout`, `estout`            |                                     |
 | 10 | **Logistic regression** | ESS | Log-odds, odds ratios:   `tabodds`, `logit`               |                                     |
 |    |                         |     | Marginal effects:        `margins`, `marginsplot`         |                                     |
-| 11 | **Diagnostics**  |        QOG | Residuals:                  `rsta`, , `avplot`            |                                     |
+| 11 | **Diagnostics**  |        QOG | Residuals:                  `rsta`, , `avplot`            | **Final paper**                     |
 |    |                  |            | Interactions:               `c.`, `#`, `vif`, `collin`    |                                     |
-| 12 | **Extensions**   |        GSS | Ordered logistic regression: `ologit`                     | **Final paper**                     |
+| 12 | **Extensions**   |        GSS | Ordered logistic regression: `ologit`                     |                                     |
 |    |                  |            | Corrected standard errors: `bootstrap`, `cluster`, `xt`   |                                     |
+
+(*) Slides: introduction, setup, logistics (pick up student representative and upload contact details to ENTG; review slides and material).
+
+[planning]: http://goo.gl/BJHkQ
+[projects]: http://goo.gl/brYmB
+[template]: http://goo.gl/7u8oa
 
 # Sections
 
@@ -50,12 +56,6 @@ Sections are (course sessions), slides parts and *Stata Guide* segments. The fin
    - Stata Guide (7) sessions 10 and 12: logistic regression
 - Paper instructions
    - Stata Guide (8) sessions 5, 9 and 12: paper guide
-  
-(*) Slides: introduction, setup, logistics (pick up student representative and upload contact details to ENTG; review slides and material).
-
-[planning]: http://goo.gl/BJHkQ
-[projects]: http://goo.gl/brYmB
-[template]: http://goo.gl/7u8oa
 
 # Structure of do-files
 
