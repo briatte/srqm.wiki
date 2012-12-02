@@ -48,8 +48,7 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 	- [Federal Reserve](http://research.stlouisfed.org/fred2/) (U.S. economic time series)
 	- **[General Social Survey](http://www.norc.org/GSS/GSS+Resources.htm)** (GSS)
 	- **[National Health Interview Survey](http://www.cdc.gov/nchs/nhis.htm)** ([NHIS, NHCS/CDC](http://www.cdc.gov/nchs/))
-	- [Pew Research Center for the People & the Press](http://people-press.org/)
-	- [Pew Research Center's Social & Demographic Trends](http://pewsocialtrends.org/)
+	- [Pew Research](http://pewresearch.org/) ([American Life & Internet](http://www.pewinternet.org/), [People & the Press](http://people-press.org/), [Social & Demographic Trends](http://pewsocialtrends.org/))
 - France:
 	- [Data.gouv.fr](http://www.data.gouv.fr/) (open data)
 	- [INSEE](http://www.insee.fr/) (very large and detailed)
