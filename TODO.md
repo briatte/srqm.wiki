@@ -1,32 +1,7 @@
-- amend `check course` to support `week5a week5b` instead of `draft1` etc.
-- debug `c:\ado\plus` writing error 699 (err no)
-- slides: papers on ESS and QOG?
-- redeploy `[[srqm]]` command?
+- add exp() and lowess, remove rvpplot and finalize slides for week8
+- move readings from F+T to previous session (read in advance)
 
-## Slides
-1. intro
-  a. gen
-  b. course
-  c. setup
-2. building a data workflow
-  a. stata code
-  b. data
-  c. distributions: su, hist, etc.
-  -- A1
-3. hypothesis testing
-  a. ci
-  b. ttest, prtest
-  c. tab, chi2, tabchi tabodds
-  d. corr
-  -- A2
-4. regression modelling
-  a. linear
-  b. nonlinear
-  c. interactions and margins
-  d. diagnostics and extension
-  -- A3
-
-### Week 9
+## Week 9
 
 % http://www.kenbenoit.net/courses/iqrm/IQRM_Week7_Comparing.pdf
 % http://personalpages.manchester.ac.uk/staff/mark.lunt/stats/4_Hypothesis_testing_and_power/practical.pdf
@@ -34,18 +9,15 @@
 % http://gabrielr.bol.ucla.edu/soc210a_f09/w7.pdf
 % http://faculty.washington.edu/cadolph/321/321lec8.pdf
 
+## Week 11
+
+
 ## Emails
 
-1. A0 pre: bring laptop and empty USB key
-2. A0 post: setup, delegates, deadlines
-3. A1 pre (+ personal)
-4. A1 post
-5. A2 pre
-6. A2 post (+ personal)
-7. A3 pre
-8. A3 post (+ personal)
-
-Total: approx. 12 with extras
+1. A0 setup: bring laptop and empty USB key
+2. A1 feedback and grade
+3. A2 feedback and grade
+4. A3 feedback and grade
 
 * * *
 
