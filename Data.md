@@ -73,6 +73,7 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 ## Comparative public opinion
 
 - [Afrobarometers](http://www.afrobarometer.org/)
+- [Arab Barometer](http://www.arabbarometer.org/)
 - [Eurobarometers](http://ec.europa.eu/public_opinion/index_en.htm) (EB)
 - **[European Social Survey](http://www.europeansocialsurvey.org/)** (ESS)
 - [European Values Surveys](http://www.europeanvaluesstudy.eu/) (EVS) -- see [download guide](http://www.europeanvaluesstudy.eu/evs/data-and-downloads/manual_EVS_Zacat.pdf) and EVS/WVS integrated files
