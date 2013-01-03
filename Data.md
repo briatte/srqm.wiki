@@ -77,9 +77,9 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 - [Arab Barometer](http://www.arabbarometer.org/)
 - [Eurobarometers](http://ec.europa.eu/public_opinion/index_en.htm) (EB)
 - **[European Social Survey](http://www.europeansocialsurvey.org/)** (ESS)
-- [European Values Surveys](http://www.europeanvaluesstudy.eu/) (EVS) -- see [download guide](http://www.europeanvaluesstudy.eu/evs/data-and-downloads/manual_EVS_Zacat.pdf) and EVS/WVS integrated files
+- [European Values Surveys](http://www.europeanvaluesstudy.eu/) (EVS) -- see [download guide](http://info1.gesis.org/EVS/Documentation/ZACAT_Download_Help.pdf)
 - [International Social Survey Program](http://www.issp.org/) (ISSP)
-- **[World Values Surveys](http://www.worldvaluessurvey.org/)** (WVS)
+- **[World Values Surveys](http://www.worldvaluessurvey.org/)** (WVS) -- includes WVS/EVS integrated files
 
 ## International relations
 
