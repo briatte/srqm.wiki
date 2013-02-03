@@ -66,7 +66,6 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 - [IQSS](http://dvn.iq.harvard.edu/dvn/) (datasets used by U.S. political scientists)
 - [National Bureau of Economic Research](http://www.nber.org/data/) (international development and trade)
 - [ParlGov](http://parlgov.org/) (extensive data on EU and most OECD parties, elections and cabinets, by Döring and Manow)
-- [Parties and elections](http://www.parties-and-elections.de/) (elections and political parties in Europe since 1945)
 - [Penn World Tables](https://pwt.sas.upenn.edu/) (precise estimation of real gross domestic product)
 - [Polity IV](http://www.systemicpeace.org/polity/polity4.htm) (regime characteristics and transitions)
 - **[Quality of Government](http://www.qog.pol.gu.se/)** (QOG; institutions, development and more)
