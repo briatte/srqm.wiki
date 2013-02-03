@@ -67,6 +67,7 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 - [National Bureau of Economic Research](http://www.nber.org/data/) (international development and trade)
 - [ParlGov](http://parlgov.org/) (extensive data on EU and most OECD parties, elections and cabinets, by Döring and Manow)
 - [Penn World Tables](https://pwt.sas.upenn.edu/) (precise estimation of real gross domestic product)
+- [Political Data Yearbook](http://www.politicaldatayearbook.com/) (ECPR)
 - [Polity IV](http://www.systemicpeace.org/polity/polity4.htm) (regime characteristics and transitions)
 - **[Quality of Government](http://www.qog.pol.gu.se/)** (QOG; institutions, development and more)
 - [Worldwide Elections](http://sshl.ucsd.edu/election/world.html) (electoral competition and outcomes)
