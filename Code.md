@@ -27,7 +27,7 @@
 |    |                  |         | Correlation coefficients:  `corr`, `pwcorr`, `mkcorr`        |                                     |
 |    |                  |         | Correlation matrixes:      `sc`, `gr mat`                    |                                     |
 | 8  | **Modelling**    | QOG     | _Review: correlation and significance tests_                 | Template #2                         |
-|    |                  |         | Ordinary least squares:  `reg`, `i.`, `predict`, `rvfplot`   |                                     |
+|    |                  |         | Least squares:  `reg`, `i.`, `predict`, `rvfplot`            |                                     |
 |    |                  |         | Visualization:             `lfit`, `lfitci`, `lowess`        |                                     |
 | 9  | **Linear regression**   | ESS | _Review: linear fitting_                                  | __Paper #2__                        |
 |    |                         |     | Standardized coefficients: `beta`                         |                                     |
@@ -36,11 +36,11 @@
 |    |                         |     | Odds ratios:             `tabodds`                        |                                     |
 |    |                         |     | Marginal effects:        `logit`, `ologit`                |                                     |
 | 11 | **Diagnostics**  |        QOG | _Review: linear and logistic regression_                  | Revisions #2                        |
-|    |                  |            | Residuals:                  `rsta`, , `avplot`            |                                     |
-|    |                  |            | Interactions:               `c.`, `#`, `vif`, `collin`    |                                     |
+|    |                  |            | Residuals:                  `rsta`, `avplot`              |                                     |
+|    |                  |            | Interactions:               `vif`, `collin`, `c.`, `#`    |                                     |
 | 12 | **Final paper**  |        GSS | _Review: Linear and logistic regression_                  | Template #3                         |
 |    |                  |            | Marginal effects: `margins`, `marginsplot`                |                                     |
-|    |                  |            |                                                           |                                     |
+|    |                  |            | Panel effects: `xtset`,  `xtreg`, `xtlogit`, `re`, `fe`   |                                     |
 | 13 |                  |            |                                                           | __Paper #3__                        |
 
 Note: the `repl` command is still in the works.
