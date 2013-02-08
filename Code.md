@@ -12,8 +12,8 @@
 |    |                  |         | Subsetting:           `keep`, `drop`, `if`, `mi()`           |                                     |
 | 3  | **Variables**    | WVS     | Summarizing:          `su`, `fre`, `tab`, `tabstat`, `bys`   |                                     |
 |    |                  |         | Tabulating:           `tab, gen()`, `tab, summ()`, `table`   |                                     |
-|    |                  |         | Recoding:             `gen`, `clonevar`, `replace`, `recode`, `irecode`, `ren`  |                                     |
-|    |                  |         | Encoding:             `la`, `decode`, `encode`               |                                     |
+|    |                  |         | Recoding:             `gen`, `clonevar`, `ren`, `replace`    |                                     |
+|    |                  |         | Encoding:             `la`, `recode`, `irecode`, `decode`, `encode` |                              |
 | 4  | **Distributions** | NHIS   | Density:              `hist`, `kdensity`, `gr hbox`          |                                     |
 |    |                  |         | Normality:            `symplot`, `pnorm`, `qnorm`, `gladder` |                                     |
 | 5  | **Estimation**   | NHIS    | Confidence intervals: `ci`, `prop`, `serrbar`                | **Draft No. 1**                     |
