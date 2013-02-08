@@ -2,22 +2,22 @@
 
 | #  | Topics           | Data    | Essential commands                                           | Project                             |
 |:---|:-----------------|---------|:-------------------------------------------------------------|-------------------------------------|
-| 1  | **Introduction** |         | Folder navigation:    `cd`, `ls`, `mkdir`                    | **Introduction**: [planning][planning] |
-|    |                  |         | File navigation:      `browse`, `do edit`                    |                                     |
+| 1  | **Introduction** |         | Folder navigation:    `cd`, `ls`, `mkdir`                    | setup (1/2)                         |
+|    |                  |         | File navigation:      `browse`, `do edit`                    | __delegate__                        |
 |    |                  |         | Command execution:    `do`, `run`, `log`                     |                                     |
 |    |                  |         | Command installation: `adopath`, `ssc install`               |                                     |
-| 2  | **Datasets**     | NHIS    | Data load:            `use`, `clear`, `svyset`               | **Projects**: [list][projects], [template][template] |
-|    |                  |         | Data description:     `lookfor` `d`, `codebook`              |                                     |
+| 2  | **Datasets**     | NHIS    | Data load:            `use`, `clear`, `svyset`               | setup (2/2)                         |
+|    |                  |         | Data description:     `lookfor` `d`, `codebook`              | __coursework__                      |
 |    |                  |         | Missing values:       `count`, `li`, `in`, `misstable`       |                                     |
 |    |                  |         | Subsetting:           `keep`, `drop`, `if`, `mi()`           |                                     |
-| 3  | **Variables**    | WVS     | Summarizing:          `su`, `fre`, `tab`, `tabstat`, `bys`   |                                     |
-|    |                  |         | Tabulating:           `tab, gen()`, `tab, summ()`, `table`   |                                     |
+| 3  | **Variables**    | WVS     | Summarizing:          `su`, `fre`, `tab`, `tabstat`, `bys`   | [projects][projects] (1/3)          |
+|    |                  |         | Tabulating:           `tab, gen()`, `tab, summ()`, `table`   | keywords, groups (1/2), __deadline__|
 |    |                  |         | Recoding:             `gen`, `clonevar`, `ren`, `replace`    |                                     |
 |    |                  |         | Encoding:             `la`, `recode`, `irecode`, `decode`, `encode` |                              |
-| 4  | **Distributions** | NHIS   | Density:              `hist`, `kdensity`, `gr hbox`          |                                     |
-|    |                  |         | Normality:            `symplot`, `pnorm`, `qnorm`, `gladder` |                                     |
-| 5  | **Estimation**   | NHIS    | Confidence intervals: `ci`, `prop`, `serrbar`                | **Draft No. 1**                     |
-|    |                  |         | Project tools:        `stab`, `repl`                         | Prelude to hypothesis tests         |
+| 4  | **Distributions** | NHIS   | Density:              `hist`, `kdensity`, `gr hbox`          | [projects][projects] (2/3)          |
+|    |                  |         | Normality:            `symplot`, `pnorm`, `qnorm`, `gladder` | groups (2/2), examples, __template__|
+| 5  | **Estimation**   | NHIS    | Confidence intervals: `ci`, `prop`, `serrbar`                | [projects][projects] (3/3)          |
+|    |                  |         | Project tools:        `stab`, `repl`                         | projects, sharing, __draft #1__     |
 | 6  | **Comparison**   | ESS     | Comparing means:    `ttest`, `prtest`, `gr dot`, `gr bar`    |                                     |
 |    |                  |         | Proportions:        `chi2`, `tabchi`, `tabodds`, `spineplot` |                                     |
 | 7  | **Correlation**  | QOG     | Correlation coefficients:  `corr`, `pwcorr`, `mkcorr`        |                                     |
@@ -35,8 +35,10 @@
 
 (*) Slides: introduction, setup, logistics (pick up student representative and upload contact details to ENTG; review slides and material).
 
+[projects]: http://goo.gl/fvd3L
+[readings]: http://f.briatte.org/teaching/quanti/
 [planning]: http://goo.gl/BJHkQ
-[projects]: http://goo.gl/brYmB
+[projects2012]: http://goo.gl/brYmB
 [template]: http://goo.gl/7u8oa
 
 # Sections
