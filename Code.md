@@ -47,9 +47,6 @@ Note: the `repl` command is still in the works.
 
 [projects]: http://goo.gl/fvd3L
 [readings]: http://f.briatte.org/teaching/quanti/
-[planning]: http://goo.gl/BJHkQ
-[projects2012]: http://goo.gl/brYmB
-[template]: http://goo.gl/7u8oa
 
 ## Code structure
 
@@ -82,7 +79,7 @@ Note: the `repl` command is still in the works.
 * COMMANDS
   * Tip (1): Get to learn some syntax
   * Tip (2): Run all lines in sequential order
-  * Tip (3): Keyboard shortcuts for Mac (Win)
+  * Tip (3): Keyboard shortcuts for Mac / Win
   * Tip (4): Command navigation
   * Tip (5): Run multiple lines together
 * SETUP
@@ -92,23 +89,31 @@ Note: the `repl` command is still in the works.
   * (4) Working directory
   * (5) Log
 * DATASETS
+  * (1) List datasets
+  * (2) European Social Survey Round 4, 2008
+  * (3) Quality of Government, 2011
+  * (4) World Values Survey, 2000
+  * (5) General Social Survey, 2010
+  * (6) Search across datasets
 * HELP
 * END
 
-~ 477 lines
+~ 585 lines
 
 ## `week2.do`
 
-* DATA
+* DATA DESCRIPTION
   * Finding variables
   * Subsetting to cross-sectional format
   * Survey weights
 * VARIABLE MANIPULATION
+  * Dependent variable: Body Mass Index
   * Labelling a variable
   * Summary statistics
   * Visualization
   * Logical expressions
 * INDEPENDENT VARIABLES
+  * Summarizing over categories
   * Visualization over categories
 * FINALIZING A DATASET
   * Patterns of missing values
