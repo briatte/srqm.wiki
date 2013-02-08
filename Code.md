@@ -33,7 +33,7 @@
 | 12 | **Final paper**  |        GSS | Linear and logistic regression                            | **Final paper**                     |
 |    |                  |            | Feedback and extensions                                   |                                     |
 
-(*) Slides: introduction, setup, logistics (pick up student representative and upload contact details to ENTG; review slides and material).
+Note: the `repl` command is still in the works.
 
 [projects]: http://goo.gl/fvd3L
 [readings]: http://f.briatte.org/teaching/quanti/
