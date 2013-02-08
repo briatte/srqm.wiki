@@ -3,7 +3,7 @@
 | #  | Topics           | Data    | Essential commands                                           | Project                             |
 |:---|:-----------------|---------|:-------------------------------------------------------------|-------------------------------------|
 | 1  | **Introduction** |         | Folder navigation:    `cd`, `ls`, `mkdir`                    | setup (1/2)                         |
-|    |                  |         | File navigation:      `browse`, `do edit`                    | __delegate__                        |
+|    |                  |         | File navigation:      `browse`, `doedit`                     | __delegate__                        |
 |    |                  |         | Command execution:    `do`, `run`, `log`                     |                                     |
 |    |                  |         | Command installation: `adopath`, `ssc install`               |                                     |
 | 2  | **Datasets**     | NHIS    | Data load:            `use`, `clear`, `svyset`               | setup (2/2)                         |
