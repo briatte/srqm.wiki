@@ -7,12 +7,12 @@
 |    |                  |         | Command execution:    `do`, `run`, `log`                     |                                     |
 |    |                  |         | Command installation: `adopath`, `ssc install`               |                                     |
 | 2  | **Datasets**     | NHIS    | Data load:            `use`, `clear`, `svyset`               | **Projects**: [list][projects], [template][template] |
-|    |                  |         | Data description:     `lookfor` `d`, `codebook`, `ren`       |                                     |
+|    |                  |         | Data description:     `lookfor` `d`, `codebook`              |                                     |
 |    |                  |         | Missing values:       `count`, `li`, `in`, `misstable`       |                                     |
 |    |                  |         | Subsetting:           `keep`, `drop`, `if`, `mi()`           |                                     |
 | 3  | **Variables**    | WVS     | Summarizing:          `su`, `fre`, `tab`, `tabstat`, `bys`   |                                     |
 |    |                  |         | Tabulating:           `tab, gen()`, `tab, summ()`, `table`   |                                     |
-|    |                  |         | Recoding:             `gen`, `replace`, `recode`, `irecode`  |                                     |
+|    |                  |         | Recoding:             `gen`, `clonevar`, `replace`, `recode`, `irecode`, `ren`  |                                     |
 |    |                  |         | Encoding:             `la`, `decode`, `encode`               |                                     |
 | 4  | **Distributions** | NHIS   | Density:              `hist`, `kdensity`, `gr hbox`          |                                     |
 |    |                  |         | Normality:            `symplot`, `pnorm`, `qnorm`, `gladder` |                                     |
