@@ -7,12 +7,15 @@ Links on data visualization.
 * [Edward Tufte](http://www.edwardtufte.com/tufte/), *[The Visual Display of Quantitative Information](http://www.edwardtufte.com/tufte/books_vdqi)*
 * [Nathan Yau](http://flowingdata.com/), *[Visualize This](http://book.flowingdata.com/)*
 
+## Books with R
+
+* Winston Chang, _[R Graphics Cookbook](http://shop.oreilly.com/product/0636920023135.do)_ (check also [the wiki](http://www.cookbook-r.com/))
+* Hadley Wickham, [ggplot2](http://docs.ggplot2.org/current/) (try the docs rather than [the book](http://www.amazon.com/gp/product/0387981403))
+
 ## Courses with R
 
 * Christopher Adolph, [Visualizing Data](http://faculty.washington.edu/cadolph/index.php?page=22)
 * Hadley Wickham, [Data visualisation](http://had.co.nz/stat645/)
-  * *ibid.*, _ggplot2_ book
-  * Winston Chang, *R Graphics Cookbook*
 
 ## Websites
 
