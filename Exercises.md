@@ -1,3 +1,5 @@
+There are exercises at the end of the weekly slides. Here are some more.
+
 ## Session 2
 
 Find the variables holding country names, World Bank country codes and GDP. For how many countries is there no available measure? Which countries are these?
