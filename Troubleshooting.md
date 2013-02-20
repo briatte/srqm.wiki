@@ -1,10 +1,18 @@
 Here's a short list of issues with the teaching material and how to solve them.
 
+### Incompatible datasets
+
+The course used Stata 12 datasets until 2013. These will not open on older versions of Stata.
+
+- Fix #1: download the datasets again.
+- Fix #2: run the `dataprep` ado-file (loads with the course; will fix all but `ess2008` and `nhis2009`).
+
 ### Limited disk space
 
 The course requires approximately 100MB of disk space, and Stata itself requires around 500MB of disk space. Disk errors might occur if you run either at low disk space.
 
-- Fix: increase disk space to 1GB, and ideally to 2GB or more.
+- Fix #1: increase disk space to 1GB, ideally to 2GB or more.
+- Fix #2: run from a USB key, perhaps.
 
 ### Limited memory
 
