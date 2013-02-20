@@ -1,10 +1,20 @@
-Welcome to the [SRQM](http://f.briatte.org/teaching/quanti/) wiki, where I dump everything that is not directly part of the course material. This wiki is part of the [course repository](https://github.com/briatte/srqm/), hosted at the awesome GitHub and [GitHub Pages](http://f.briatte.org/srqm).
+Welcome to the [SRQM](http://f.briatte.org/teaching/quanti/) wiki.
 
-* [[BuRd]] scheme
-* [[Code]] overview
-* [[Data]] sources
-* [Course webpage](http://f.briatte.org/teaching/quanti/) (links to teaching material for students)
-* [Course blog](http://srqm.tumblr.com/)
+Here is where I dump everything that is not directly part of the course material. This wiki is part of the [course repository](https://github.com/briatte/srqm/), for which there is also a [GitHub page](http://f.briatte.org/srqm).
+
+Your best shot for random trivia is probably the [course blog](http://srqm.tumblr.com/). The pages below are mostly additional bibliographies and technical documentation.
+
+## Course material
+
+* [[BuRd]] graphics scheme for Stata
+* [[Code]] overview (cited in the `README` file of the `code/` folder)
+* [[Data]] sources (cited in the `README` file of the `data/` folder)
+* [[Exercises]] from the class (cited in the `README` file of the `course/` folder)
+* [[Outline]] from the slides << __planned for deletion__
+* [[TODO]] list
+* [[Troubleshooting]] for the 'Teaching Pack' (cited in the `README` file of the `SRQM` folder)
+
+The `README` file of the `setup/` folder is the main document on the course commands.
 
 ## Links
 
