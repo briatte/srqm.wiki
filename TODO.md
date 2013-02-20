@@ -1,3 +1,7 @@
+## Wiki
+
+The R stuff will migrate to another wiki when ready. The non-Stata non-R stuff is also planned for migration.
+
 - add exp() and lowess, remove rvpplot and finalize slides for week8
 - move readings from F+T to previous session (read in advance)
 
