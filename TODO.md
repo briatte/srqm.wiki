@@ -1,6 +1,12 @@
 ## Wiki
 
-The R stuff will migrate to another wiki when ready. The non-Stata non-R stuff is also planned for migration.
+Find a way to migrate wiki pages where it makes most sense:
+
+* R to `ida`
+* Stata to `srqm`
+* else to website (incl. data, viz, math, stats books)
+
+## Misc.
 
 - add exp() and lowess, remove rvpplot and finalize slides for week8
 - move readings from F+T to previous session (read in advance)
