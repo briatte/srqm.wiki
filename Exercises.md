@@ -2,6 +2,42 @@ There are exercises at the end of the weekly slides. Here are some more.
 
 ## Session 2
 
+Load the European Social Survey 2008 dataset and find all variables on discrimination.
+
+    use data/ess2008, clear
+    lookfor discrim
+
+How many countries are there in the dataset?
+
+    lookfor country
+    codebook cntry
+
+Load the Quality of Government 2011 dataset and find all variables on corruption. Which one has the most observations?
+
+    use data/qog2011, clear
+    lookfor corrupt
+    codebook gir_acrl hf_corrupt iag_rltc irai_tac ti_* wbgi_*, c
+
+Variable `wbgi_cce` seems like a good candidate.
+
+## Session 3
+
+Load the European Social Survey 2008 dataset and find the variable measuring left/right political positioning. How continuous is the measurement?
+
+    use data/ess2008, clear
+    lookfor left
+    fre lrscale
+￼￼￼
+Load the Quality of Government 2011 dataset and find all variables on democracy. Which measure seems most reliable?
+
+    use data/qog2011, clear
+    lookfor democ regime
+    codebook ht_regtype gol_polreg, c
+
+I would personally go for a logical (i.e. binary) rather than continuous measure.
+
+## Session 4
+
 Find the variables holding country names, World Bank country codes and GDP. For how many countries is there no available measure? Which countries are these?
 
     use datasets/qog2011, clear
@@ -22,4 +58,3 @@ Do majoritarian electoral regimes (`gol_est2`) lead to significantly more or les
     tab gol_est2, summ(gol_enep)
     tab gol_est2, gen(esys_)
     ttest gol_enep, by(esys_1)
-
