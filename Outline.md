@@ -20,26 +20,11 @@ Sections are (course sessions), slides parts and *Stata Guide* segments. The fin
 
 Sessions start with theory, review or example, end with readings or instructions
 
-1. Intro                                  --
-  - 1.1 (intro) course
-  - 1.2 (intro) setup
-  - 1.3 (intro) Stata
-  - 1.4 readings: SG 1
-2. Data                                   --
-  - 2.1 (theory) types
-  - 2.2 Sources
-  - 2.3 Variables
-  - 2.4 __projects__ (list, template)
-3. Variables                              --
-  - 3.1 (theory) types
-  - 3.2 Recodes
-  - 3.3 Descriptive stats
-  - 3.4 readings: SG 2
-4. Distributions                          --
-  - 4.1 (review) of variable types
-  - 4.2 Normality
-  - 4.3 Transformations
-  - 4.4 readings: SG 3
+1. Intro (24 slides)
+2. Data (25 slides)
+3. Variables (7 slides)
+4. Distributions (~ 20 variables)
+
 5. Estimation                             -- The Prophecy
   - 5.1 (review) of data, vars, distribs
   - 5.2 Standard error
