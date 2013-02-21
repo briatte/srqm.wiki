@@ -20,6 +20,20 @@ Load the Quality of Government 2011 dataset and find all variables on corruption
 
 Variable `wbgi_cce` seems like a good candidate.
 
+## Session 2 (extras)
+
+Find the variables holding country names, World Bank country codes and GDP. For how many countries is there no available measure? Which countries are these?
+
+    use datasets/qog2011, clear
+    lookfor country gdp
+    count if mi(wdi_gdp)
+    li cname if mi(wdi_gdp)
+
+The U.S. Navy spends around $2bn/year on fuel; how many countries have a GDP smaller than the U.S. Navy fuel consumption?
+
+    use datasets/qog2011, clear
+    li cname if wdi_gdp/10^9 < 2`
+
 ## Session 3
 
 Load the European Social Survey 2008 dataset and find the variable measuring left/right political positioning. How continuous is the measurement?
@@ -38,17 +52,28 @@ I would personally go for a logical (i.e. binary) rather than continuous measure
 
 ## Session 4
 
-Find the variables holding country names, World Bank country codes and GDP. For how many countries is there no available measure? Which countries are these?
+Both exercises use the Quality of Government dataset.
 
     use datasets/qog2011, clear
-    lookfor country gdp
-    count if mi(wdi_gdp)
-    li cname if mi(wdi_gdp)
 
-The U.S. Navy spends around $2bn/year on fuel; how many countries have a GDP smaller than the U.S. Navy fuel consumption?
+What countries have much more females in government?
 
-    use datasets/qog2011, clear
-    li cname if wdi_gdp/10^9 < 2`
+    lookfor female
+    gr box gid_fgm, mark(1, mlab(ccodealp))
+
+How is the female-to-male income ratio distributed?
+
+    hist gid_rfmi, normal
+    su gid_rfmi, d
+
+It's rather normally distributed, with a slight negative skew (the mean and the median are less than two percentage points away, and skewness is at -.3).
+
+Same question with confidence variables.
+
+    d wvs_e069*
+    tabstat wvs_e069*, s(skew kurt) c(s)
+
+Confidence in churches and the United Nations are good candidates for approximations of the normal distribution.
 
 ## Session 8
 
