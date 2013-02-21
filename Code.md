@@ -98,7 +98,7 @@ Note: the `repl` command is still in the works.
 * HELP
 * END
 
-~ 585 lines
+~ 580 lines
 
 ## `week2.do`
 
@@ -120,7 +120,7 @@ Note: the `repl` command is still in the works.
   * Subsetting
 * END
 
-~ 370 lines
+~ 380 lines
 
 ## `week3.do`
 
@@ -138,4 +138,45 @@ Note: the `repl` command is still in the works.
 * FINALIZING THE DATASET
 * END
 
-~ 350 lines
+~ 370 lines
+
+## `week4.do`
+
+* DATA DESCRIPTION
+  * Dependent variable: Body Mass Index
+  * Independent variables
+* DISTRIBUTION
+  * Standard deviation
+  * Outliers
+* NORMALITY
+  * Visual assessment
+  * Formal assessment
+  * Variable transformation
+  * Comparison plot
+* SAMPLING ERROR
+  * Confidence intervals with means
+  * Confidence intervals with proportions
+* END
+
+~ 390 lines
+
+## `week5.do`
+
+* DATA DESCRIPTION
+  * Dependent variable: Body Mass Index
+  * Breakdowns
+  * Independent variables
+  * Subsetting
+  * Normality
+* CONFIDENCE INTERVALS
+  * IV: Age
+  * IV: Gender
+  * IV: Race
+  * IV: Education
+  * IV: Income
+  * IV: Health insurance
+  * IV: Health affordability
+* EXPORT RESULTS
+* END
+
+~ 340 lines
