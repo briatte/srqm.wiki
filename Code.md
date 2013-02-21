@@ -1,47 +1,57 @@
-## Timeline
+## Course structure
 
-| #  | Topics           | Data    | Essential commands                                           | Projects                            |
-|:---|:-----------------|---------|:-------------------------------------------------------------|:------------------------------------|
-| 1  | **Introduction** |         | Folder navigation:    `cd`, `ls`, `mkdir`                    | [Setup](readings) (1/2)             |
-|    |                  |         | File navigation:      `browse`, `doedit`                     | __Elect delegate__                  |
-|    |                  |         | Command execution:    `do`, `run`, `log`                     |                                     |
-|    |                  |         | Command installation: `adopath`, `ssc install`               |                                     |
-| 2  | **Datasets**     | NHIS    | Data load:            `use`, `clear`, `svyset`               | [Setup](readings) (2/2)             |
-|    |                  |         | Data description:     `lookfor` `d`, `codebook`              | __Set coursework__                  |
-|    |                  |         | Missing values:       `count`, `li`, `in`, `misstable`       |                                     |
-|    |                  |         | Subsetting:           `keep`, `drop`, `if`, `mi()`           |                                     |
-| 3  | **Variables**    | WVS     | Summarizing:          `su`, `fre`, `tab`, `tabstat`, `bys`   | [Projects][Projects] (1/3)          |
-|    |                  |         | Tabulating:           `tab, gen()`, `tab, sum()`, `table`    | Deadlines, keywords, draft groups   |
-|    |                  |         | Recoding:             `gen`, `clonevar`, `ren`, `replace`    |                                     |
-|    |                  |         | Encoding:      `la`, `recode`, `irecode`, `decode`, `encode` |                                     |
-| 4  | **Distributions** | NHIS   | _Review: data management_                                    | [Projects][projects] (2/3)          |
-|    |                   |        | Density:              `hist`, `kdensity`, `gr hbox`          | Template #1, examples, final groups |
-|    |                   |        | Normality:            `symplot`, `pnorm`, `qnorm`, `gladder` |                                     |
-| 5  | **Estimation**   | NHIS    | _Review: distributions and variable transformation_          | [Projects][projects] (3/3)          |
-|    |                  |         | Confidence intervals: `ci`, `prop`, `serrbar`                | __Paper #1__; sharing; final projects |
-|    |                  |         | Project tools:        `stab`, `repl`                         |                                     |
-| 6  | **Comparison**   | ESS     | _Review: estimation and inference_                           | Feedback #1                         |
-|    |                  |         | Comparing means:    `ttest`, `prtest`, `gr dot`, `gr bar`    |                                     |
-|    |                  |         | Proportions:        `chi2`, `tabchi`, `V`, `spineplot`       |                                     |
-| 7  | **Correlation**  | QOG     | _Review: comparison and significance tests_                  | Revisions #1                        |
-|    |                  |         | Correlation coefficients:  `corr`, `pwcorr`, `mkcorr`        |                                     |
-|    |                  |         | Correlation matrixes:      `sc`, `gr mat`                    |                                     |
-| 8  | **Modelling**    | QOG     | _Review: correlation and significance tests_                 | Template #2                         |
-|    |                  |         | Least squares:  `reg`, `i.`, `predict`, `rvfplot`            |                                     |
-|    |                  |         | Visualization:             `lfit`, `lfitci`, `lowess`        |                                     |
-| 9  | **Linear regression**   | ESS | _Review: linear fitting_                                  | __Paper #2__                        |
-|    |                         |     | Standardized coefficients: `beta`                         |                                     |
-|    |                         |     | Model interpretation:      `leanout`, `estout`            |                                     |
-| 10 | **Logistic regression** | ESS | _Review: regression modelling_                            | Feedback #2                         |
-|    |                         |     | Odds ratios:             `tabodds`                        |                                     |
-|    |                         |     | Marginal effects:        `logit`, `ologit`                |                                     |
-| 11 | **Diagnostics**  |        QOG | _Review: linear and logistic regression_                  | Revisions #2                        |
-|    |                  |            | Residuals:                  `rsta`, `avplot`              |                                     |
-|    |                  |            | Interactions:               `vif`, `collin`, `c.`, `#`    |                                     |
-| 12 | **Final paper**  |        GSS | _Review: Linear and logistic regression_                  | Template #3                         |
-|    |                  |            | Marginal effects: `margins`, `marginsplot`                |                                     |
-|    |                  |            | Panel effects: `xtset`,  `xtreg`, `xtlogit`, `re`, `fe`   |                                     |
-| 13 |                  |            |                                                           | __Paper #3__                        |
+| #  | Session, slides      | Data    | Essential commands                                           | Readings (missing Stata Guide)      |
+|:---|:---------------------|---------|:-------------------------------------------------------------|:------------------------------------|
+| 1  | **Introduction**     |         | Folder navigation:    `cd`, `ls`, `mkdir`                    | Feinstein and Thomas, ch. 1         |
+|    | The topic            |         | File navigation:      `browse`, `doedit`                     | Urdan, ch. 1                        |
+|    | The course           |         | Command execution:    `do`, `run`, `log`                     | __Setup 1/2__                       |
+|    | Notes                |         | Command installation: `adopath`, `ssc install`, `srqm`       | __Elect delegate__                  |
+| 2  | **Datasets**         | NHIS    | Data load:            `use`, `clear`, `svyset`               | Dataset documentation               |
+|    | Data sources         |         | Data description:     `lookfor` `d`, `codebook`              | Dataset codebooks                   |
+|    | Data structure       |         | Missing values:       `count`, `li`, `in`, `misstable`       | __Setup 2/2__                       |
+|    | Data exploration     |         | Subsetting:           `keep`, `drop`, `if`, `mi()`           | __Set coursework__                  |
+| 3  | **Variables**        | WVS     | Summarizing:          `su`, `fre`, `tab`, `tabstat`, `bys`   | Feinstein and Thomas, ch. 2.1–2.4   |
+|    | Definitions          |         | Tabulating:           `tab, gen()`, `tab, sum()`, `table`    | Urdan, ch. 2-3                      |
+|    | Issues               |         | Recoding:             `gen`, `clonevar`, `ren`, `replace`    | __Groups 1/2__                      |
+|    | Recoding             |         | Encoding:      `la`, `recode`, `irecode`, `decode`, `encode` | __Set keywords and deadlines__      |
+| 4  | **Distributions**    | NHIS    |                                                              | Feinstein and Thomas, ch. 2.5–2.6   |
+|    | Histograms           |         | Density:              `hist`, `kdensity`, `gr hbox`          | Urdan, ch. 4-5                      |
+|    | Descriptors          |         | Normality:            `symplot`, `pnorm`, `qnorm`, `gladder` | __Groups 2/2__                      |
+|    | Normal distribution  |         |                                                              | __Show template and examples__      |
+| 5  | **Estimation**       | NHIS    |                                                              | Feinstein and Thomas, ch. 5         |
+|    | Review               |         |                                                              | Urdan, ch. 6-7                      |
+|    | Confidence intervals |         | Confidence intervals: `ci`, `prop`, `serrbar`                |                                     |
+|    | __Draft #1__         |         | Summary statistics tables: `stab`                            | __Set draft #1 instructions__       |
+| 6  | **Comparison**       | ESS     |                                                              | Feedback #1                         |
+|    |                      |         | Comparing means:    `ttest`, `prtest`, `gr dot`, `gr bar`    |                                     |
+|    |                      |         | Proportions:        `chi2`, `tabchi`, `V`, `spineplot`       |                                     |
+|    |                      |         |                                                              |                                     |
+| 7  | **Correlation**      | QOG     |                                                              | Revisions #1                        |
+|    |                      |         | Correlation coefficients:  `corr`, `pwcorr`, `mkcorr`        |                                     |
+|    |                      |         | Correlation matrixes:      `sc`, `gr mat`                    |                                     |
+|    |                      |         |                                                              |                                     |
+| 8  | **Regression**       | QOG     |                                                              | Template #2                         |
+|    |                      |         | Least squares:  `reg`, `i.`, `predict`, `rvfplot`            |                                     |
+|    |                      |         | Visualization:             `lfit`, `lfitci`, `lowess`        |                                     |
+|    |                      |         |                                                              |                                     |
+| 9  | **Linear regression** | ESS    |                                                              | __Paper #2__                        |
+|    |                      |         | Standardized coefficients: `beta`                            |                                     |
+|    |                      |         | Model interpretation:      `leanout`, `estout`               |                                     |
+|    | __Draft #2__         |         |                                                              |                                     |
+| 10 | **Logistic regression** | ESS  |                                                              | Feedback #2                         |
+|    |                      |         | Odds ratios:             `tabodds`                           |                                     |
+|    |                      |         | Marginal effects:        `logit`, `ologit`                   |                                     |
+|    |                      |         |                                                              |                                     |
+| 11 | **Diagnostics**      | QOG     |                                                              | Revisions #2                        |
+|    |                      |         | Residuals:                  `rsta`, `avplot`                 |                                     |
+|    |                      |         | Interactions:               `vif`, `collin`, `c.`, `#`       |                                     |
+|    |                      |         |                                                              |                                     |
+| 12 | **Specification**    | GSS     |                                                              | Template #3                         |
+|    |                      |         | Marginal effects: `margins`, `marginsplot`                   |                                     |
+|    |                      |         | Panel effects: `xtset`,  `xtreg`, `xtlogit`, `re`, `fe`      |                                     |
+|    |                      |         |                                                              |                                     |
+|    | __Final paper__      |         |                                                              |                                     |
+| 13 |                      |         |                                                              | __Paper #3__                        |
 
 Note: the `repl` command is still in the works.
 
