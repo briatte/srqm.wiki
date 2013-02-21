@@ -66,7 +66,7 @@ How is the female-to-male income ratio distributed?
     hist gid_rfmi, normal
     su gid_rfmi, d
 
-It's rather normally distributed, with a slight negative skew (the mean and the median are less than two percentage points away, and skewness is at -.3).
+It's rather normally distributed, with a slight negative skew (-.3). The mean and the median are less than two percentage points apart.
 
 Same question with confidence variables.
 
