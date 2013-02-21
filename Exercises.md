@@ -66,7 +66,15 @@ How is the female-to-male income ratio distributed?
     hist gid_rfmi, normal
     su gid_rfmi, d
 
-It's rather normally distributed, with a slight negative skew (-.3). The mean and the median are less than two percentage points apart.
+It's rather normally distributed, with a slight negative skew (-.3). The mean and the median are less than two percentage points apart. However…
+
+    gladder gid_fgm
+    gen sqrt_gid_fgm = sqrt(gid_fgm)
+    su sqrt_gid_fgm, d
+
+… there is a possible improvement by (square) rooting the variable. Stata can compute this on its own, which I do not recommend using, but there is the command:
+
+    ladder gid_fgm, gen(gid_fgm2)
 
 Same question with confidence variables.
 
@@ -74,6 +82,14 @@ Same question with confidence variables.
     tabstat wvs_e069*, s(skew kurt) c(s)
 
 Confidence in churches and the United Nations are good candidates for approximations of the normal distribution.
+
+Plot the Gini coefficient over quartiles of GDP per capita:
+
+    xtile gdpc4 = wdi_gdpc, nq(4)
+    tab gdpc4, sum(wdi_gdpc) // check
+    gr box undp_gini, over(gdpc4) mark(1, mlab(ccodealp))
+
+Note that there is a variable with slightly more observations for the Gini coefficient, but read the codebook: it is less accurately measured and some measures go back longer in time.
 
 ## Session 8
 
