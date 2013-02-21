@@ -1,32 +1,12 @@
 # Slides
 
-This is my own little synopsis. The handbook readings are shown on the [course website](http://f.briatte.org/teaching/quanti/).
+This is my own little draft synopsis. The handbook readings are shown on the [course website](http://f.briatte.org/teaching/quanti/).
 
 1. Introduction (24 slides): __setup__
-  - The topic
-  - The course
-  - Notes
-  - Coursework
 2. Datasets (25 slides): __data 1/2__
-  - Data sources
-  - Data structure
-  - Data exploration
-  - Practice
 3. Variables (7 slides): __data 2/2, univariates 1/2__
-  - Definitions
-  - Issues
-  - Recoding
-  - Practice
 4. Distributions (15 slides): __univariates 2/2__
-  - Histograms
-  - Descriptors
-  - Normal distribution
-  - Practice
 5. Estimation ( slides): __draft #1, bivariates 1/2__
-  - (review): data, variables, summary stats, distributions
-  - Confidence intervals (CLT, SEM)
-  - Practice
-  - Draft #1
 6. Comparison ( slides): __feedback #1, bivariates 2/2__
   - Significance
   - *t*-test
@@ -68,9 +48,9 @@ Next is draft:
    - Stata Guide (1) session 1
 - Part I: Data visualization (univariate; 2--4)
    - Stata Guide (2) sessions 2 and 3: datasets and variables
-   - Stata Guide (3) session 4: distributions and normality
+   - Stata Guide (3) sessions 4 and 5: distributions and normality
 - Part II: Hypothesis tests (bivariate)
-   - Stata Guide (4) sessions 5 and 6: means and proportions
+   - Stata Guide (4) session 6: means and proportions
    - Stata Guide (5) sessions 7 and 8: correlation and least squares
 - Part III: Regression models (multivariate)
    - Stata Guide (6) sessions 9 and 11: linear regression
