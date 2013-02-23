@@ -1,62 +1,60 @@
 ## Course structure
 
-| #  | Session, slides      | Data    | Essential commands                                           | Readings (missing Stata Guide)      |
+| #  | Session, slides      | Data    | Essential commands                                           | Handbook readings (excluding opt.)  |
 |:---|:---------------------|---------|:-------------------------------------------------------------|:------------------------------------|
 | 1  | **Introduction**     |         | Folder navigation:    `cd`, `ls`, `mkdir`                    | Feinstein and Thomas, ch. 1         |
 |    | The topic            |         | File navigation:      `browse`, `doedit`                     | Urdan, ch. 1                        |
-|    | The course           |         | Command execution:    `do`, `run`, `log`                     | __Setup 1/2__                       |
-|    | Notes                |         | Command installation: `adopath`, `ssc install`, `srqm`       | __Elect delegate__                  |
+|    | The course           |         | Command execution:    `do`, `run`, `log`                     | |
+|    | Notes                |         | Command installation: `adopath`, `ssc install`, `srqm`       | |
 | 2  | **Datasets**         | NHIS    | Data load:            `use`, `clear`, `svyset`               | Dataset documentation               |
 |    | Data sources         |         | Data description:     `lookfor` `d`, `codebook`              | Dataset codebooks                   |
-|    | Data structure       |         | Missing values:       `count`, `li`, `in`, `misstable`       | __Setup 2/2__                       |
-|    | Data exploration     |         | Subsetting:           `keep`, `drop`, `if`, `mi()`           | __Set coursework__                  |
+|    | Data structure       |         | Missing values:       `count`, `li`, `in`, `misstable`       | |
+|    | Data exploration     |         | Subsetting:           `keep`, `drop`, `if`, `mi()`           | |
 | 3  | **Variables**        | WVS     | Summarizing:          `su`, `fre`, `tab`, `tabstat`, `bys`   | Feinstein and Thomas, ch. 2.1–2.4   |
 |    | Definitions          |         | Tabulating:           `tab, gen()`, `tab, sum()`, `table`    | Urdan, ch. 2-3                      |
-|    | Issues               |         | Recoding:             `gen`, `clonevar`, `ren`, `replace`    | __Groups 1/2__                      |
-|    | Recoding             |         | Encoding:      `la`, `recode`, `irecode`, `decode`, `encode` | __Set keywords and deadlines__      |
-| 4  | **Distributions**    | NHIS    |                                                              | Feinstein and Thomas, ch. 2.5–2.6   |
-|    | Histograms           |         | Density:              `hist`, `kdensity`, `gr hbox`          | Urdan, ch. 4-5                      |
-|    | Descriptors          |         | Normality:            `symplot`, `pnorm`, `qnorm`, `gladder` | __Groups 2/2__                      |
-|    | Normal distribution  |         |                                                              | __Show template and examples__      |
-| 5  | **Estimation**       | NHIS    |                                                              | Feinstein and Thomas, ch. 5         |
-|    | Review               |         |                                                              | Urdan, ch. 6-7                      |
-|    | Confidence intervals |         | Confidence intervals: `ci`, `prop`, `serrbar`                |                                     |
-|    | __Draft #1__         |         | Summary statistics tables: `stab`                            | __Set draft #1 instructions__       |
-| 6  | **Comparison**       | ESS     |                                                              | Feedback #1                         |
-|    |                      |         | Comparing means:    `ttest`, `prtest`, `gr dot`, `gr bar`    |                                     |
-|    |                      |         | Proportions:        `chi2`, `tabchi`, `V`, `spineplot`       |                                     |
-|    |                      |         |                                                              |                                     |
-| 7  | **Correlation**      | QOG     |                                                              | Revisions #1                        |
-|    |                      |         | Correlation coefficients:  `corr`, `pwcorr`, `mkcorr`        |                                     |
-|    |                      |         | Correlation matrixes:      `sc`, `gr mat`                    |                                     |
-|    |                      |         |                                                              |                                     |
-| 8  | **Regression**       | QOG     |                                                              | Template #2                         |
-|    |                      |         | Least squares:  `reg`, `i.`, `predict`, `rvfplot`            |                                     |
-|    |                      |         | Visualization:             `lfit`, `lfitci`, `lowess`        |                                     |
-|    |                      |         |                                                              |                                     |
-| 9  | **Linear regression** | ESS    |                                                              | __Paper #2__                        |
-|    |                      |         | Standardized coefficients: `beta`                            |                                     |
-|    |                      |         | Model interpretation:      `leanout`, `estout`               |                                     |
-|    | __Draft #2__         |         |                                                              |                                     |
-| 10 | **Logistic regression** | ESS  |                                                              | Feedback #2                         |
-|    |                      |         | Odds ratios:             `tabodds`                           |                                     |
-|    |                      |         | Marginal effects:        `logit`, `ologit`                   |                                     |
-|    |                      |         |                                                              |                                     |
-| 11 | **Diagnostics**      | QOG     |                                                              | Revisions #2                        |
-|    |                      |         | Residuals:                  `rsta`, `avplot`                 |                                     |
-|    |                      |         | Interactions:               `vif`, `collin`, `c.`, `#`       |                                     |
-|    |                      |         |                                                              |                                     |
-| 12 | **Specification**    | GSS     |                                                              | Template #3                         |
-|    |                      |         | Marginal effects: `margins`, `marginsplot`                   |                                     |
-|    |                      |         | Panel effects: `xtset`,  `xtreg`, `xtlogit`, `re`, `fe`      |                                     |
-|    |                      |         |                                                              |                                     |
-|    | __Final paper__      |         |                                                              |                                     |
-| 13 |                      |         |                                                              | __Paper #3__                        |
+|    | Issues               |         | Recoding:             `gen`, `clonevar`, `ren`, `replace`    | |
+|    | Recoding             |         | Encoding:      `la`, `recode`, `irecode`, `decode`, `encode` | |
+| 4  | **Distributions**    | NHIS    | Density:              `hist`, `kdensity`, `gr hbox`          | Feinstein and Thomas, ch. 2.5–2.6   |
+|    | Histograms           |         | Normality:            `symplot`, `pnorm`, `qnorm`            | Urdan, ch. 4-5                      |
+|    | Descriptors          |         | Transformations:      `gladder`                              | |
+|    | Normal distribution  |         | Confidence intervals: `ci`, `prop`, `serrbar`                | |
+| 5  | **First draft**      | NHIS    |                                                              | Feinstein and Thomas, ch. 5         |
+|    |                      |         | Review of essential commands                                 | Urdan, ch. 6-7                      |
+|    |                      |         | Summary statistics tables: `stab`                            | |
+|    |                      |         |                                                              | |
+| 6  | **Comparison**       | ESS     |                                                              | Feinstein and Thomas, ch. 6-7       |
+|    |  Estimation          |         | Comparing means:    `ttest`, `prtest`, `gr dot`, `gr bar`    | Urdan, ch. 9 and 14                 |
+|    |  Significance        |         | Proportions:        `chi2`, `tabchi`, `V`, `spineplot`       | |
+|    |  Tests               |         |                                                              | |
+| 7  |  **Correlation**     |         |                                                              | Feinstein and Thomas, ch. 6-7       |
+|    |                      |         | Correlation coefficients:  `corr`, `pwcorr`, `mkcorr`        | Urdan, ch. 9 and 14                 |
+|    |                      |         | Correlation matrixes:      `sc`, `gr mat`                    | |
+|    |                      |         |                                                              | |
+| 8  | **Regression**       | QOG     |                                                              | Feinstein and Thomas, ch. 4         |
+|    |                      |         | Least squares:      `reg`, `i.`, `predict`, `rvfplot`        | Urdan ch. 13                        |
+|    |                      |         | Visualization:      `lfit`, `lfitci`, `lowess`               | |
+|    |                      |         |                                                              | |
+| 9  | **Revised draft**    | QOG     |                                                              | Feinstein and Thomas, ch. 8.1-8.2, 10.1 |
+|    |                      |         | Review of essential commands                                 | |
+|    |                      |         | Model interpretation:      `leanout`, `estout`               | |
+|    |                      |         |                                                              | |
+| 10 | **Linear regression**| ESS     |                                                              | Feinstein and Thomas, ch. 9.1-9.2, 11 |
+|    |                      |         | Residuals:                 `rsta`, `rvpplot`, `avplot`       | |
+|    |                      |         | Specification:             `b`, `vif`, `c.`, `#`             | |
+|    |                      |         |                                                              | |
+| 11 | **Logistic regression** | ESS  |                                                              | Feinstein and Thomas, ch. 12.1-12.3, 13.1-13.3 |
+|    |                      |         | Odds ratios:           `tabodds`                             | |
+|    |                      |         | Specification:         `logit`, `ologit`, `linktest`         | |
+|    |                      |         |                                                              | |
+| 12 | **Final paper**      | GSS     |                                                              | Everything not read so far |
+|    |                      |         | Marginal effects: `margins`, `marginsplot`                   | |
+|    |                      |         | Panel effects: `xtset`,  `xtreg`, `xtlogit`, `re`, `fe`      | |
+|    |                      |         |                                                              | |
 
-Note: the `repl` command is still in the works.
+Notes:
 
-[projects]: http://goo.gl/fvd3L
-[readings]: http://f.briatte.org/teaching/quanti/
+* the final deadline is usually one week after the last class.
+* the `repl` command is in the works and might be added later.
 
 ## Code structure
 
@@ -168,7 +166,7 @@ Note: the `repl` command is still in the works.
   * Confidence intervals with proportions
 * END
 
-~ 430 lines
+~ 390 lines
 
 ## `week5.do`
 
@@ -186,7 +184,6 @@ Note: the `repl` command is still in the works.
   * IV: Income
   * IV: Health insurance
   * IV: Health affordability
-* SAMPLING ERROR
 * EXPORT RESULTS
 * END
 
