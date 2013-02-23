@@ -51,7 +51,7 @@
 |    |                      |         | Panel effects: `xtset`,  `xtreg`, `xtlogit`, `re`, `fe`      | |
 |    |                      |         |                                                              | |
 
-[data]: 
+[data]: https://github.com/briatte/srqm/blob/master/data/README.md
 
 Notes:
 
