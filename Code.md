@@ -168,7 +168,7 @@ Note: the `repl` command is still in the works.
   * Confidence intervals with proportions
 * END
 
-~ 390 lines
+~ 430 lines
 
 ## `week5.do`
 
@@ -190,4 +190,4 @@ Note: the `repl` command is still in the works.
 * EXPORT RESULTS
 * END
 
-~ 380 lines
+~ 340 lines
