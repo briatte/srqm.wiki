@@ -186,7 +186,8 @@ Note: the `repl` command is still in the works.
   * IV: Income
   * IV: Health insurance
   * IV: Health affordability
+* SAMPLING ERROR
 * EXPORT RESULTS
 * END
 
-~ 340 lines
+~ 380 lines
