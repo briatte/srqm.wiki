@@ -1,5 +1,3 @@
-## Course structure
-
 | #  | Session, slides      | Data    | Essential commands                                           | Textbook readings    |
 |:---|:---------------------|---------|:-------------------------------------------------------------|:---------------------|
 | 1  | **Introduction**     |         | Folder navigation:    `cd`, `ls`, `mkdir`                    | F & T, ch. 1         |
