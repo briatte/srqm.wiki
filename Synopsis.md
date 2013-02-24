@@ -51,7 +51,7 @@
 
 [data]: https://github.com/briatte/srqm/blob/master/data/README.md
 
-Notes:
+## Notes
 
 * the final deadline is usually one week after the last class.
 * the `repl` command is in the works and might be added later.
