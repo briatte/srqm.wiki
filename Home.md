@@ -10,7 +10,7 @@ Your best shot for random trivia is probably the [course blog](http://srqm.tumbl
 * [[Code]] overview (cited in the `README` file of the `code/` folder)
 * [[Data]] sources (cited in the `README` file of the `data/` folder)
 * [[Exercises]] from the class (cited in the `README` file of the `course/` folder)
-* [[Outline]] from the slides << __planned for deletion__
+* [[Synopsis]] for the course (__apparently useful for students__)
 * [[TODO]] list
 * [[Troubleshooting]] for the 'Teaching Pack' (cited in the `README` file of the `SRQM` folder)
 
