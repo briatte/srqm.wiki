@@ -1,4 +1,4 @@
-The selection of books and links below covers a broad range of health and social sciences. All books are published by Stata Press unless noted otherwise.
+The selection of books and links below covers a broad range of health and social sciences. All books are published by Stata Press unless noted otherwise. Links to a selection of online tutorials appear on the [course webpage](http://f.briatte.org/teaching/quanti/).
 
 ### General introductions
 
