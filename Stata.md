@@ -1,4 +1,4 @@
-The selection of books and links below covers a broad range of health and social sciences. All books are published by Stata Press unless noted otherwise. Links to a selection of online tutorials appear on the [course webpage](http://f.briatte.org/teaching/quanti/).
+The selection of books and links below covers a broad range of health and social sciences. All books are published by Stata Press unless noted otherwise. Links to a selection of __online tutorials__ appear on the [course webpage](http://f.briatte.org/teaching/quanti/) and some more __video tutorials__ appear in the [course syllabus](https://github.com/briatte/srqm/blob/master/course/syllabus.pdf).
 
 ### General introductions
 
