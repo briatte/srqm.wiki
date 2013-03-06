@@ -2,7 +2,7 @@
 
 The `burd` Stata graph scheme is a reverse implementation of Cynthia Brewer's [ColorBrewer](http://colorbrewer2.org/) `RdBu` diverging color scheme. The files are in the [`setup` folder](https://github.com/briatte/srqm/tree/master/setup). A [blog post](http://srqm.tumblr.com/post/44632966728/plotting-with-burd) adds detail to the presentation below.
 
-It is similar to the `BuRd` scheme that appears in [Maurizio Pisati's](http://www.stata.com/meeting/italy12/abstracts/materials/it12_pisati.pdf) `spmap` command for spatial data. Its default settings further draw on [Edwin Leuven's](http://leuven.economists.nl/stata.php) schemes, which in turn draw on [Svend Juul's](http://www.sscnet.ucla.edu/soc/faculty/mason/readings/juul_sj_2003.pdf) `lean` schemes.
+The scheme is similar to the `BuRd` scheme that appears in [Maurizio Pisati's](http://www.stata.com/meeting/italy12/abstracts/materials/it12_pisati.pdf) `spmap` command for spatial data. Its default settings further draw on [Edwin Leuven's](http://leuven.economists.nl/stata.php) schemes, which in turn draw on [Svend Juul's](http://www.sscnet.ucla.edu/soc/faculty/mason/readings/juul_sj_2003.pdf) `lean` schemes.
 
 The qualitative colors roughly match those of `s2color` with those from the 7-class diverging schemes from ColorBrewer, and the scheme falls back on `s2color` after the ninth data class. Bar colors are shown at 75% intensity. These settings have *not* been tested yet for color blindness.
 
