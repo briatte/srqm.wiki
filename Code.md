@@ -131,3 +131,38 @@ The typical structure goes like this:
 * END
 
 ~ 340 lines
+
+## `week6.do`
+
+* DATA DESCRIPTION
+  * Dependent variable: Justifiability of torture in event of preventing terrorism
+  * Subsetting
+* SIGNIFICANCE TESTS
+  * IV: Age
+  * IV: Gender
+  * IV: Income deciles
+  * IV: Education
+  * IV: Religious faith
+  * IV: Political positioning
+  * IV: Media exposure
+* END
+
+~ 260 lines
+
+# `week7.do`
+
+* DATA DESCRIPTION
+  * Finalized sample
+* CORRELATION
+  * (1) Fertility rates and schooling years
+  * (2) Schooling years and (log) Gross Domestic Product
+  * (3) Corruption and human development
+  * (4) Female government ministers and corruption
+* SCATTERPLOTS
+  * Scatterplot matrixes
+  * Scatterplots with marker labels
+  * Scatterplots with histograms
+  * Scatterplots with smoothed lines
+* END
+
+~ 290 lines
