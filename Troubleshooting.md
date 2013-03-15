@@ -29,14 +29,7 @@ Small Stata will not be able to open large datasets.
 
 The package update loop in `week6.do` might to understand that `tab_chi` is installed because the command and the package are named differently.
 
-- Fix: the code in both `week6.do` and the course setup contains a workaround.
-
-### Renaming multiple variables with `ren`
-
-The `ren` command used on grouped variables in `week8.do` and `week12.do` fails on Stata < 12.
-
-- Fix #1: change the code to `ren `old new` for each variable. Your line numbers will change from the course do-file.
-- Fix #2: install the `renvars` command with `ssc install renvars`, change the code to `renvars oldlist \ newlist` and run.
+- Fix: none needed.
 
 ### Graphs with the `burd` scheme
 
