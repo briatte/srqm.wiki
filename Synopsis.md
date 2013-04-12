@@ -57,5 +57,6 @@
 * the `repl` command is in the works and might be added later.
 * approximate do-file lengths (see [[code]] for a breakdown):
   * Week 1: ~ 600 (Stata basics)
-  * Weeks 2-8: 300-400 (data preparation, estimation, association)
+  * Weeks 2-5: 400 (data, distributions)
+  * Weeks 6-8: 300 (association tests)
   * Weeks 9-12: 500-600 (linear and logistic regression models)
