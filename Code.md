@@ -1,9 +1,9 @@
 The typical structure goes like this:
 
-- __PROLOGUE__
+- PROLOGUE
   - header
   - setup
-- __DATA DESCRIPTION__
+- DATA DESCRIPTION
   - `use`
   - _Dependent variable_
   - _Breakdowns_ (if any)
@@ -11,15 +11,15 @@ The typical structure goes like this:
   - _FINALIZING_ (`misstable`, subsetting)
   - _Normality_
   - _Export summary statistics_
-- __ASSOCIATION TESTS__
+- ASSOCIATION TESTS
   - (#) DV-IV relationships
   - (#) IV-IV relationships
   - _Covariates_
-- __REGRESSION MODELS__
+- REGRESSION MODELS
   - (#) Models with DV
   - _Models with covariates_
   - _Export regression results_
-- __END__
+- END
 
 ## `week1.do`
 
@@ -89,7 +89,7 @@ The typical structure goes like this:
 * FINALIZING THE DATASET
 * END
 
-~ 370 lines
+~ 380 lines
 
 ## `week4.do`
 
@@ -127,12 +127,14 @@ The typical structure goes like this:
   * IV: Income
   * IV: Health insurance
   * IV: Health affordability
-* EXPORT RESULTS
+* EXPORT SUMMARY STATISTICS
 * END
 
-~ 340 lines
+~ 380 lines
 
 ## `week6.do`
+
+_Note:_ the length is correct, but the large header should be replaced by in-code explanations.
 
 * DATA DESCRIPTION
   * Dependent variable: Justifiability of torture in event of preventing terrorism
@@ -147,7 +149,7 @@ The typical structure goes like this:
   * IV: Media exposure
 * END
 
-~ 260 lines
+~ 300 lines
 
 # `week7.do`
 
@@ -165,4 +167,74 @@ The typical structure goes like this:
   * Scatterplots with smoothed lines
 * END
 
-~ 290 lines
+~ 300 lines
+
+# `week8.do`
+
+_Note_: continues `week7.do`.
+
+* REGRESSION MODELS
+  * (1) Fertility Rates and Schooling Years
+  * Plotting regression results
+  * Small multiples
+  * Fitting a transformed IV
+  * (2) Fertility Rates and (Log) Gross Domestic Product
+  * Fitting 'lin-log' equations
+  * (3) Corruption and Human Development
+  * Fitting a quadratic term
+  * (4) Fertility and Democracy
+  * Fitting a dummy predictor
+  * (5) Fertility and Women's Rights
+  * Fitting a categorical predictor
+* END
+
+~ 300 lines
+
+# `week9.do`
+
+* DATA DESCRIPTION
+  * Subsetting
+  * Export summary statistics
+* ASSOCIATION TESTS
+* REGRESSION MODELS
+  * Simple linear regressions
+  * Multiple linear regression
+  * Standardised ('beta') coefficients
+  * Dummies (categorical variables)
+* REGRESSION DIAGNOSTICS
+  * (1) Standardized residuals
+  * (2) Heteroskedasticity
+  * (3) Variance inflation and interaction terms
+* EXPORT MODEL RESULTS
+* END
+
+~ 500 lines
+
+# `week10.do`
+
+_Note:_ actually Week 11 in the course syllabus and synopsis.
+
+* DATA DESCRIPTION
+  * DV: Allow many/few immigrants of different race/ethnic group from majority
+  * IVs: age, gender, country of birth, education, income, left-right scale
+  * Export summary statistics
+* ASSOCIATION TESTS
+* REGRESSION MODELS
+  * Linear regression
+  * Logistic regression
+  * Marginal effects
+  * Sensitivity analysis
+  * Export model results
+* END
+
+~ 350 lines (missing explanations and linktest, bring up to 500)
+
+# `week11.do`
+
+_Note:_ actually Week 10 in the course syllabus and synopsis.
+
+~ 600 lines
+
+# `week12.do`
+
+~ 600 lines
