@@ -1,4 +1,4 @@
-# SRQM: Frequently Asked Questions
+# SRQM: Frequently Asked Questions (first draft)
 
 Dear all,
 
@@ -185,4 +185,4 @@ François
 
 P.S. Remember to email with the "SRQM:" prefix in your subject. _Not_ "SQRM". Picture related.
 
-![](/Users/fr/Desktop/this-course-is-SRQM-not-SQRM.png)
+![SRQM ≠ SQRM](http://i.imgur.com/J9Yc8DH.png)
