@@ -2,9 +2,9 @@
 
 Dear all,
 
-My agenda got a bit shaken up (sorry), and some questions reached me as late as tonight, but here's the promised FAQ on the revised draft.
+Here's the promised FAQ on the revised draft. You can also take a look the [first draft FAQ][a1].
 
-__Important__: do not email your papers (or share the template with me on Google Docs). We will deal with that in class.
+[a1]: https://github.com/briatte/srqm/wiki/First-draft-FAQ
 
 ## Could you show us again that table with all the commands, readings, etc.?
 
