@@ -29,6 +29,11 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 - [Reporters Without Borders](http://en.rsf.org/) (Press Freedom Index)
 - [Transparency International](http://www.transparency.org/policy_research/surveys_indices) (corruption perception indexes)
 
+## Open data initiatives
+
+* [Africa Open Data](http://africaopendata.org/en/)
+* [Open Data LatinoAmerica](http://www.opendatalatinoamerica.org/)
+
 ## National providers
 
 > National sources include census and polling data next to surveys. Examples shown for France, US and UK national providers.
