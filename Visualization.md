@@ -1,6 +1,6 @@
 Links on data visualization. There's more with the viz tags on my Pinboard account.
 
-* [Alberto Cairo's website](http://www.albertocairo.com/) ([book](http://www.thefunctionalart.com/), course, [links](http://www.thefunctionalart.com/2012/10/recommended-readings-for-infographics.html))
+* [Alberto Cairo's website](http://www.albertocairo.com/) ([book](http://www.thefunctionalart.com/), [course](https://knightcenter.utexas.edu/blog/00-13185-knight-center-concludes-mooc-infographics-5000-participants-its-largest-class-date), [links](http://www.thefunctionalart.com/2012/10/recommended-readings-for-infographics.html))
 * [Data Visualization](http://selection.datavisualization.ch/) (showcase)
 * [Gapminder Desktop](http://www.gapminder.org/desktop/) (development)
 * [Gephi](http://gephi.org/) (networks)
