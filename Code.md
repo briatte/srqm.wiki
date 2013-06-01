@@ -26,7 +26,7 @@ This page has more details than the [course webpage](http://f.briatte.org/teachi
 |    | Estimation           |         | Comparing means:    `ttest`, `prtest`, `gr dot`, `gr bar`    | Urdan, ch. 9 and 14  |
 |    | Significance         |         | Proportions:        `chi2`, `tabchi`, `V`, `spineplot`       | |
 |    | Tests                |         |                                                              | |
-| 7  | **[Correlation](Synopsis#week7do)**      |         |                                                              | F & T, ch. 6-7       |
+| 7  | **[Correlation](Synopsis#week7do)**      | QOG     |                                                              | F & T, ch. 6-7       |
 |    | Scatterplots         |         | Correlation coefficients:  `corr`, `pwcorr`, `mkcorr`        | Urdan, ch. 9 and 14  |
 |    | Graph matrixes       |         | Correlation matrixes:      `sc`, `gr mat`                    | |
 |    |                      |         |                                                              | |
