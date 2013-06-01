@@ -1,5 +1,6 @@
-Links on data visualization.
+Links on data visualization. There's more with the viz tags on my Pinboard account.
 
+* [Alberto Cairo's website](http://www.albertocairo.com/) ([book](http://www.thefunctionalart.com/), course, [links](http://www.thefunctionalart.com/2012/10/recommended-readings-for-infographics.html))
 * [Data Visualization](http://selection.datavisualization.ch/) (showcase)
 * [Gapminder Desktop](http://www.gapminder.org/desktop/) (development)
 * [Gephi](http://gephi.org/) (networks)
@@ -12,11 +13,14 @@ Links on data visualization.
 
 ## Books
 
+* Christian Behrens, *[The Form of Facts and Figures](http://anamcreative.com/im241/reading/thesis_web_single.pdf)* (Master's thesis!)
 * [Kaiser Fung](http://junkcharts.typepad.com/), *[Numbers Rule Your World](http://junkcharts.typepad.com/numbersruleyourworld/)*
-* Steele, Iliinsky, *Designing Data Visualizations*
-* Tamara Munzner, 
+* Noah Iliinsky and Julie Steele, *[Designing Data Visualizations](http://www.amazon.com/Designing-Data-Visualizations-Noah-Iliinsky/dp/1449312284/)*
+* Tamara Munzner, *[Visualization Analysis and Design](http://www.cs.ubc.ca/~tmm/courses/533-11/book/)*
 * [Edward Tufte](http://www.edwardtufte.com/tufte/), *[The Visual Display of Quantitative Information](http://www.edwardtufte.com/tufte/books_vdqi)*
 * [Nathan Yau](http://flowingdata.com/), *[Visualize This](http://book.flowingdata.com/)*
+
+There's [many](http://www.thefunctionalart.com/2012/06/information-graphics-and-visualization.html), [many](http://visualopolis.com/en/articles-and-publications/112-infographics-bibliography.html) more out there on infographics and the like.
 
 ## Books with R
 
@@ -30,5 +34,7 @@ Links on data visualization.
 
 ## Talks
 
+* [Amanda Cox](https://www.youtube.com/watch?v=XH-F9jV7EuE)
+* [Noah Iliinsky](https://www.youtube.com/watch?v=R-oiKt7bUU8)
 * [David McCandless](http://www.ted.com/talks/david_mccandless_the_beauty_of_data_visualization.html) (2010)
-* [Hans Rosling](http://www.gapminder.org/videos/) (of [Gapminder](http://www.gapminder.org/videos/) fame; 2006)
+* [Hans Rosling](http://www.ted.com/talks/hans_rosling_shows_the_best_stats_you_ve_ever_seen.html) ([many more](http://www.gapminder.org/videos/); 2006)
