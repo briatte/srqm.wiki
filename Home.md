@@ -1,29 +1,20 @@
-Welcome to the [SRQM](http://f.briatte.org/teaching/quanti/) wiki.
+Welcome to the SRQM wiki, a complement to the [course webpage](http://f.briatte.org/teaching/quanti/), [course repository](https://github.com/briatte/srqm/) and [GitHub page](http://f.briatte.org/srqm).
 
-Here is where I dump everything that is not directly part of the course material. This wiki is part of the [course repository](https://github.com/briatte/srqm/), for which there is also a [GitHub page](http://f.briatte.org/srqm).
-
-Your best shot for random trivia is probably the [course blog](http://srqm.tumblr.com/). The pages below are mostly additional bibliographies and technical documentation.
+The pages below are mostly additional bibliographies and technical documentation. Your best shot for more entertaining random trivia might well be the [course blog](http://srqm.tumblr.com/).
 
 ## Coursework FAQs
 
-* [[First draft FAQ]]
-* [[Revised draft FAQ]]
-* [[Final paper FAQ]]
+* [[FAQ 1 (first draft)]]
+* [[FAQ 2 (revised draft)]]
+* [[FAQ 3 (final paper)]]
 
 ## Course organization
 
-* [[Code]] overview (cited in the `README` file of the `code/` folder)
-* [[Data]] sources (cited in the `README` file of the `data/` folder)
-* [[Exercises]] from the class (cited in the `README` file of the `course/` folder)
-* [[Synopsis]] for the course (__apparently useful for students__)
+* [[Code]] overview, cited in the `README` file of the `code/` folder
+* [[Data]] sources, cited in the `README` file of the `data/` folder
+* [[Exercises]] from the slides located in the `course/` folder
 
-## Programming notes
-
-* [[BuRd]] graphics scheme for Stata
-* [[TODO]] list
-* [[Troubleshooting]] for the 'Teaching Pack' (cited in the `README` file of the `SRQM` folder)
-
-The `README` file of the `setup/` folder is the main document on the course commands.
+If you know enough about Stata programming, the `README` file of the `setup/` folder is the main document on the course commands, and there's also a [[TODO]] list of things that I never end up doing.
 
 ## Links
 
@@ -34,4 +25,4 @@ Inspiring teaching material from others:
 * [[Stata]] books and links
 * [[Visualization]]
 
-My personal favorites would be [Christopher Adolph](http://faculty.washington.edu/cadolph/index.php?page=42), [Christopher Gandrud](https://github.com/christophergandrud/Introduction_to_Statistics_and_Data_Analysis_Yonsei), [Gabriel Rossman](http://gabrielr.bol.ucla.edu/soc210a_f09/notes.htm) and [Cosma Shalizi](http://www.stat.cmu.edu/~cshalizi/statcomp/). 
+My personal favorites would be [Christopher Adolph](http://faculty.washington.edu/cadolph/index.php?page=42), [Christopher Gandrud](https://github.com/christophergandrud/Introduction_to_Statistics_and_Data_Analysis_Yonsei), [Gabriel Rossman](http://gabrielr.bol.ucla.edu/soc210a_f09/notes.htm) and [Cosma Shalizi](http://www.stat.cmu.edu/~cshalizi/statcomp/).
