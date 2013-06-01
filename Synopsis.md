@@ -8,7 +8,7 @@ This page has more details than the [course webpage](http://f.briatte.org/teachi
 |    | Notes                |         | Command installation: `adopath`, `ssc install`, `srqm`       | |
 | 2  | **[Datasets](Synopsis#week2do)**     (25)| NHIS    | Data load:            `use`, `clear`, `svyset`               | [Data `README` file][data] |
 |    | Data sources         |         | Data description:     `lookfor` `d`, `codebook`              | Dataset documentation |
-|    | Data structure       |         | Missing values:       `count`, `li`, `in`, `misstable`       | [Stata tutorials](http://f.briatte.org/teaching/quanti/) |
+|    | Data structure       |         | Missing values:       `count`, `li`, `in`, `misstable`       | |
 |    | Data exploration     |         | Subsetting:           `keep`, `drop`, `if`, `mi()`           | |
 | 3  | **[Variables](Synopsis#week3do)**     (7)| WVS     | Summarizing:          `su`, `fre`, `tab`, `tabstat`, `bys`   | F & T, ch. 2.1–2.4   |
 |    | Definitions          |         | Tabulating:           `tab, gen()`, `tab, sum()`, `table`    | Urdan, ch. 2-3       |
