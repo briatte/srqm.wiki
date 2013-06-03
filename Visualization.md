@@ -38,4 +38,4 @@ There's [many](http://www.thefunctionalart.com/2012/06/information-graphics-and-
 * [Noah Iliinsky](https://www.youtube.com/watch?v=R-oiKt7bUU8)
 * [David McCandless](http://www.ted.com/talks/david_mccandless_the_beauty_of_data_visualization.html) (2010)
 * [Hans Rosling](http://www.ted.com/talks/hans_rosling_shows_the_best_stats_you_ve_ever_seen.html) ([many more](http://www.gapminder.org/videos/); 2006)
-* [Hadley Wickham on interactive graphics](https://www.youtube.com/watch?v=iSXNfZESR5I)
+* [Hadley Wickham](https://www.youtube.com/watch?v=iSXNfZESR5I) (2011)
