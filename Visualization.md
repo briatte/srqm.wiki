@@ -5,6 +5,7 @@ Links on data visualization. There's more stuff [tagged with viz](https://pinboa
 * [Gapminder Desktop](http://www.gapminder.org/desktop/) (development)
 * [Gephi](http://gephi.org/) (networks)
 * [GraphViz](http://www.graphviz.org/) (diagram syntax)
+* [information aesthetics](http://infosthetics.com/)
 * [Robert Kosara's blog](http://eagereyes.org/)
 * [TileMill](http://mapbox.com/tilemill/) (map cosmetics)
 * [Visual.ly](http://create.visual.ly/) (infographics)
