@@ -44,18 +44,18 @@ Introduction: …
 
 ### Chapter 4
 
-Introduction: estimation; significance of significance tests
+Introduction: estimation, null hypothesis, significance of significance tests
 
-1. __Confidence intervals__: CLT, LLN, 95% CI
-2. __Hypothesis tests__: null hypothesis, means, proportions
-3. __Nonparametric tests__: crosstabulations, Chi-squared test, odds ratio
+1. __Confidence intervals__: LLN (CLT, 95% CI)
+2. __Hypothesis tests__: t-test (means, proportions)
+3. __Crosstabulations__: nonparametric tests (Chi-squared test, odds ratio)
 
 ### Chapter 5
 
 Introduction: linear fits.
 
-1. __Correlation__: visualization, measure, export
-2. __Least squares__: simple linear regression (section from draft)
+1. __Correlation__: visualization (measure, export)
+2. __Least squares__: simple linear regression (sections from draft guide)
 3. __REVISED DRAFT__
 
 ### Chapter 6
@@ -68,11 +68,7 @@ Introduction: linear models.
 
 ### Chapter 7
 
-Introduction: log-link functions.
-
-1. …
-2. …
-3. …
+_Excluded for now_
 
 ### Chapter 8
 
