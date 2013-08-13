@@ -26,3 +26,8 @@ Inspiring teaching material from others:
 * [[Visualization]]
 
 My personal favorites would be [Christopher Adolph](http://faculty.washington.edu/cadolph/index.php?page=42), [Christopher Gandrud](https://github.com/christophergandrud/Introduction_to_Statistics_and_Data_Analysis_Yonsei), [Gabriel Rossman](http://gabrielr.bol.ucla.edu/soc210a_f09/notes.htm) and [Cosma Shalizi](http://www.stat.cmu.edu/~cshalizi/statcomp/).
+
+## Legacy
+
+* [CSS stylesheet for the `README` files](https://gist.github.com/briatte/3336283)
+* [Bash script for the course](https://gist.github.com/briatte/2992623) (deprecated)
