@@ -1,5 +1,3 @@
-## Stata Guide v.2, outline
-
 - Introduction (logistics, setup)
    - Stata Guide (1) session 1: topic, Stata, setup
 - Part I: Data visualization (univariate; 2--4)
@@ -14,11 +12,7 @@
 - Paper instructions
    - Stata Guide (8) sessions 5, 9 and 12: paper guidelines
 
-## Stata Guide v.2, detail
-
-(Half-updated from last meeting with Ivo, needs more work.)
-
-### Chapter 1
+## Chapter 1
 
 Prologue.
 
@@ -26,7 +20,7 @@ Prologue.
 2. __Stata__: statistical software; command line programming; writing scripts (do-files).
 3. __Course setup__: teaching material; working directory; course setup.
 
-### Chapter 2
+## Chapter 2
 
 Introduction: __data structure__.
 
@@ -34,7 +28,7 @@ Introduction: __data structure__.
 2. __Additional skills__: conversion, merge, rescaling
 3. __Advanced skills__: survey weights, reshaping, aggregation
 
-### Chapter 3
+## Chapter 3
 
 Introduction: …
 
@@ -42,7 +36,7 @@ Introduction: …
 2. Visualizing distributions: __histograms__; facets, quantiles, normality
 3. __FIRST DRAFT__
 
-### Chapter 4
+## Chapter 4
 
 Introduction: estimation, null hypothesis, significance of significance tests
 
@@ -50,7 +44,7 @@ Introduction: estimation, null hypothesis, significance of significance tests
 2. __Hypothesis tests__: t-test (means, proportions)
 3. __Crosstabulations__: nonparametric tests (Chi-squared test, odds ratio)
 
-### Chapter 5
+## Chapter 5
 
 Introduction: linear fits.
 
@@ -58,7 +52,7 @@ Introduction: linear fits.
 2. __Least squares__: simple linear regression (sections from draft guide)
 3. __REVISED DRAFT__
 
-### Chapter 6
+## Chapter 6
 
 Introduction: linear models.
 
@@ -66,11 +60,11 @@ Introduction: linear models.
 2. (section from draft) 
 3. (section from draft) 
 
-### Chapter 7
+## Chapter 7
 
 _Excluded for now_
 
-### Chapter 8
+## Chapter 8
 
 Final paper guidelines.
 
