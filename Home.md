@@ -12,6 +12,7 @@ The pages below are mostly additional bibliographies and technical documentation
 
 * [[Code]] overview, cited in the `README` file of the `code/` folder
 * [[Data]] sources, cited in the `README` file of the `data/` folder
+* [[Stata Guide]] detailed outline
 * [[Exercises]] from the slides located in the `course/` folder
 
 If you know enough about Stata programming, the `README` file of the `setup/` folder is the main document on the course commands, and there's also a [[TODO]] list of things that I never end up doing.
