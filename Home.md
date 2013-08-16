@@ -12,6 +12,7 @@ The pages below are mostly additional bibliographies and technical documentation
 
 * [[Code]] overview, cited in the `README` file of the `code/` folder
 * [[Data]] sources, cited in the `README` file of the `data/` folder
+* [[Course utilities]], cited in the `README` file of the `setup/` folder
 * [[Stata Guide]] detailed outline
 * [[Exercises]] from the slides located in the `course/` folder
 
