@@ -1,16 +1,16 @@
-The course utilities are located in the [`setup`](https://github.com/briatte/srqm/tree/master/setup) folder.
+The course utilities are located in the [`setup`](https://github.com/briatte/srqm/tree/master/setup) folder. Use `which` to get short descriptions of each utility.
 
 ## `sbar`
 
 __Experimental.__ Produces categorical plots that use colored gradients to draw the bars. Relies on Nick Cox's `catplot` command.
 
-See its [blog post][srqm-sbar] for an example, or type `sbar_demo`.
+Type `sbar_demo` for an example, or see [this blog post][srqm-sbar].
 
 [srqm-sbar]: http://srqm.tumblr.com/post/44705634349/plotting-survey-data-a-wrapper-for-catplot
 
 ## `srqm_data`
 
-Prepares the [course datasets][srqm-data], which are slight variations of the original ones. All datasets are saved in Stata 9/10 format for backward compatibility.
+Prepares the [course datasets][srqm-data] from the original ones (if available). All datasets are saved in Stata 9/10 format for backward compatibility.
 
 Uses the `srqm_datamake` and `srqm_datatrim` subroutines.
 
@@ -20,23 +20,31 @@ Uses the `srqm_datamake` and `srqm_datatrim` subroutines.
 
 Runs the course do-files, separately or sequentially.
 
+* Use the `s()` option to select the sessions to run, as in `s(1/12)` to run the entire course.
+* Use the `test` option to perform a clean run of the course that tests the `require` package calls
+* Use the `wipe` option to clean all workfiles at the end of the demo
+* You can `log` that command by passing a `using` argument to it.
+
 ## `srqm_get`
 
-Downloads the course material from a personal server address. Used in class to distribute updated versions of the code, programs and slides for the course.
+Downloads the course material from a personal server address to the course folders. Used in class to distribute updated versions of the code, programs and slides for the course.
 
-Examples:
+* `.pdf` files are assumed to be slides and are downloaded to the `code` folder
+* `.zip` files are assumed to be zipped datasets and are downloaded to the `data` folder
+* `.ado` files are assumed to be utilities and are downloaded to the `setup` folder
 
-    srqm_get week7.pdf
-    srqm_get week11.do
-
-Details:
-
-- The command knows where to put the files and will rename any older files to backup filenames.
-- The command accepts any number of consecutive valid filenames, as in `srqm_get week1.do week1.pdf`.
+Type `srqm_get demo.do` for an example.
 
 ## `srqm`
 
 Signs the architecture of the `SRQM` folder, a.k.a the '[Teaching Pack](http://f.briatte.org/srqm/)', which contains the course material. All `srqm` commands should be run with this folder set as the working directory.
+
+* Use `srqm` to print a list of settings that includes the four global macros set by the course utilities:
+  * `$srqm_wd` contains the path to the `SRQM` folder
+  * `$srqm_folders` contains the name of the `code` and `data` folders
+  * `$srqm_datasets` contains the names of the datasets used by the course do-files
+  * `$srqm_packages` contains the names of the packages used by the course do-files
+* Use the `verbose` option to show a detailed list of what gets loaded from the `setup` folder.
 
 ## `srqm_link`
 
@@ -46,7 +54,8 @@ The `profile.do` file saved to the Stata application folder acts as a symbolic l
 
 This command requires to run Stata as administrator on Windows Vista and 7, or it will fail due to a [system restriction](http://www.stata.com/support/faqs/windows/updating-on-vista/) in recent versions of Windows.
 
-Run `srqm_link, clean` to suppress the link between Stata and the `SRQM` folder. Run `srqm_link, force` to force the creation of the link.
+* Use the `clean` option to suppress the link between Stata and the `SRQM` folder.
+* Use the `force` option to force the creation of the link.
 
 ## `srqm_pkgs`
 
@@ -58,7 +67,11 @@ This command requires Internet access to execute properly. It will try to run as
 
 [statalist-tip]: http://www.stata.com/statalist/archive/2009-12/msg00461.html
 
-Run `srqm_pkgs, clean` to uninstall all course packages. Run `srqm_pkgs, force` to force the installation.
+* Use the `clean` option to uninstall all course packages.
+* Use the `force` option to force package installation.
+* Use the `extra` option to install some extra packages not used in the course do-files.
+* Use the `s2color` to reset the color scheme after removing the course packages.
+* Use the `quiet` option to make the utility less verbose.
 
 ## `srqm_scan`
 
@@ -70,17 +83,9 @@ Cleans up the `SRQM` folder by erasing temporary workfiles (logs and tables) pro
 
 ## `stab`
 
-__Experimental.__ Produces summary statistics and correlation matrix tables in plain text format, for maximum compatibility with external editors like Google Documents.
+Produces summary statistics and correlation matrix tables in plain text format, for maximum compatibility with external editors like Google Documents. Relies on Ben Jann's `estout` command.
 
-The basic syntax for `stab` is:
-
-	stab using week8 [aw,fw] [if,in] [, su(v1 v2) corr fr(v3 v4) ttest by(varname) f(0) replace]
-
-The `su` option produces five-number summaries for continuous variables. The `fr` option produces frequencies for categorical variables. Both results are combined into a single table.
-
-The `by(varname)` option creates multiple tables based on the categories of `varname`. The `corr` option adds a correlation matrix of the continuous variables specified in `su`.
-
-Less frequent options are `ttest` to add *t*-tests for all groups, and `float(n)` to modify the level of decimal precision. The command also supports analytical and frequency survey weights, `if` and `in`.
+Type `stab_demo` for an example.
 
 ## `utils`
 
