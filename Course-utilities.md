@@ -85,7 +85,9 @@ Cleans up the `SRQM` folder by erasing temporary workfiles (logs and tables) pro
 
 Produces summary statistics and correlation matrix tables in plain text format, for maximum compatibility with external editors like Google Documents. Relies on Ben Jann's `estout` command.
 
-Type `stab_demo` for an example.
+Type `stab_demo` for an example, or see [this blog post][srqm-sbar].
+
+[srqm-sbar]: http://srqm.tumblr.com/post/52045763465/one-line-summary-statistics-table-a-wrapper-for
 
 ## `utils`
 
