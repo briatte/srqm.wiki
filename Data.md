@@ -94,4 +94,6 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 - [Peace Research Institute Oslo](http://www.prio.no/Data/) (PRIO; armed conflicts, conflict geography)
 - [Stockholm International Peace Research Institute](http://www.sipri.org/databases) (SIPRI; world armament and disarmament)
 
+For development economics, try the excellent [DEVECONDATA](http://devecondata.blogspot.com/).
+
 And there's [much more to it](http://www.datawrangling.com/some-datasets-available-on-the-web) than just academic research data: try [CKAN](http://ckan.org/), [DataMarket](http://datamarket.com/) and [Quandl](http://www.quandl.com/), [my own collection](https://pinboard.in/u:phnk/t:data:social-science/), the [Guardian Data Blog data index](http://www.guardian.co.uk/news/datablog/interactive/2013/jan/14/all-our-datasets-index), the [/r/datasets](http://reddit.com/r/datasets) Reddit channel, the [BigML Data Sources collection](https://bitly.com/bundles/bigmlcom/4), …
