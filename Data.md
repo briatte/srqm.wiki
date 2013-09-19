@@ -9,6 +9,7 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 - [EUROLAB](http://www.gesis.org/das-institut/kompetenzzentren/european-data-laboratory/data-resources/) and [GESIS](http://www.gesis.org/das-institut/kompetenzzentren/european-data-laboratory/data-resources/data-for-comparative-research/)
 - [ICPSR](http://www.icpsr.umich.edu/), [IPSAportal](http://ipsaportal.unina.it/?cat=16)
 - [Macro Data Guide](http://www.nsd.uib.no/macrodataguide/)
+- [Centre de données socio-politiques](http://cdsp.sciences-po.fr/)
 
 ## Intergovernmental organizations
 
