@@ -1,6 +1,6 @@
 Welcome to the SRQM wiki, a complement to the [course webpage](http://f.briatte.org/teaching/quanti/), [course repository](https://github.com/briatte/srqm/) and [GitHub page](http://f.briatte.org/srqm).
 
-The pages below are mostly additional bibliographies and technical documentation. Your best shot for more entertaining random trivia might well be the [course blog](http://srqm.tumblr.com/).
+The pages below are mostly additional bibliographies and technical documentation. Your best shot for more entertaining random trivia might be the [course blog](http://srqm.tumblr.com/), although it has not been updated for a while. For newer content, see [/r/DataIsBeautiful](https://www.reddit.com/r/DataIsBeautiful) on Reddit, and [Randy Olson](https://twitter.com/randal_olson) on Twitter.
 
 ## Coursework FAQs
 
