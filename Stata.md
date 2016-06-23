@@ -15,7 +15,7 @@ The selection of books and links below covers a broad range of health and social
 ### Regression methods
 
 * Michael N. Mitchell, *[Interpreting and Visualizing Regression Models Using Stata](http://www.stata.com/bookstore/interpreting-visualizing-regression-models/)* (2012)
-* J. Scott Long and Jeremy Freese, *[Regression Models for Categorical Dependent Variables Using Stata](http://www.stata.com/bookstore/regression-models-categorical-dependent-variables/index.html)* (2nd ed. 2006)
+* J. Scott Long and Jeremy Freese, *[Regression Models for Categorical Dependent Variables Using Stata](http://www.stata.com/bookstore/regression-models-categorical-dependent-variables/index.html)* (3rd ed. 2014)
 
 ### Advanced handbooks
 
@@ -24,13 +24,13 @@ The selection of books and links below covers a broad range of health and social
 
 ### Advanced methods
 
-* Hans-Peter Blossfeld *et al.*, *[Event History Analysis with Stata](http://www.stata.com/bookstore/event-history-analysis-stata/index.html)* (Lawrence Erlbaum, 2007)
-* Mario Cleves *et al.*, *[An Introduction to Survival Analysis Using Stata](http://www.stata.com/bookstore/survival-analysis-stata-introduction/index.html)* (3rd ed. 2010)
+* Hans-Peter Blossfeld *et al.*, *[Event History Analysis with Stata](http://www.stata.com/bookstore/event-history-analysis-stata/)* (Lawrence Erlbaum, 2007)
+* Mario Cleves *et al.*, *[An Introduction to Survival Analysis Using Stata](http://www.stata.com/bookstore/survival-analysis-stata-introduction/)* (revised 3rd ed. 2016)
 
 ### Miscellaneous
 
-* Andrew Jones *et al.*, *[Applied Health Economics](http://www.stata.com/bookstore/applied-health-economics/index.html)* (Routledge, 2007, 2nd ed. forthcoming)
-* Michael N. Mitchell, *[A Visual Guide to Stata Graphics](http://www.stata.com/bookstore/visual-guide-to-stata-graphics/index.html)* (3rd ed. 2012)
+* Andrew Jones *et al.*, *[Applied Health Economics](http://www.stata.com/bookstore/applied-health-economics/)* (Routledge, 2nd ed. 2013)
+* Michael N. Mitchell, *[A Visual Guide to Stata Graphics](http://www.stata.com/bookstore/visual-guide-to-stata-graphics/)* (3rd ed. 2012)
 
 ## Stata links
 
