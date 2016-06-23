@@ -2,10 +2,10 @@ The selection of books and links below covers a broad range of health and social
 
 ### General introductions
 
-* Alan Acock, *[A Gentle Introduction to Stata](http://www.stata.com/bookstore/gentle-introduction-to-stata/index.html)* (3rd ed. 2012)
-* Sven Juul and Morten Frydenberg, *[An Introduction to Stata for Health Researchers](http://www.stata.com/bookstore/introduction-stata-health-researchers/index.html)* (3rd ed. 2012)
-* Kyle C. Longest, *[Using Stata for Quantitative Analysis](http://www.stata.com/bookstore/using-stata-for-quantitative-analysis/index.html)* (Sage, 2012)
-* Philip Pollock, *[A Stata Companion to Political Analysis](http://www.stata.com/bookstore/stata-companion-political-analysis/)* (CQ Press, 2nd ed. 2010)
+* Alan Acock, *[A Gentle Introduction to Stata](http://www.stata.com/bookstore/gentle-introduction-to-stata/index.html)* (5th ed. 2016)
+* Sven Juul and Morten Frydenberg, *[An Introduction to Stata for Health Researchers](http://www.stata.com/bookstore/introduction-stata-health-researchers/index.html)* (4th ed. 2014)
+* Kyle C. Longest, *[Using Stata for Quantitative Analysis](http://www.stata.com/bookstore/using-stata-for-quantitative-analysis/index.html)* (Sage, 2nd ed. 2014)
+* Philip Pollock, *[A Stata Companion to Political Analysis](http://www.stata.com/bookstore/stata-companion-political-analysis/)* (CQ Press, 3rd ed. 2015)
 
 ### Data skills
 
