@@ -68,6 +68,7 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 - [Comparative Policy Agendas](http://www.comparativeagendas.org/) (initially an [American project](http://www.policyagendas.org/))
 - [Comparative Political Datasets](http://www.ipw.unibe.ch/content/team/klaus_armingeon/comparative_political_data_sets/index_ger.html) (CPD; politics and expenditures in OECD and European countries)
 - [Comparative Study of Electoral Systems](http://www.umich.edu/~cses/) (CSES)
+- [Global Media Freedom Dataset (1948-2012)](https://doi.org/10.1017/psrm.2015.68)
 - [IPU](http://www.ipu.org/) (parliaments and electoral systems)
 - [IQSS](http://dvn.iq.harvard.edu/dvn/) (datasets used by U.S. political scientists)
 - [National Bureau of Economic Research](http://www.nber.org/data/) (international development and trade)
@@ -76,6 +77,7 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 - [Political Data Yearbook](http://www.politicaldatayearbook.com/) (ECPR)
 - [Polity IV](http://www.systemicpeace.org/polity/polity4.htm) (regime characteristics and transitions)
 - **[Quality of Government](http://www.qog.pol.gu.se/)** (QOG; institutions, development and more)
+- [Transnational Social Movement Organization Dataset, 1953-2003](http://www.icpsr.umich.edu/icpsrweb/ICPSR/studies/33863)
 - [Worldwide Elections](http://sshl.ucsd.edu/election/world.html) (electoral competition and outcomes)
 
 ## Comparative public opinion
