@@ -23,10 +23,11 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 
 ## Nongovermental organizations
 
-> There is a long list of profit and nonprofit sources producing measures of human rights, environmental performance, good government and so on. Examples shown for press freedom and corruption perception indexes.
+> There is a long list of profit and nonprofit sources producing measures of human rights, environmental performance, good government and so on. A few examples are shown below.
 
 - [Economist Intelligence Unit](http://www.eiu.com/) (good governance indicators)
 - [Freedom House](http://www.freedomhouse.org/template.cfm?page=274) (freedom of the press)
+- [Global Database on Elections and Democracy](http://www.idea.int/data-tools) (IDEA)
 - [Reporters Without Borders](http://en.rsf.org/) (Press Freedom Index)
 - [Transparency International](http://www.transparency.org/policy_research/surveys_indices) (corruption perception indexes)
 
@@ -63,9 +64,11 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 
 ## Comparative politics
 
+- [Activism Data Sets](http://digital-activism.org/resources/open-access-activism-data-sets/)
 - [Center for International Development](http://www.cid.harvard.edu/ciddata/ciddata.html) (CID)
 - [Constituency-Level Elections Archive](http://www.electiondataarchive.org/) (CLEA)
 - [Comparative Manifestos](http://www.wzb.eu/zkd/dsl/pdf/manifesto-project.pdf) (pools parties’ election manifestos by election across several democracies)
+- [Comparative National Elections Project](https://u.osu.edu/cnep/) (CNEP)
 - [Comparative Policy Agendas](http://www.comparativeagendas.org/) (initially an [American project](http://www.policyagendas.org/))
 - [Comparative Political Datasets](http://www.ipw.unibe.ch/content/team/klaus_armingeon/comparative_political_data_sets/index_ger.html) (CPD; politics and expenditures in OECD and European countries)
 - [Comparative Study of Electoral Systems](http://www.umich.edu/~cses/) (CSES)
