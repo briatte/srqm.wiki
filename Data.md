@@ -64,6 +64,7 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 ## Comparative politics
 
 - [Center for International Development](http://www.cid.harvard.edu/ciddata/ciddata.html) (CID)
+- [Constituency-Level Elections Archive](http://www.electiondataarchive.org/) (CLEA)
 - [Comparative Manifestos](http://www.wzb.eu/zkd/dsl/pdf/manifesto-project.pdf) (pools parties’ election manifestos by election across several democracies)
 - [Comparative Policy Agendas](http://www.comparativeagendas.org/) (initially an [American project](http://www.policyagendas.org/))
 - [Comparative Political Datasets](http://www.ipw.unibe.ch/content/team/klaus_armingeon/comparative_political_data_sets/index_ger.html) (CPD; politics and expenditures in OECD and European countries)
