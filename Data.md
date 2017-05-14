@@ -29,6 +29,7 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 - [Freedom House](http://www.freedomhouse.org/template.cfm?page=274) (freedom of the press)
 - [Global Database on Elections and Democracy](http://www.idea.int/data-tools) (IDEA)
 - [Reporters Without Borders](http://en.rsf.org/) (Press Freedom Index)
+- [Rulers, Elections, and Irregular Governance](http://oefresearch.org/datasets/reign) (REIGN)
 - [Transparency International](http://www.transparency.org/policy_research/surveys_indices) (corruption perception indexes)
 
 ## Open data initiatives
