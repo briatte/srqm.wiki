@@ -6,19 +6,19 @@ Your best shot for more entertaining random trivia might be the [course blog](ht
 
 ## Coursework FAQs
 
-* [[FAQ 1 (first draft)]]
-* [[FAQ 2 (revised draft)]]
-* [[FAQ 3 (final paper)]]
+* __[DRAFT]__ [[FAQ 1 (first draft)]]
+* __[DRAFT]__ [[FAQ 2 (revised draft)]]
+* __[DRAFT]__ [[FAQ 3 (final paper)]]
 
 ## Course organization
 
-* [[Code]] overview, cited in the `README` file of the `code/` folder
+* __[DRAFT]__ [[Code]] overview, cited in the `README` file of the `code/` folder
 * [[Data]] sources, cited in the `README` file of the `data/` folder
-* [[Course utilities]], cited in the `README` file of the `setup/` folder
-* [[Stata Guide]] detailed outline
-* [[Exercises]] from the slides located in the `course/` folder
+* __[DRAFT]__ [[Course utilities]], cited in the `README` file of the `setup/` folder
+* __[DRAFT]__ [[Stata Guide]] detailed outline
+* __[DRAFT]__ [[Exercises]] from the slides located in the `course/` folder
 
-If you know enough about Stata programming, the `README` file of the `setup/` folder is the main document on the course commands, and there's also a [[TODO]] list of things that I never end up doing.
+If you know about Stata programming, the `README` file of the `setup/` folder is the main document on the course commands, and there's also a [[TODO]] list of things that I never end up doing.
 
 ## Links
 
