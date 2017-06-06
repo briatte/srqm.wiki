@@ -12,13 +12,13 @@ Your best shot for more entertaining random trivia might be the [course blog](ht
 
 ## Course organization
 
-* __[DRAFT]__ [[Code]] overview, cited in the `README` file of the `code/` folder
-* [[Data]] sources, cited in the `README` file of the `data/` folder
-* __[DRAFT]__ [[Course utilities]], cited in the `README` file of the `setup/` folder
-* __[DRAFT]__ [[Stata Guide]] detailed outline
-* __[DRAFT]__ [[Exercises]] from the slides located in the `course/` folder
+* __[DRAFT]__ [[Code]]: full overview of the `code/` folder
+* [[Data]]: overview of the `data/` folder and additional sources
+* __[DRAFT]__ [[Course utilities]]: overview of the `setup/` folder
+* __[DRAFT]__ [[Stata Guide]]: detailed outline of the course handbook
+* __[DRAFT]__ [[Exercises]] taken from the course slides
 
-If you know about Stata programming, the `README` file of the `setup/` folder is the main document on the course commands, and there's also a [[TODO]] list of things that I never end up doing.
+The [[TODO]] list suggests some unfinished improvements.
 
 ## Links
 
