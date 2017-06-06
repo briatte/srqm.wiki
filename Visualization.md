@@ -1,4 +1,6 @@
-Links on data visualization. There's more stuff [tagged with viz](https://pinboard.in/search/u:phnk?query=viz) on my Pinboard account.
+Links on data visualization.
+
+For more content, see [/r/DataIsBeautiful](https://www.reddit.com/r/DataIsBeautiful) on Reddit,  [Randy Olson](https://twitter.com/randal_olson) on Twitter, or stuff [tagged with viz](https://pinboard.in/search/u:phnk?query=viz) on my Pinboard account.
 
 * [Alberto Cairo's website](http://www.albertocairo.com/) ([book](http://www.thefunctionalart.com/), [course](https://knightcenter.utexas.edu/blog/00-13185-knight-center-concludes-mooc-infographics-5000-participants-its-largest-class-date), [links](http://www.thefunctionalart.com/2012/10/recommended-readings-for-infographics.html))
 * [Data Visualization](http://selection.datavisualization.ch/) (showcase)

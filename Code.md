@@ -1,61 +1,99 @@
-This page has more details than the [course webpage](http://f.briatte.org/teaching/quanti/) about the course contents.
+This page has more details than the [course webpage](http://f.briatte.org/teaching/quanti/) about the contents of the 12 course sesions.
 
-| #  | Session (# of slides)| Data    | Essential commands                                           | Textbook readings    |
-|:---|:---------------------|---------|:-------------------------------------------------------------|:---------------------|
-| 1  | **[Introduction](Code#week1do)** (24)|         | Folder navigation:    `cd`, `ls`, `mkdir`                    | F & T, ch. 1         |
-|    | The topic            |         | File navigation:      `browse`, `doedit`                     | Urdan, ch. 1 |
-|    | The course           |         | Command execution:    `do`, `run`, `log`                     | |
-|    | Notes                |         | Command installation: `adopath`, `ssc install`, `srqm`       | |
-| 2  | **[Datasets](Code#week2do)**     (25)| NHIS    | Data load:            `use`, `clear`, `svyset`               | [Data `README` file][data] |
-|    | Data sources         |         | Data description:     `lookfor` `d`, `codebook`              | Dataset documentation |
-|    | Data structure       |         | Missing values:       `count`, `li`, `in`, `misstable`       | |
-|    | Data exploration     |         | Subsetting:           `keep`, `drop`, `if`, `mi()`           | |
-| 3  | **[Variables](Code#week3do)**     (7)| WVS     | Summarizing:          `su`, `fre`, `tab`, `tabstat`, `bys`   | F & T, ch. 2.1–2.4   |
-|    | Definitions          |         | Tabulating:           `tab, gen()`, `tab, sum()`, `table`    | Urdan, ch. 2-3       |
-|    | Issues               |         | Recoding:             `gen`, `clonevar`, `ren`, `replace`    | |
-|    | Recoding             |         | Encoding:      `la`, `recode`, `irecode`, `decode`, `encode` | |
-| 4  | **[Distributions](Code#week4do)** (15)| NHIS    | Density:              `hist`, `kdensity`, `gr hbox`          | F & T, ch. 2.5–2.6   |
-|    | Histograms           |         | Normality:            `symplot`, `pnorm`, `qnorm`            | Urdan, ch. 4-5       |
-|    | Descriptors          |         | Transformations:      `gladder`                              | |
-|    | Normal distribution  |         | Confidence intervals: `ci`, `prop`, `serrbar`                | |
-| 5  | **[First draft](Code#week5do)**  ( )| NHIS    |                                                              | F & T, ch. 5         |
-|    |                      |         | Review of essential commands                                 | Urdan, ch. 6-7       |
-|    |                      |         | Summary statistics tables: `stab`                            | |
-|    |                      |         |                                                              | |
-| 6  | **[Comparison](Code#week6do)**       | ESS     |                                                              | F & T, ch. 6-7       |
-|    | Estimation           |         | Comparing means:    `ttest`, `prtest`, `gr dot`, `gr bar`    | Urdan, ch. 9 and 14  |
-|    | Significance         |         | Proportions:        `chi2`, `tabchi`, `V`, `spineplot`       | |
-|    | Tests                |         |                                                              | |
-| 7  | **[Correlation](Code#week7do)**      | QOG     |                                                              | F & T, ch. 6-7       |
-|    | Scatterplots         |         | Correlation coefficients:  `corr`, `pwcorr`, `mkcorr`        | Urdan, ch. 9 and 14  |
-|    | Graph matrixes       |         | Correlation matrixes:      `sc`, `gr mat`                    | |
-|    |                      |         |                                                              | |
-| 8  | **[Regression](Code#week8do)**       | QOG     |                                                              | F & T, ch. 4         |
-|    | Least squares        |         | Least squares:      `reg`, `i.`, `predict`, `rvfplot`        | Urdan ch. 13         |
-|    | Specification        |         | Visualization:      `lfit`, `lfitci`, `lowess`               | |
-|    | Residuals            |         |                                                              | |
-| 9  | **[Revised draft](Code#week9do)**    | QOG     |                                                              | F & T, ch. 8.1-8.2, 10.1 |
-|    |                      |         | Review of essential commands                                 | |
-|    |                      |         | Model interpretation:      `leanout`, `estout`               | |
-|    |                      |         |                                                              | |
-| 10 | **[Linear regression](Code#week10do)**| ESS     |                                                              | F & T, ch. 9.1-9.2, 11 |
-|    | Net effects          |         | Residuals:                 `rsta`, `rvpplot`, `avplot`       | |
-|    | Diagnostics          |         | Specification:             `b`, `vif`, `c.`, `#`             | |
-|    | Interactions         |         |                                                              | |
-| 11 | **[Logistic regression](Code#week11do)** | ESS  |                                                              | F & T, ch. 12.1-12.3, 13.1-13.3 |
-|    | Log-link functions   |         | Odds ratios:           `tabodds`                             | |
-|    | Specification        |         | Specification:         `logit`, `ologit`, `linktest`         | |
-|    | Diagnostics          |         |                                                              | |
-| 12 | **[Final paper](Code#week12do)**      | GSS     |                                                              | Everything not read so far |
-|    |                      |         | Marginal effects: `margins`, `marginsplot`                   | |
-|    |                      |         | Extensions: `vce(cluster)`, `bootstrap`, and some demos      | |
-|    |                      |         |                                                              | |
+__The page is in draft state__, but you might want to read it as a survival guide to the course, in addition to the _Stata Guide_.
+
+# COURSE SESSIONS
+
+All course sessions but the first are organised around a single case study that makes use of one of the [teaching datasets](data):
+
+| Session(s) | Data | Substantive topic                                        |
+|:-----------|:-----|:---------------------------------------------------------|
+| 1          | ---  | Numbers and Development (introductory session)           |
+| 2, 4, 5    | NHIS | Adult Obesity in the USA                                 |
+| 3          | WVS  | Support for Sharia Law in Muslim Countries               |
+| 6          | ESS  | Support for Torture in Israel                            |
+| 7, 8, 9    | QOG  | Fertility and Education                                  |
+| 10         | ESS  | Attitudes Towards Migration in Europe                    |
+| 11         | ESS  | Satisfaction with Health Services in Britain and France  |
+| 12         | GSS  | Numbers of Sexual Partners in the USA                    |
+
+Each session also introduces its own Stata learning steps.
 
 [data]: https://github.com/briatte/srqm/blob/master/data/README.md
 
-__Note:__ the final deadline is usually one week after the last week of class.
+## Part 1. Exploratory analysis
 
-The typical code structure for the course do-files contains the following elements:
+- __Covered:__ dataset exploration and basic manipulation; descriptive statistics.
+- __Readings:__ Urdan ch. 1 (basics), ch. 2-3 (central tendency and dispersion), ch. 4-5 (distributions).
+- __See also:__ F & T, ch. 2.1–2.4 (variables), ch. 2.5–2.6 (distributions).
+
+| Sessions   | Methods covered            | Essential Stata commands           |
+|:-----------|:---------------------------|------------------------------------|
+| 1          | Course Setup               | Folder navigation:    `cd`, `ls`, `mkdir`                    |
+|            |                            | File navigation:      `browse`, `doedit`                     |
+|            |                            | Command execution:    `do`, `run`, `log`                     |
+|            |                            | Command installation: `adopath`, `ssc install`               |
+| 2          | Data Exploration           | Data loading:         `use`, `clear`, `svyset`               |
+|            |                            | Data description:     `lookfor` `d`, `codebook`              |
+|            |                            | Missing values:       `count`, `li`, `in`, `misstable`       |
+|            |                            | Subsetting:           `keep`, `drop`, `if`, `mi()`           |
+| 3          | Variable Recoding          | Summarizing:          `su`, `fre`, `tab`, `tabstat`, `bys`   | 
+|            |                            | Tabulating:           `tab, gen()`, `tab, sum()`, `table`    |
+|            |                            | Recoding:             `gen`, `clonevar`, `ren`, `replace`    |
+|            |                            | Encoding:      `la`, `recode`, `irecode`, `decode`, `encode` |
+| 4          | Distributions              | Density:              `hist`, `kdensity`, `gr hbox`          | 
+|            |                            | Normality:            `symplot`, `pnorm`, `qnorm`            |
+|            |                            | Transformations:      `gladder`                              |
+|            |                            | Confidence intervals: `ci`, `prop`, `serrbar`                |
+
+> __Assignment No.1:__ explore the course datasets, looking for samples and variables of interest. Write a do-file to describe your variables of interest, after recoding them if necessary. Export a summary statistics table, and write a short research design paper to present your dataset, sample and variables of interest, with attention to the distribution of the dependent variable.
+
+> __Constraints:__ your sample must be cross-sectional, and unless you are willing to explore log-odds and logistic regression for binary dependent variables towards the end of the course, your dependent variable must be normally distributed to a reasonable extent.
+
+## Part 2. Association tests
+
+- __Covered:__ inference, significance tests, ordinary least squares.
+- __Readings:__ Urdan, ch. 6-7 (confidence intervals), ch. 9 and 14 (association tests), ch. 13 (least squares).
+- __See also:__ F & T, ch. 5 (inference), ch. 6-7 (bivariate statistics), ch. 4 (least squares).
+
+| Sessions   | Methods covered            | Essential Stata commands           |
+|:-----------|:---------------------------|------------------------------------|
+| 5          | Confidence Intervals       | _Commands from previous teaching bloc_                       |
+|            |                            | Summary statistics tables: `ttest`                           |
+| 6          | Association Tests          | Comparing means:    `ttest`, `prtest`, `gr dot`, `gr bar`    |
+|            |                            | Proportions:        `chi2`, `tabchi`, `V`, `spineplot`       |
+| 7          | Correlation                | Correlation coefficients:  `corr`, `pwcorr`, `mkcorr`        |
+|            |                            | Correlation matrixes:      `sc`, `gr mat`                    |
+| 8          | Least Squares              | Least squares:      `reg`, `i.`, `predict`, `rvfplot`        |
+|            |                            | Visualization:      `lfit`, `lfitci`, `lowess`               |
+
+> __Assignment No.2:__ using the existing research literature on your topic, hypothesize about how your variables of interest might non-trivially relate to one another. Explore these relationships by running significance tests of substantively significant associations. Document both the hypotheses and the results of these association in your research design paper.
+
+> __Constraints:__ choose your association tests in relation in relation to the structure of your variables and to theoretical insights from existing research on your topic. If your dependent variable is binary, pay special attention to the computation of odds ratios.
+
+## Part 3. Regression models
+
+- __Covered:__ linear and logistic additive models.
+- __Readings:__ F & T, ch. 9.1-9.2, 11 (linear regression), ch. 12.1-12.3, 13.1-13.3 (logistic regression).
+
+| Sessions   | Methods covered            | Essential Stata commands           |
+|:-----------|:---------------------------|------------------------------------|
+| 9          | Multiple Linear Regression | _Commands from previous teaching bloc_                       |
+|            |                            | Regression tables:     `leanout`, `estout`                   |
+| 10         | Logistic Regression        | Odds ratios:           `tabodds`                             |
+|            |                            | Specification:         `logit`, `ologit`, `linktest`         |
+| 11         | Regression diagnostics     | Residuals:             `rsta`, `rvpplot`, `avplot`           |
+|            |                            | Specification:         `b`, `vif`, `c.`, `#`                 |
+| 12         | Marginal effects           | Marginal effects: `margins`, `marginsplot`                   |
+|            |                            | Extensions: `vce(cluster)`, `bootstrap`, and some demos      |
+
+> __Assignment No.3:__ run a series of linear (and/or logistic) regressions suggested by your previous explorations of the data. Report on the results in your research design paper by describing the marginal effects and residuals of your regression models, and by including a regression results table. Finalize your text as an empirical research paper.
+
+> __Constraints:__  your paper should come as close as possible to publication level. When you are done, and only then, will you be done with your quest. Remove your helmet, reflect on the components of the Prophecy, and marvel as you ascend into your planar form.
+
+# DO-FILES
+
+The typical structure for the course do-files contains the following elements:
 
 - PROLOGUE
   - header
@@ -65,7 +103,7 @@ The typical code structure for the course do-files contains the following elemen
   - _Dependent variable_
   - _Breakdowns_ (if any)
   - _INDEPENDENT VARIABLES_
-  - _FINALIZING_ (`misstable`, subsetting)
+  - _FINALIZING_ (counting missing values with `misstable` and subsetting)
   - _Normality_
   - _Export summary statistics_
 - ASSOCIATION TESTS
@@ -78,12 +116,7 @@ The typical code structure for the course do-files contains the following elemen
   - _Export regression results_
 - END
 
-Approximate do-file lengths:
-
-* Week 1: ~ 600 (Stata basics)
-* Weeks 2-5: 400 (data, distributions)
-* Weeks 6-8: 300 (association tests)
-* Weeks 9-12: 500-600 (linear and logistic regression models)
+The do-file are usually within 300-500 lines each, with a slightly longer introduction in Week 1. The do-files of the last teaching bloc show what students are expected to submit as their last assignment.
 
 ## `week1.do`
 
@@ -113,8 +146,6 @@ Approximate do-file lengths:
 * HELP
 * END
 
-~ 580 lines
-
 ## `week2.do`
 
 * DATA DESCRIPTION
@@ -135,8 +166,6 @@ Approximate do-file lengths:
   * Subsetting
 * END
 
-~ 380 lines
-
 ## `week3.do`
 
 * DATA DESCRIPTION
@@ -152,8 +181,6 @@ Approximate do-file lengths:
   * IV: City size
 * FINALIZING THE DATASET
 * END
-
-~ 380 lines
 
 ## `week4.do`
 
@@ -172,8 +199,6 @@ Approximate do-file lengths:
   * Confidence intervals with means
   * Confidence intervals with proportions
 * END
-
-~ 390 lines
 
 ## `week5.do`
 
@@ -194,8 +219,6 @@ Approximate do-file lengths:
 * EXPORT SUMMARY STATISTICS
 * END
 
-~ 380 lines
-
 ## `week6.do`
 
 _Note:_ the length is correct, but the large header should be replaced by in-code explanations.
@@ -213,8 +236,6 @@ _Note:_ the length is correct, but the large header should be replaced by in-cod
   * IV: Media exposure
 * END
 
-~ 300 lines
-
 # `week7.do`
 
 * DATA DESCRIPTION
@@ -230,8 +251,6 @@ _Note:_ the length is correct, but the large header should be replaced by in-cod
   * Scatterplots with histograms
   * Scatterplots with smoothed lines
 * END
-
-~ 300 lines
 
 # `week8.do`
 
@@ -252,8 +271,6 @@ _Note_: continues `week7.do`.
   * Fitting a categorical predictor
 * END
 
-~ 300 lines
-
 # `week9.do`
 
 * DATA DESCRIPTION
@@ -272,8 +289,6 @@ _Note_: continues `week7.do`.
 * EXPORT MODEL RESULTS
 * END
 
-~ 500 lines
-
 # `week10.do`
 
 _Note:_ actually Week 11 in the course syllabus and synopsis.
@@ -291,14 +306,12 @@ _Note:_ actually Week 11 in the course syllabus and synopsis.
   * Export model results
 * END
 
-~ 350 lines (missing explanations and linktest, bring up to 500)
-
 # `week11.do`
 
 _Note:_ actually Week 10 in the course syllabus and synopsis.
 
-~ 600 lines
+TODO: fill in.
 
 # `week12.do`
 
-~ 600 lines
+TODO: fill in.
