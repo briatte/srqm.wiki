@@ -1,3 +1,23 @@
+The following teaching datasets are included in this repository:
+
+| Filename       | Data                                  | Year(s)        |
+|:---------------|:--------------------------------------|:---------------|
+| `ess0810`      | [European Social Survey][ess]         | Rounds 4-5 (2008-2010) |
+| `gss0014`      | [General Social Survey][gss]          | 2000-2014      |
+| `nhis9711`     | [National Health Interview Survey][nhis] | 1997-2011   |
+| `qog2016`      | [Quality of Government][qog]          | 2016 ± 3 years |
+| `wvs2000`      | [World Values Survey][wvs]            | Wave 4 (2000)  |
+
+Note -- the zipped versions of the datasets available in this repository are those used in class. They are teaching versions that contain only a selection of variables, based on a missing value threshold. Please refer to the original sources for the full versions and for additional waves collected in more recent years.
+
+[ess]: http://www.europeansocialsurvey.org/
+[gss]: http://www3.norc.org/GSS+Website/
+[nhis]: http://www.cdc.gov/nchs/nhis.htm
+[qog]: http://www.qog.pol.gu.se/data/datadownloads/qogstandarddata/
+[wvs]: http://www.worldvaluessurvey.org/
+
+# Additional data sources
+
 The following list was inspired by Benjamin Edelman, “[Using Internet Data for Economic Research](http://www.aeaweb.org/articles.php?doi=10.1257/jep.26.2.189),” *Journal of Economic Perspectives* 26:189–206, 2012; Robert J. Franzese, Jr., “[Empirical Strategies for Various Manifestations of Multilevel Data](http://pan.oxfordjournals.org/cgi/content/short/13/4/430),” *Political Analysis* 13:430–446, 2005; Paul Pennings *et al.*, *Doing Research in Political Science: An Introduction to Comparative Methods and Statistics*, Sage, 2005; Berenica Vejvoda, “[Selected Data Resources for Political Science Research](http://libraries.ucsd.edu/locations/sshl/_files/pdf/polhon.pdf),” UC San Diego [Social Science Data Services](http://libraries.ucsd.edu/ssds/); Emiliano Grossman and Nicolas Sauger; and more from colleagues, students and friends.
 
 > Data sources in **bold** are used in the course. Several country-level data sources are included in the **Quality of Government** (QOG) dataset. Please consult the course material on data management before planning to merge or convert datasets!
