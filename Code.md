@@ -1,5 +1,3 @@
-This page has more details than the [course webpage](http://f.briatte.org/teaching/quanti/) about the contents of the 12 course sesions.
-
 __The page is in draft state__, but you might want to read it as a survival guide to the course, in addition to the _Stata Guide_.
 
 # COURSE SESSIONS

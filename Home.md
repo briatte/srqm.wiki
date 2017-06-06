@@ -1,6 +1,8 @@
-Welcome to the SRQM wiki, a complement to the [course webpage](http://f.briatte.org/teaching/quanti/).
+Welcome to the SRQM wiki!
 
-The pages below are mostly additional bibliographies and technical documentation. Your best shot for more entertaining random trivia might be the [course blog](http://srqm.tumblr.com/), although it has not been updated for a while.
+The course webpage is at <http://f.briatte.org/teaching/quanti/>. The pages below are mostly additional bibliographies and technical documentation.
+
+Your best shot for more entertaining random trivia might be the [course blog](http://srqm.tumblr.com/), although it has not been updated for a while.
 
 ## Coursework FAQs
 
