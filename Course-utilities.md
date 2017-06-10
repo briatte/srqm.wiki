@@ -1,5 +1,28 @@
 The course utilities are located in the [`setup`](https://github.com/briatte/srqm/tree/master/setup) folder. Use `which` to get short descriptions of each utility.
 
+# WORKFLOW
+
+- `profile.do` (Stata applicaton folder)
+- `profile.do` (SRQM folder)
+  1. __set global variables__ (macros), including `$SRQM_WD` (working directory)
+  - __open course log__ at `srqm.log`
+  - __configure Stata__ – set `memory`, `maxvars`, etc.
+  - __check course folders__ (`setup/`, `code/`, `data/`)
+    - if fail, stop
+  - __check link__ to SRQM folder from Stata application folder (routine: `srqm_link.ado`)
+  - __check packages__ (routine: `srqm_pkgs.ado`)
+  - __check folder contents:__
+    - __setup:__ check all course utilities are present (routine: `srqm.ado`)
+      - TODO: if not, download them from SRQM remote access point?
+    - __code:__ check all course do-files are present (routine: `srqm_scan.ado`)
+      - if not, download them from SRQM remote access point (routine: `srqm_copy.ado`)
+    - __data:__ check all course datasets are present
+      - if not, unzip the backup copy (routine: `srqm_scan.ado`)
+      - if no backup copy, try to assemble from source (routine: `srqm_data.ado` + `data_*` do-files + `srqm_datamake.ado` + `srqm_datatrim.ado`)
+      - if fail, stop
+
+# COMMANDS
+
 ## `sbar`
 
 __Experimental.__ Produces categorical plots that use colored gradients to draw the bars. Relies on Nick Cox's `catplot` command.
@@ -25,7 +48,7 @@ Runs the course do-files, separately or sequentially.
 * Use the `wipe` option to clean all workfiles at the end of the demo
 * You can `log` that command by passing a `using` argument to it.
 
-## `srqm_get`
+## `srqm_copy`
 
 Downloads the course material from a personal server address to the course folders. Used in class to distribute updated versions of the code, programs and slides for the course.
 

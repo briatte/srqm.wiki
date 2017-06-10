@@ -108,6 +108,7 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 ## Comparative public opinion
 
 - [Afrobarometers](http://www.afrobarometer.org/)
+- [AmericasBarometer](http://www.vanderbilt.edu/lapop/)
 - [Arab Barometer](http://www.arabbarometer.org/)
 - [Eurobarometers](http://ec.europa.eu/public_opinion/index_en.htm) (EB)
 - **[European Social Survey](http://www.europeansocialsurvey.org/)** (ESS)
