@@ -1,11 +1,12 @@
-> This list is for people who do not have time to learn a statistical software (e.g. in the context of a single 'data sprint' or 'hackathon' event), or who are interested in using additional software.  
+> This list is for people who do not have time to learn a statistical programming language – e.g. in the context of a single 'data sprint' or 'hackathon' event – or who are interested in using additional software.  
 >   
-> "__$$$__" means that the software is neither open or free.
+> Software marked "__$$$__" is neither open or free.
 
 ## Maps
 
 * [Khartis](http://www.sciencespo.fr/cartographie/khartis/)
 * [MAGRIT](http://magrit.cnrs.fr/)
+* [PhilCarto](http://philcarto.free.fr/) (__Windows only__, in French)
 * [ScapeToad](https://scapetoad.choros.ch/) - cartograms.
 
 ## Spreadsheets
