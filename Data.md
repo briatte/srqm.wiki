@@ -8,7 +8,7 @@ The following teaching datasets are included in this repository:
 | `qog2016`      | [Quality of Government][qog]          | 2016 ± 3 years |
 | `wvs2000`      | [World Values Survey][wvs]            | Wave 4 (2000)  |
 
-Note -- the zipped versions of the datasets available in this repository are those used in class. They are teaching versions that contain only a selection of variables, based on a missing value threshold. Please refer to the original sources for the full versions and for additional waves collected in more recent years.
+__Note:__ the zipped versions of the datasets available in this repository are those used in class. They are __teaching versions__ that contain only a selection of variables, based on a missing value threshold. Please refer to the original sources for the full versions and for additional waves collected in more recent years.
 
 [ess]: http://www.europeansocialsurvey.org/
 [gss]: http://www3.norc.org/GSS+Website/
@@ -45,7 +45,7 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 
 > There is a long list of profit and nonprofit sources producing measures of human rights, environmental performance, good government and so on. A few examples are shown below.
 
-- [Economist Intelligence Unit](http://www.eiu.com/) (good governance indicators)
+- [Economist Intelligence Unit](http://www.eiu.com/) (‘good governance’ indicators)
 - [Freedom House](http://www.freedomhouse.org/template.cfm?page=274) (freedom of the press)
 - [Global Database on Elections and Democracy](http://www.idea.int/data-tools) (IDEA)
 - [Reporters Without Borders](http://en.rsf.org/) (Press Freedom Index)
@@ -54,12 +54,17 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 
 ## Open data initiatives
 
+> [Open data portals](https://www.opendatasoft.com/a-comprehensive-list-of-all-open-data-portals-around-the-world/), and open data organizations like [Open Knowledge International](https://okfn.org/) or the [Sunlight Foundation](https://sunlightfoundation.com/), try to make – mostly governmental – data available to everyone. Here are some examples of open data initiatives.
+
 * [Africa Open Data](http://africaopendata.org/en/)
+* [Global Open Data Index](https://index.okfn.org/)
 * [Open Data LatinoAmerica](http://www.opendatalatinoamerica.org/)
+* [Opening Parliament](https://www.openingparliament.org/)
+* [U.S. City Open Data Census](http://us-city.census.okfn.org/)
 
 ## National providers
 
-> National sources include census and polling data next to surveys. Examples shown for France, US and UK national providers.
+> National sources include census and polling data next to surveys. Examples shown for France, US and UK national providers. For more providers, see the [U.S. statistical agencies](https://politicalarithmetick.com/u-s-statistical-agencies/) and [world agencies](https://politicalarithmetick.com/world-agencies/) lists by Brent Moulton at [Political Arithmetick](https://politicalarithmetick.com/).
 
 - United Kingdom:
 	- [British Election Study](http://www.essex.ac.uk/bes/) (BES)
@@ -88,7 +93,7 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 - [Activism Data Sets](http://digital-activism.org/resources/open-access-activism-data-sets/)
 - [Center for International Development](http://www.cid.harvard.edu/ciddata/ciddata.html) (CID)
 - [Constituency-Level Elections Archive](http://www.electiondataarchive.org/) (CLEA)
-- [Comparative Manifestos](http://www.wzb.eu/zkd/dsl/pdf/manifesto-project.pdf) (pools parties’ election manifestos by election across several democracies)
+- [Comparative Manifestos](http://www.wzb.eu/zkd/dsl/pdf/manifesto-project.pdf) (party manifestos across several democracies)
 - [Comparative National Elections Project](https://u.osu.edu/cnep/) (CNEP)
 - [Comparative Policy Agendas](http://www.comparativeagendas.org/) (initially an [American project](http://www.policyagendas.org/))
 - [Comparative Political Datasets](http://www.ipw.unibe.ch/content/team/klaus_armingeon/comparative_political_data_sets/index_ger.html) (CPD; politics and expenditures in OECD and European countries)
@@ -97,13 +102,14 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 - [IPU](http://www.ipu.org/) (parliaments and electoral systems)
 - [IQSS](http://dvn.iq.harvard.edu/dvn/) (datasets used by U.S. political scientists)
 - [National Bureau of Economic Research](http://www.nber.org/data/) (international development and trade)
-- [ParlGov](http://parlgov.org/) (extensive data on EU and most OECD parties, elections and cabinets, by Döring and Manow)
+- [ParlGov](http://parlgov.org/) (extensive data on EU and most OECD parties, elections and cabinets)
 - [Penn World Tables](https://pwt.sas.upenn.edu/) (precise estimation of real gross domestic product)
 - [Political Data Yearbook](http://www.politicaldatayearbook.com/) (ECPR)
 - [Polity IV](http://www.systemicpeace.org/polity/polity4.htm) (regime characteristics and transitions)
 - **[Quality of Government](http://www.qog.pol.gu.se/)** (QOG; institutions, development and more)
 - [Transnational Social Movement Organization Dataset, 1953-2003](http://www.icpsr.umich.edu/icpsrweb/ICPSR/studies/33863)
 - [Worldwide Elections](http://sshl.ucsd.edu/election/world.html) (electoral competition and outcomes)
+- [V-Dem: Varieties of Democracy](https://www.v-dem.net/en/) (democracy indices)
 
 ## Comparative public opinion
 
@@ -125,4 +131,4 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 
 For development economics, try the excellent [DEVECONDATA](http://devecondata.blogspot.com/).
 
-And there's [much more to it](http://www.datawrangling.com/some-datasets-available-on-the-web) than just academic research data: try [CKAN](http://ckan.org/), [DataMarket](http://datamarket.com/) and [Quandl](http://www.quandl.com/), [my own collection](https://pinboard.in/u:phnk/t:data:social-science/), the [Guardian Data Blog data index](http://www.guardian.co.uk/news/datablog/interactive/2013/jan/14/all-our-datasets-index), the [/r/datasets](http://reddit.com/r/datasets) Reddit channel, the [BigML Data Sources collection](https://bitly.com/bundles/bigmlcom/4), …
+And there's [much more to it](http://www.datawrangling.com/some-datasets-available-on-the-web) than just academic research data: try [CKAN](http://ckan.org/), [DataMarket](http://datamarket.com/) and [Quandl](http://www.quandl.com/), [my own bookmarks](https://pinboard.in/u:phnk/t:data:social-science/), the [Guardian Data Blog data index](http://www.guardian.co.uk/news/datablog/interactive/2013/jan/14/all-our-datasets-index), the [/r/datasets](http://reddit.com/r/datasets) Reddit channel, the [BigML Data Sources collection](https://bitly.com/bundles/bigmlcom/4), …
