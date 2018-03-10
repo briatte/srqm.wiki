@@ -37,7 +37,7 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 - [International Labour Organization](http://www.ilo.org/dyn/lfsurvey/lfsurvey.home) (labour force surveys)
 - [International Monetary Fund](http://www.imf.org/external/data.htm) (IMF)
 - [OECD](http://www.oecd.org/) ([OECD Health](http://www.oecd.org/health/healthdata), [OECD Social Expenditure](http://www.oecd.org/els/social/expenditure))
-- [United Nations](http://data.un.org/) ([Statistics Division](http://unstats.un.org/unsd/databases.htm), [Millennium Development Goals](http://mdgs.un.org/))
+- [United Nations](http://data.un.org/) ([Statistics Division](http://unstats.un.org/unsd/databases.htm), [Millennium Development Goals](http://mdgs.un.org/), [UNDP Human Development Data](http://hdr.undp.org/en/data))
 - [World Bank](http://data.worldbank.org/) ([World Development Indicators](http://data.worldbank.org/indicator)) ([dedicated Stata command](http://data.worldbank.org/news/accessing-world-bank-open-data-in-stata))
 - [World Health Organization](http://data.euro.who.int/) (WHO) ([Global Health Observatory](http://www.who.int/gho/en/), [WHO Health for All Database](http://data.euro.who.int/hfadb/)); [Gapminder](http://www.gapminder.org/) (excellent graphing)
 
@@ -83,6 +83,7 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 	- **[National Health Interview Survey](http://www.cdc.gov/nchs/nhis.htm)** ([NHIS, NHCS/CDC](http://www.cdc.gov/nchs/))
 	- [Pew Research](http://pewresearch.org/) ([American Life & Internet](http://www.pewinternet.org/), [Global Attitudes](http://www.pewglobal.org/category/datasets/), [People & the Press](http://people-press.org/), [Social & Demographic Trends](http://pewsocialtrends.org/))
 	- [Roper Center](http://www.ropercenter.uconn.edu/)
+        - [USAID](https://www.usaid.gov/) ([DHS [Demographic Health Survey] Program](https://dhsprogram.com/))
 - France:
 	- [Data.gouv.fr](http://www.data.gouv.fr/) (open data)
 	- [INSEE](http://www.insee.fr/) (very large and detailed)
