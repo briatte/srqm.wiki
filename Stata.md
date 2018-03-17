@@ -24,13 +24,16 @@ The selection of books and links below covers a broad range of health and social
 
 ### Advanced methods
 
+* Box-Steffensmeier et Jones, Event History
 * Hans-Peter Blossfeld *et al.*, *[Event History Analysis with Stata](http://www.stata.com/bookstore/event-history-analysis-stata/)* (Lawrence Erlbaum, 2007)
+* Melinda Mill
 * Mario Cleves *et al.*, *[An Introduction to Survival Analysis Using Stata](http://www.stata.com/bookstore/survival-analysis-stata-introduction/)* (revised 3rd ed. 2016)
 
 ### Miscellaneous
 
 * Andrew Jones *et al.*, *[Applied Health Economics](http://www.stata.com/bookstore/applied-health-economics/)* (Routledge, 2nd ed. 2013)
 * Michael N. Mitchell, *[A Visual Guide to Stata Graphics](http://www.stata.com/bookstore/visual-guide-to-stata-graphics/)* (3rd ed. 2012)
+* Vittinghoff et al, Regression Methods in Biostatistics: Linear, Logistic, Survival, and Repeated Measures Models
 
 ## Stata links
 
