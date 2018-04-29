@@ -49,7 +49,6 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 - [Freedom House](http://www.freedomhouse.org/template.cfm?page=274) (freedom of the press)
 - [Global Database on Elections and Democracy](http://www.idea.int/data-tools) (IDEA)
 - [Reporters Without Borders](http://en.rsf.org/) (Press Freedom Index)
-- [Rulers, Elections, and Irregular Governance](http://oefresearch.org/datasets/reign) (REIGN)
 - [Transparency International](http://www.transparency.org/policy_research/surveys_indices) (corruption perception indexes)
 
 ## Open data initiatives
@@ -107,6 +106,8 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 - [Political Data Yearbook](http://www.politicaldatayearbook.com/) (ECPR)
 - [Polity IV](http://www.systemicpeace.org/polity/polity4.htm) (regime characteristics and transitions)
 - **[Quality of Government](http://www.qog.pol.gu.se/)** (QOG; institutions, development and more)
+- [Rulers, Elections, and Irregular Governance](http://oefresearch.org/datasets/reign) (REIGN)
+- [Terrorist and Insurgent Organization Social Services](http://oefresearch.org/datasets/tios) (TIOS)
 - [Transnational Social Movement Organization Dataset, 1953-2003](http://www.icpsr.umich.edu/icpsrweb/ICPSR/studies/33863)
 - [Worldwide Elections](http://sshl.ucsd.edu/election/world.html) (electoral competition and outcomes)
 - [V-Dem: Varieties of Democracy](https://www.v-dem.net/en/) (democracy indices)
@@ -114,10 +115,12 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 ## Comparative public opinion
 
 - [Afrobarometers](http://www.afrobarometer.org/)
+  - [Geocoded dataset of Afrobarometer surveys](http://afrobarometer.org/blogs/aiddata-afrobarometer-partnership-produces-geocoded-public-attitude-survey-data-37-african-countries)
 - [AmericasBarometer](http://www.vanderbilt.edu/lapop/)
 - [Arab Barometer](http://www.arabbarometer.org/)
 - [Eurobarometers](http://ec.europa.eu/public_opinion/index_en.htm) (EB)
 - **[European Social Survey](http://www.europeansocialsurvey.org/)** (ESS)
+  - Also includes (mostly Eurostat) multilevel data on the countries covered by the survey.
 - [European Values Surveys](http://www.europeanvaluesstudy.eu/) (EVS) -- see [download guide](http://info1.gesis.org/EVS/Documentation/ZACAT_Download_Help.pdf)
 - [International Social Survey Program](http://www.issp.org/) (ISSP)
 - **[World Values Surveys](http://www.worldvaluessurvey.org/)** (WVS) -- includes WVS/EVS integrated files
