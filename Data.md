@@ -50,7 +50,6 @@ The following list was inspired by Benjamin Edelman, “[Using Internet Data for
 - [Global Database on Elections and Democracy](http://www.idea.int/data-tools) (IDEA)
 - [Reporters Without Borders](http://en.rsf.org/) (Press Freedom Index)
 - [Rulers, Elections, and Irregular Governance](http://oefresearch.org/datasets/reign) (REIGN)
-- [Terrorist and Insurgent Organization Social Services](http://oefresearch.org/datasets/tios) (TIOS)
 - [Transparency International](http://www.transparency.org/policy_research/surveys_indices) (corruption perception indexes)
 
 ## Open data initiatives
