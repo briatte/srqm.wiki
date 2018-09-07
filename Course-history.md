@@ -1,3 +1,4 @@
+* __0.6.0 (2018-09):__ restarting updates to the repo, several improvements and fixes to come.
 * __0.5.1:__ data updates
 * __0.5.0:__ reworked `srqm` course utilities (Spring 2017).
 * 0.4.9: ESS, GSS and QOG data updates (Fall 2016) and minor code fixes.
