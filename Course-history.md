@@ -1,6 +1,6 @@
-* __0.6.0 (2018-09):__ restarting updates to the repo, several improvements and fixes to come.
-* __0.5.1:__ data updates
-* __0.5.0:__ reworked `srqm` course utilities (Spring 2017).
+* 0.6.0: checked with Stata 13 and 14, further improvements and fixes to come (Fall 2018).
+* 0.5.1: data updates.
+* 0.5.0: reworked `srqm` course utilities (Spring 2017).
 * 0.4.9: ESS, GSS and QOG data updates (Fall 2016) and minor code fixes.
 * 0.4.8: bug fixes in `stab` and Sciences Po computer patch.
 * 0.4.7: code compatibility with all flavours of Stata 11, 12 and 13.
