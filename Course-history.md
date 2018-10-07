@@ -1,3 +1,5 @@
+* 0.6.2: added LICENSE and some README details.
+* 0.6.1: small fixes here and there.
 * 0.6.0: checked with Stata 13 and 14, further improvements and fixes to come (Fall 2018).
 * 0.5.1: data updates.
 * 0.5.0: reworked `srqm` course utilities (Spring 2017).
