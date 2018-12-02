@@ -8,7 +8,7 @@ The following teaching datasets are included in this repository, in zipped Stata
 | `qog2016`      | [Quality of Government][qog] (QOG)    | 2016 ± approx. 3 years |
 | `wvs2000`      | [World Values Survey][wvs] (WVS)      | Wave 4, c. 2000  |
 
-- The QOG dataset is a country-level that compiles variables from several high-quality country-level data sources. 
+- The QOG dataset datasets compiles variables from several high-quality country-level data sources. 
 - All other datasets (ESS, GSS, NHIS and WVS) are single-country or cross-country individual-level surveys.
 - The NHIS dataset is used for teaching purposes and should not be used for student research projects.
 - All datasets are provided in [.dta-format 113](https://www.stata.com/help.cgi?dtaversion) and should therefore be readable with Stata 8+.
