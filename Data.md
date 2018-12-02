@@ -10,7 +10,7 @@ The following teaching datasets are included in this repository, in zipped Stata
 
 - The QOG dataset compiles variables from several high-quality country-level datasets. 
 - All other datasets are single-country or cross-country individual-level surveys.
-- The NHIS dataset is used for teaching purposes and should not be used for student research projects.
+- The NHIS dataset is "for class only" – it should _not_ be used for student research projects.
 - All datasets are provided in [.dta-format 113](https://www.stata.com/help.cgi?dtaversion) and should therefore be readable with Stata 8+.
 
 [ess]: http://www.europeansocialsurvey.org/
