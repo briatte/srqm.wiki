@@ -1,9 +1,16 @@
+* 0.7.0: data updates and utilities rewrite (Winter 2019)
+  * updated GSS to 1972-2016
+  * updated QOG to January 2019 release
+  * updated NHIS to 2010 and 2017
 * 0.6.2: added LICENSE and some README details.
 * 0.6.1: small fixes here and there.
 * 0.6.0: checked with Stata 13 and 14, further improvements and fixes to come (Fall 2018).
-* 0.5.1: data updates.
+* 0.5.1: data updates: added ESS Rounds 6 and 7.
 * 0.5.0: reworked `srqm` course utilities (Spring 2017).
-* 0.4.9: ESS, GSS and QOG data updates (Fall 2016) and minor code fixes.
+* 0.4.9: data updates (Fall 2016) and minor code fixes
+  * updated ESS Round 5 documentation
+  * updated QOG data and codebook to 2016 edition
+  * updated GSS to years 1972-2014, using new NORC website
 * 0.4.8: bug fixes in `stab` and Sciences Po computer patch.
 * 0.4.7: code compatibility with all flavours of Stata 11, 12 and 13.
 * 0.4.6: updated ESS, GSS and QOG datasets (Fall 2015).
