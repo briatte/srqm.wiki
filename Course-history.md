@@ -2,6 +2,7 @@
   * updated GSS to 1972-2016
   * updated QOG to January 2019 release
   * updated NHIS to 2010 and 2017
+* 0.6.3: added workaround for rare issue while unzipping datasets
 * 0.6.2: added LICENSE and some README details.
 * 0.6.1: small fixes here and there.
 * 0.6.0: checked with Stata 13 and 14, further improvements and fixes to come (Fall 2018).
