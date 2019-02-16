@@ -25,6 +25,10 @@ The following teaching datasets are included in this repository, in zipped Stata
 
 - Please also make to __cite the datasets__ appropriately. Citation templates can be found in the __technical documentation__ of the datasets, most often in their codebooks, from which you should read selectively but extensively, in order to understand the definitions, sampling frames and decisions (both technical and substantive) adopted by the authors of the datasets.
 
+Sample citation for `wvs2000`:
+
+> Inglehart, R., C. Haerpfer, A. Moreno, C. Welzel, K. Kizilova, J. Diez-Medrano, M. Lagos, P. Norris, E. Ponarin & B. Puranen et al. (eds.). 2014. World Values Survey: Round Four - Country-Pooled Datafile Version: www.worldvaluessurvey.org/WVSDocumentationWV4.jsp. Madrid: JD Systems Institute.
+
 # Additional data sources
 
 My [Quantitative Social Science Data](https://f.briatte.org/teaching/quanti/data/) page has links to other sources that you might find useful.
