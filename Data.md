@@ -2,7 +2,7 @@ The following teaching datasets are included in this repository, in zipped Stata
 
 | Filename       | Dataset                               | Year(s)                  |
 |:---------------|:--------------------------------------|:-------------------------|
-| `ess0810`      | [European Social Survey][ess] (ESS)   | Rounds 4-5, c. 2008-2011 |
+| `ess0810`      | [European Social Survey][ess] (ESS)   | Rounds 4-5, c. 2008-9 and 2010-11 |
 | `gss0014`      | [General Social Survey][gss] (GSS)    | 2000-2014                |
 | `nhis9711`     | [National Health Interview Survey][nhis] (NHIS) |    1997-2011   |
 | `qog2016`      | [Quality of Government][qog] (QOG)    | 2012 ± approx. 3 years   |
