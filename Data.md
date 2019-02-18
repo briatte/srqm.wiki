@@ -5,7 +5,7 @@ The following teaching datasets are included in this repository, in zipped Stata
 | `ess0810`      | [European Social Survey][ess] (ESS)   | Rounds 4-5, c. 2008-2010) |
 | `gss0014`      | [General Social Survey][gss] (GSS)    | 2000-2014      |
 | `nhis9711`     | [National Health Interview Survey][nhis] (NHIS) | 1997-2011   |
-| `qog2016`      | [Quality of Government][qog] (QOG)    | 2016 ± approx. 3 years |
+| `qog2016`      | [Quality of Government][qog] (QOG)    | 2012 ± approx. 3 years |
 | `wvs2000`      | [World Values Survey][wvs] (WVS)      | Wave 4, c. 2000  |
 
 - The QOG dataset compiles variables from several high-quality country-level datasets. 
