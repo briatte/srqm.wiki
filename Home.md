@@ -19,15 +19,18 @@ Your best shot for more entertaining random trivia might be the [course blog](ht
 
 ## Links
 
-Inspiring teaching material from others:
+* [[Links: Mathematics]]
+* [[Links: Software]] for data analysis
+* [[Links: Statistics]]
+* [[Links: Stata]] books and links
+* [[Links: Visualization]]
 
-* [Mathematics](Links:-Mathematics)
-* [Software](Links:-Software) for data analysis
-* [Statistics](Links:-Statistics)
-* [Stata](Links:-Stata) books and links
-* [Visualization](Links:-Visualization)
+Personal favorites:
 
-Personal favorites: [Christopher Adolph](http://faculty.washington.edu/cadolph/index.php?page=42), [Christopher Gandrud](https://github.com/christophergandrud/Introduction_to_Statistics_and_Data_Analysis_Yonsei), [Gabriel Rossman](http://gabrielr.bol.ucla.edu/soc210a_f09/notes.htm) and [Cosma Shalizi](http://www.stat.cmu.edu/~cshalizi/statcomp/).
+- Christopher Adolph, [Case-Based Statistics I](http://faculty.washington.edu/cadolph/index.php?page=42) (2012)
+- Christopher Gandrud, [INT3042: Introduction to Social Science Data Analysis](https://github.com/christophergandrud/Introduction_to_Statistics_and_Data_Analysis_Yonsei) (2012)
+- Gabriel Rossman, [Sociology 210A: Univariate Statistics](http://gabrielr.bol.ucla.edu/soc210a_f09/notes.htm) (2009)
+- Cosma Shalizi, [36-350: Statistical Computing](http://www.stat.cmu.edu/~cshalizi/statcomp/) (2014)
 
 ## Legacy
 
