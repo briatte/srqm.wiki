@@ -1,24 +1,55 @@
-The course utilities are located in the [`setup`](https://github.com/briatte/srqm/tree/master/setup) folder. Use `which` to get short descriptions of each utility.
+The SRQM course relies on the [`profile.do`][profile] file located at the root of the `SRQM` folder. This do-file relies, in turn, on a set of ado-files located in the [`setup`][setup] folder.
 
-# WORKFLOW
+[profile]: #profile.do
+[setup]: /briatte/srqm/tree/master/setup
 
-- `profile.do` (Stata applicaton folder)
-- `profile.do` (SRQM folder)
-  1. __set global variables__ (macros), including `$SRQM_WD` (working directory)
-  - __open course log__ at `srqm.log`
-  - __configure Stata__ – set `memory`, `maxvars`, etc.
-  - __check course folders__ (`setup/`, `code/`, `data/`)
-    - if fail, stop
-  - __check link__ to SRQM folder from Stata application folder (routine: `srqm_link.ado`)
-  - __check packages__ (routine: `srqm_pkgs.ado`)
-  - __check folder contents:__
-    - __setup:__ check all course utilities are present (routine: `srqm.ado`)
-      - TODO: if not, download them from SRQM remote access point?
-    - __code:__ check all course do-files are present (routine: `srqm_scan.ado`)
-      - if not, download them from SRQM remote access point (routine: `srqm_copy.ado`)
-    - __data:__ check all course datasets are present
-      - if not, unzip the backup copy (routine: `srqm_scan.ado`)
-      - if no backup copy, try to assemble from source (routine: `srqm_data.ado` + `data_*` do-files + `srqm_datamake.ado` + `srqm_datatrim.ado`)
+List of 'core' utilities, used to set up Stata for taking the course:
+
+- [`srqm`][srqm]: check the integrity of the course utilities
+- [`srqm_grab`][srqm_grab]: add files to the course material by copying them from a remote source
+- [`srqm_link`][srqm_link]: link to the `SRQM` folder from the Stata application folder
+- [`srqm_pkgs`][srqm_pkgs]: install Stata packages used in the course
+- [`srqm_scan`][srqm_scan]: check the integrity of the course material (data and code)
+
+[srqm]: #srqm
+[srqm_grab]: #srqm_grab
+[srqm_link]: #srqm_link
+[srqm_pkgs]: #srqm_pkgs
+[srqm_scan]: #srqm_scan
+
+List of additional utilities, used for testing the course material:
+
+- [`srqm_demo`][srqm_demo]: run the course do-files
+- [`srqm_wipe`][srqm_wipe]: clean up common temporary files (wraps around `wipe`)
+
+[srqm_demo]: #srqm_demo
+[srqm_wipe]: #srqm_wipe
+
+And last, some shorter utilities are grouped in the [`utils.ado`][utils] file.
+
+[utils]: #utils.ado
+
+All commands above should be run from the `SRQM` folder.
+
+In Stata, use `which` to get short descriptions of each utility. Alternatively, type `srqm, v` or `srqm, verbose` to get a complete description of the utilities located in the [`setup`][setup] folder.
+
+# Workflow
+
+When students type `run profile` after setting the working directory to the `SRQM` folder, the `profile.do` file located in the `SRQM` folder will do the following:
+
+1. Set global variables (macros), including `$SRQM_WD` (working directory)
+2. Open a 'course log' at `srqm.log`
+3. Configure Stata – set `memory` (Stata < 12), `maxvars`, `more`, etc.
+4. Check the integrity of the `setup/`, `code/` and `data/` course folders
+  - done by the [`srqm_scan`][srqm_scan] utility
+  - includes routines to try recovering missing data files
+  - if that fails, stop
+5. Link to the `SRQM` folder from the Stata application folder
+  - done by the [`srqm_link`][srqm_link] utility
+6. Check that all course-required packages are installed
+  - done by the [`srqm_pkgs`][srqm_pkgs] utility
+  - some installed packages are not (yet) used in the course
+`srqm_datamake.ado` + `srqm_datatrim.ado`)
       - if fail, stop
 
 # COMMANDS
@@ -48,26 +79,32 @@ Runs the course do-files, separately or sequentially.
 * Use the `wipe` option to clean all workfiles at the end of the demo
 * You can `log` that command by passing a `using` argument to it.
 
-## `srqm_copy`
+## `srqm_grab`
 
-Downloads the course material from a personal server address to the course folders. Used in class to distribute updated versions of the code, programs and slides for the course.
+Downloads files from an online access point to the course folders. Sometimes used in class to distribute updated versions of the code, programs and slides for the course.
 
-* `.pdf` files are assumed to be slides and are downloaded to the `code` folder
-* `.zip` files are assumed to be zipped datasets and are downloaded to the `data` folder
-* `.ado` files are assumed to be utilities and are downloaded to the `setup` folder
+Compatibility:
 
-Type `srqm_get demo.do` for an example.
+- The [default access point](https://f.briatte.org/stata) is set to allow HTTP connexions only, which means that this utility should work with older versions of Stata (12-).
+- I was not able to support HTTPS connexions due to my server using an AES encryption scheme that is not supported by Stata 13.
+
+Notes:
+
+- Formerly called `srqm_copy`.
+- [TOFIX] Type `srqm_get demo.do` for an example.
 
 ## `srqm`
 
-Signs the architecture of the `SRQM` folder, a.k.a the '[Teaching Pack](http://f.briatte.org/srqm/)', which contains the course material. All `srqm` commands should be run with this folder set as the working directory.
+Signs the architecture of the `SRQM` folder, a.k.a the 'Teaching Pack', by checking that all course utilities are present in the folder, and by printing information related to the four global macros used by the course:
 
-* Use `srqm` to print a list of settings that includes the four global macros set by the course utilities:
-  * `$srqm_wd` contains the path to the `SRQM` folder
-  * `$srqm_folders` contains the name of the `code` and `data` folders
-  * `$srqm_datasets` contains the names of the datasets used by the course do-files
-  * `$srqm_packages` contains the names of the packages used by the course do-files
-* Use the `verbose` option to show a detailed list of what gets loaded from the `setup` folder.
+- `$SRQM_WD`: path to the `SRQM` folder
+- `$SRQM_FOLDERS`: names of the `code`, `data` and `setup` folders
+- `$SRQM_DATASETS`: names of the datasets stored in the `data` folder and used by the course do-files
+- `$SRQM_PACKAGES`: names of the Stata packages used by the course do-files
+
+Notes:
+
+- [TODO]: if not, download them from SRQM remote access point?
 
 ## `srqm_link`
 
@@ -75,30 +112,41 @@ Checks whether Stata is being told to automatically run from the `SRQM` folder b
 
 The `profile.do` file saved to the Stata application folder acts as a symbolic link that also runs the `profile.do` file from the SRQM folder, which modifies some Stata settings and performs further integrity checks on the course setup with `srqm_scan` and `srqm_pkgs`.
 
-This command requires to run Stata as administrator on Windows Vista and 7, or it will fail due to a [system restriction](http://www.stata.com/support/faqs/windows/updating-on-vista/) in recent versions of Windows.
+Compatibility:
 
-* Use the `clean` option to suppress the link between Stata and the `SRQM` folder.
-* Use the `force` option to force the creation of the link.
+- This command was written back in the days when Stata 11 (and possibly Stata 12) did not have an option to start in the last session's current working directory.
+- On Windows Vista and above, the command requires running Stata as administrator, or it will fail due to a [system restriction](http://www.stata.com/support/faqs/windows/updating-on-vista/) in recent versions of Windows.
 
 ## `srqm_pkgs`
 
-Checks whether the additional Stata packages used in the course do-files have been installed and installs them if necessary. The packages include the [BuRd][burd] graph scheme, which was developed for the course.
+Checks whether the additional Stata packages used in the course do-files have been installed and installs them if necessary.
 
-[burd]: https://github.com/briatte/burd/
+Compatibility:
 
-This command requires Internet access to execute properly. It will try to run as quickly as possible by skipping packages that are [already installed][statalist-tip]. This behaviour can be overriden by passing the `force` option.
+- The command requires an Internet connexion.
+- The command relies on the `pkgs` utility located in [`utils.ado`][utils].
 
+Notes:
+
+- The course packages include the [burd][burd] graph scheme, which was developed for the course.
+- The command tries to run as quickly as possible by [skipping packages that are already installed][statalist-tip].
+- When necessary, the command will try to bypass admin restrictions by cycling through several install locations.
+
+[burd]: https://github.com/briatte/burd
 [statalist-tip]: http://www.stata.com/statalist/archive/2009-12/msg00461.html
-
-* Use the `clean` option to uninstall all course packages.
-* Use the `force` option to force package installation.
-* Use the `extra` option to install some extra packages not used in the course do-files.
-* Use the `s2color` to reset the color scheme after removing the course packages.
-* Use the `quiet` option to make the utility less verbose.
 
 ## `srqm_scan`
 
 Checks whether the `data` and `code` folders exist in the `SRQM` folder, and restores the course datasets from their `ZIP` archives if they have been deleted.
+
+Folder-by-folder details:
+
+- `code`: check all course do-files are present
+  - [TOFIX] if not, tries to download them via [`srqm_grab`][srqm_grab]
+  - [TODO] use GitHub as last-resort access point?
+- `data`: check all course datasets are present
+  - if not, unzip the backup copy (routine: `srqm_scan.ado`)
+  - if no backup copy, try to assemble from source (routine: `srqm_data` + do-files in `data/` folder)
 
 ## `srqm_wipe`
 
@@ -116,7 +164,9 @@ Type `stab_demo` for an example, or see [this blog post][srqm-sbar].
 
 Undocumented shortcut commands that slightly modify the behaviour of a few built-in Stata commands.
 
-* `find`: a quicker `lookfor` command.
-* `load`: a quicker `use` command.
-* `wipe`: a logfile cleaner.
-* `updates`: check for package updates.
+- `find`: a quicker `lookfor` command.
+- `load`: a quicker `use` command.
+- `pkgs`: determines whether a folder can be used to install Stata packages
+- `science`: Easter egg
+- `updates`: updates all installed packages
+- `wipe`: clean up temporary files
