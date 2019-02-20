@@ -12,6 +12,8 @@ Your best shot for more entertaining random trivia might be the [course blog](ht
 
 ## Coursework
 
+[TODO] Move to either slides or Stata Guide.
+
 * __[DRAFT]__ [[Exercises]]
 * __[DRAFT]__ [[FAQ 1 (first draft)]]
 * __[DRAFT]__ [[FAQ 2 (revised draft)]]
@@ -19,11 +21,11 @@ Your best shot for more entertaining random trivia might be the [course blog](ht
 
 ## Links
 
-* [[Links: Mathematics]]
+* [[Links: Mathematics]] courses and links
 * [[Links: Software]] for data analysis
-* [[Links: Statistics]]
+* [[Links: Statistics]] courses
 * [[Links: Stata]] books and links
-* [[Links: Visualization]]
+* [[Links: Visualization]] links, books and courses
 
 Personal favorites:
 
