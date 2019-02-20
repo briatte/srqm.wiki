@@ -35,3 +35,4 @@ My personal favorites would be [Christopher Adolph](http://faculty.washington.ed
 
 * [CSS stylesheet for the `README` files](https://gist.github.com/briatte/3336283)
 * [Bash script for the course](https://gist.github.com/briatte/2992623) (deprecated)
+* [Very old version of the `tsst` / `stab` utility](https://gist.github.com/briatte/17ba14f384a8b694c6b46edc404bbdc8)
