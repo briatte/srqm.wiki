@@ -1,17 +1,21 @@
-The SRQM course relies on the [`profile.do`][profile] file located at the root of the `SRQM` folder. This do-file relies, in turn, on a set of ado-files located in the [`setup`][setup] folder.
+> __Note:__ this page is my attempt to document as precisely as possible the codebase of the SRQM course. Developing the course utilities documented below has taught me a fair share of Stata programming, and has allowed me (and others) to run the course rather smoothly [over the years](course-history). You should probably not be reading this page, unless you are interested in adapting the course to your own needs. Please do not report the insane amount of technical details below to my employer, parents or psychiatrist.
+
+The SRQM course relies on the [`profile.do`][profile] file located at the root of the `SRQM` folder, which itself relies on a set of ado-files located in the [`setup/`][setup] folder.
 
 [profile]: #profile.do
 [setup]: /briatte/srqm/tree/master/setup
 
-List of 'core' utilities, used to set up Stata for taking the course:
+The following 'core' utilities, used to set up Stata for the course:
 
 - [`srqm`][srqm]: check the integrity of the course utilities
+- [`srqm_data`][srqm_data]: restore and/or prepare the course datasets
 - [`srqm_grab`][srqm_grab]: add files to the course material by copying them from a remote source
 - [`srqm_link`][srqm_link]: link to the `SRQM` folder from the Stata application folder
 - [`srqm_pkgs`][srqm_pkgs]: install Stata packages used in the course
 - [`srqm_scan`][srqm_scan]: check the integrity of the course material (data and code)
 
 [srqm]: #srqm
+[srqm_data]: #srqm_data
 [srqm_grab]: #srqm_grab
 [srqm_link]: #srqm_link
 [srqm_pkgs]: #srqm_pkgs
@@ -20,7 +24,7 @@ List of 'core' utilities, used to set up Stata for taking the course:
 List of additional utilities, used for testing the course material:
 
 - [`srqm_demo`][srqm_demo]: run the course do-files
-- [`srqm_wipe`][srqm_wipe]: clean up common temporary files (wraps around `wipe`)
+- [`srqm_wipe`][srqm_wipe]: clean up common temporary files
 
 [srqm_demo]: #srqm_demo
 [srqm_wipe]: #srqm_wipe
@@ -31,26 +35,40 @@ And last, some shorter utilities are grouped in the [`utils.ado`][utils] file.
 
 All commands above should be run from the `SRQM` folder.
 
-In Stata, use `which` to get short descriptions of each utility. Alternatively, type `srqm, v` or `srqm, verbose` to get a complete description of the utilities located in the [`setup`][setup] folder.
+In Stata, use `which` to get descriptions of each utility, including common usage and optional arguments. Alternatively, type `srqm, v` or `srqm, verbose` to get descriptions for all utilities located in the [`setup`][setup] folder.
 
-# Workflow
+## `profile.do`
 
 When students type `run profile` after setting the working directory to the `SRQM` folder, the `profile.do` file located in the `SRQM` folder will do the following:
 
-1. Set global variables (macros), including `$SRQM_WD` (working directory)
-2. Open a 'course log' at `srqm.log`
-3. Configure Stata – set `memory` (Stata < 12), `maxvars`, `more`, etc.
-4. Check the integrity of the `setup/`, `code/` and `data/` course folders
-  - done by the [`srqm_scan`][srqm_scan] utility
-  - includes routines to try recovering missing data files
-  - if that fails, stop
-5. Link to the `SRQM` folder from the Stata application folder
-  - done by the [`srqm_link`][srqm_link] utility
-6. Check that all course-required packages are installed
-  - done by the [`srqm_pkgs`][srqm_pkgs] utility
-  - some installed packages are not (yet) used in the course
-`srqm_datamake.ado` + `srqm_datatrim.ado`)
-      - if fail, stop
+1. Set the [global variables (macros) used by the course][course-macros]
+2. Open a log file at `srqm.log`
+3. Set some Stata system parameters -- `memory` (Stata < 12), `maxvars`, `more`, etc.
+4. Run [`srqm_scan`][srqm_scan] to check the integrity of the [`setup/`][setup], `code/` and `data/` course folders
+5. Run [`srqm_link`][srqm_link] to check or create a link to the `SRQM` folder from the Stata application folder
+6. Run [`srqm_pkgs`][srqm_pkgs] to check that all course-required packages are installed
+
+[course-macros]: #course-macros
+
+The code in `profile.do` and in [`srqm_scan`][srqm_scan] will generate 'fatal' errors when the course material is incomplete and could not be restored one way or another. This happens from time to time when students try to install the course on a saturated hard drive, which results in only part of the course material being copied.
+
+## Course macros
+
+The following (global) macros/variables are set in [`profile.do`][profile]:
+
+- __`$SRQM_WD`__: path to the `SRQM` folder
+  - used by [`srqm_link`][srqm_link] to set the working directory at startup
+  - also used by [`srqm`][srqm], [`srqm_data`][srqm_data] and [`srqm_grab`][srqm_grab]
+- __`$SRQM_FOLDERS`__: names of the `code/`, `data/` and [`setup/`][setup] folders
+  - used by [`srqm`][srqm] and [`srqm_scan`][srqm_scan]
+  - individual macros are also set:
+    - __`$SRQM_CODE`__, used by [`srqm_scan`][srqm_scan]
+    - __`$SRQM_DATA`__, used by [`srqm_scan`][srqm_scan]
+    - __`$SRQM_SETUP`__, used by [`srqm`][srqm], [`srqm_link`][srqm_link] and [`srqm_scan`][srqm_scan]
+- __`$SRQM_DATASETS`__: names of the datasets stored in the `data/` folder and used by the course do-files
+  - used by [`srqm`][srqm], [`srqm_data`][srqm_data] and [`srqm_scan`][srqm_scan]
+- __`$SRQM_PACKAGES`__: names of the Stata packages used by the course do-files
+  - used by [`srqm`][srqm] and [`srqm_pkgs`][srqm_pkgs]
 
 # COMMANDS
 
@@ -95,16 +113,11 @@ Notes:
 
 ## `srqm`
 
-Signs the architecture of the `SRQM` folder, a.k.a the 'Teaching Pack', by checking that all course utilities are present in the folder, and by printing information related to the four global macros used by the course:
-
-- `$SRQM_WD`: path to the `SRQM` folder
-- `$SRQM_FOLDERS`: names of the `code`, `data` and `setup` folders
-- `$SRQM_DATASETS`: names of the datasets stored in the `data` folder and used by the course do-files
-- `$SRQM_PACKAGES`: names of the Stata packages used by the course do-files
+Signs the architecture of the `SRQM` folder, a.k.a the 'Teaching Pack', by checking that all course utilities are present in the folder, and by printing information related to the [course macros][course-macros].
 
 Notes:
 
-- [TODO]: if not, download them from SRQM remote access point?
+- [TODO]: if utilities are absent, restore them via `srqm_grab`?
 
 ## `srqm_link`
 
@@ -150,22 +163,22 @@ Folder-by-folder details:
 
 ## `srqm_wipe`
 
-Cleans up the `SRQM` folder by erasing temporary workfiles (logs and tables) produced by the course do-files.
+A very short wrapper around `wipe` that cleans up the `SRQM` root and `code` folders by erasing temporary files produced by the course do-files (log files and plaintext tables).
 
 ## `stab`
 
-Produces summary statistics and correlation matrix tables in plain text format, for maximum compatibility with external editors like Google Documents. Relies on Ben Jann's `estout` command.
+Produces summary statistics and correlation matrix tables in plaintext format, for maximum compatibility with external editors like Google Documents. Relies on Ben Jann's `estout` command.
 
-Type `stab_demo` for an example, or see [this blog post][srqm-sbar].
+Type `stab_demo` for an example, or see [this blog post from 2013][srqm-sbar].
 
 [srqm-sbar]: http://srqm.tumblr.com/post/52045763465/one-line-summary-statistics-table-a-wrapper-for
 
-## `utils`
+# `utils.ado`
 
-Undocumented shortcut commands that slightly modify the behaviour of a few built-in Stata commands.
+Mostly undocumented short commands:
 
-- `find`: a quicker `lookfor` command.
-- `load`: a quicker `use` command.
+- `find`: a quicker `lookfor` command
+- `load`: a quicker `use` command
 - `pkgs`: determines whether a folder can be used to install Stata packages
 - `science`: Easter egg
 - `updates`: updates all installed packages
