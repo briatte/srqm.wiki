@@ -4,15 +4,12 @@ The course webpage is at <http://f.briatte.org/teaching/quanti/>. The pages belo
 
 Your best shot for more entertaining random trivia might be the [course blog](http://srqm.tumblr.com/), although it has not been updated for a while.
 
-## Course documentation
+## Contents
 
-* __[DRAFT]__ [[Code]]: full overview of the `code/` folder
+* [[Code]]: overview of the `code/` folder __(draft)__
 * [[Data]]: overview of the `data/` folder
-* __[DRAFT]__ [[Course utilities]]: overview of the `setup/` folder
-
-## Coursework
-
-* __[DRAFT]__ [[Exercises]]
+* [[Course history]]: changes made to the course material
+* [[Course utilities]]: overview of the `setup/` folder __(draft)__
 
 ## Links
 
@@ -21,13 +18,6 @@ Your best shot for more entertaining random trivia might be the [course blog](ht
 * [[Links: Statistics]] courses
 * [[Links: Stata]] books and links
 * [[Links: Visualization]] links, books and courses
-
-Personal favorites:
-
-- Christopher Adolph, [Case-Based Statistics I](http://faculty.washington.edu/cadolph/index.php?page=42) (2012)
-- Christopher Gandrud, [INT3042: Introduction to Social Science Data Analysis](https://github.com/christophergandrud/Introduction_to_Statistics_and_Data_Analysis_Yonsei) (2012)
-- Gabriel Rossman, [Sociology 210A: Univariate Statistics](http://gabrielr.bol.ucla.edu/soc210a_f09/notes.htm) (2009)
-- Cosma Shalizi, [36-350: Statistical Computing](http://www.stat.cmu.edu/~cshalizi/statcomp/) (2014)
 
 ## Legacy
 
