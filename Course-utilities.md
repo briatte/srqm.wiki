@@ -240,6 +240,14 @@ This do-file is intended to help students report issues with their setup. It is 
 
 A very simple wrapper around [`srqm_pkgs`][srqm_pkgs] that is used in the course do-files.
 
+Towards the top of many course do-files, one will often find a line that reads like:
+
+```stata
+run setup/require fre spineplot
+```
+
+This line will first run [`srqm_scan`][srqm_scan] to check the integrity of the course material, and will then (quietly) check that the `fre` and `spineplot` Stata packages are installed.
+
 ## `utils.ado`
 
 Mostly undocumented short commands:
