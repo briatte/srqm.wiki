@@ -12,12 +12,7 @@ Your best shot for more entertaining random trivia might be the [course blog](ht
 
 ## Coursework
 
-[TODO] Move to either slides or Stata Guide.
-
 * __[DRAFT]__ [[Exercises]]
-* __[DRAFT]__ [[FAQ 1 (first draft)]]
-* __[DRAFT]__ [[FAQ 2 (revised draft)]]
-* __[DRAFT]__ [[FAQ 3 (final paper)]]
 
 ## Links
 
