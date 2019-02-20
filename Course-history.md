@@ -1,7 +1,7 @@
 * __0.7.x__: gradual update of all course material.
+  * __WORK-IN-PROGRESS__, things might break for a while, sorry!
   * weekly do-files soon to be updated
   * course slides and _Stata Guide_ are next
-  * __work-in-progress__, things might break for a while, sorry!
 * 0.7.1: reworked `srqm` course utilities, minor code fixes.
 * 0.7.0: data updates (__Winter 2019__)
   * updated ESS to Rounds 4 (2008-9) and 8 (2016-7)
