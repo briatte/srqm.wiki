@@ -1,6 +1,6 @@
 > __Note:__ this page is my attempt to document as precisely as possible the codebase of the SRQM course. Developing the course utilities documented below has taught me a fair share of Stata programming, and has allowed me (and others) to run the course rather smoothly [over the years](course-history), using many different versions of Stata on a vast array of student and university machines. You should probably not be reading this page, unless you are interested in adapting the course to your own needs. Please do not report the insane amount of technical details below to my employer, parents or psychiatrist.
 
-# Contents
+## Contents
 
 The SRQM course relies on the [`profile.do`][profile] file located at the root of the `SRQM` folder, which itself relies on a set of ado-files located in the [`setup/`][setup] folder.
 
@@ -50,11 +50,11 @@ Last, the [`setup/dev/`][setup-dev] folder contains even more work-in-progress c
 
 Notes:
 
-- All commands above are intended to be run from the `SRQM` folder, within the context of the SRQM course. Some of the utilities not prefixed with `srqm_*` might also be useful outside of the course.
+- All commands above are intended to be run from the `SRQM` folder, within the context of the SRQM course. Some of the utilities not prefixed with `srqm_*` might also be useful outside of the course, even though they have never been released separately from it.
 
 - In Stata, use `which` to get descriptions of each utility, including common usage and optional arguments. Alternatively, type `srqm, v` or `srqm, verbose` to get descriptions for all utilities located in the [`setup`][setup] folder.
 
-# `profile.do`
+## `profile.do`
 
 In the first week of class, students are instructed to type `run profile` after setting the working directory to the `SRQM` folder. This executes the `profile.do` file located in the `SRQM` folder, which does the following:
 
@@ -74,7 +74,7 @@ Notes:
 
 - The code in `profile.do` and in [`srqm_scan`][srqm_scan] will generate 'fatal' errors when the course material is incomplete and could not be restored one way or another. This happens from time to time when students try to install the course on a saturated hard drive, which results in only part of the course material being copied.
 
-## Course macros
+### Course macros
 
 The following (global) macros/variables are set in [`profile.do`][profile]:
 
@@ -92,15 +92,19 @@ The following (global) macros/variables are set in [`profile.do`][profile]:
 - __`$SRQM_PACKAGES`__: names of the Stata packages used by the course do-files
   - used by [`srqm`][srqm] and [`srqm_pkgs`][srqm_pkgs]
 
-## `sbar`
+# SRQM course utilities
 
-__Experimental.__ Produces categorical plots that use coloured gradients to draw the bars. Relies on Nick Cox's `catplot` command.
+## `srqm`
 
-Type `sbar_demo` for an example, or see [this blog post from 2013][srqm-sbar].
+Signs the architecture of the `SRQM` folder, a.k.a the 'Teaching Pack', by checking that all course utilities are present in the folder, and by printing information related to the [course macros][course-macros].
 
-[srqm-sbar]: http://srqm.tumblr.com/post/44705634349/plotting-survey-data-a-wrapper-for-catplot
+Notes:
+
+- [TODO]: if utilities are absent, restore them via `srqm_grab`?
 
 ## `srqm_data`
+
+__[TODO] old text, rewrite__
 
 Prepares the [course datasets][srqm-data] from the original ones (if available). All datasets are saved in Stata 9/10 format for backward compatibility.
 
@@ -109,6 +113,8 @@ Uses the `srqm_datamake` and `srqm_datatrim` subroutines.
 [srqm-data]: https://github.com/briatte/srqm/blob/master/data/README.md
 
 ## `srqm_demo`
+
+__[TODO] old text, rewrite__
 
 Runs the course do-files, separately or sequentially.
 
@@ -131,24 +137,21 @@ Notes:
 - Formerly called `srqm_copy`.
 - [TOFIX] Type `srqm_get demo.do` for an example.
 
-## `srqm`
-
-Signs the architecture of the `SRQM` folder, a.k.a the 'Teaching Pack', by checking that all course utilities are present in the folder, and by printing information related to the [course macros][course-macros].
-
-Notes:
-
-- [TODO]: if utilities are absent, restore them via `srqm_grab`?
-
 ## `srqm_link`
 
-Checks whether Stata is being told to automatically run from the `SRQM` folder by checking the folder path to the global macro `$srqm_wd`. If this is not the case, the macro is written into a `profile.do` file located in the Stata application folder.
+__[TODO] old text, rewrite, and check Stata 12 option (see first note)__
+
+Checks whether Stata is being told to automatically run from the `SRQM` folder by checking the folder path to the global macro `$SRQM_WD`. If this is not the case, the macro is written into a `profile.do` file located in the Stata application folder.
 
 The `profile.do` file saved to the Stata application folder acts as a symbolic link that also runs the `profile.do` file from the SRQM folder, which modifies some Stata settings and performs further integrity checks on the course setup with `srqm_scan` and `srqm_pkgs`.
 
 Compatibility:
 
 - This command was written back in the days when Stata 11 (and possibly Stata 12) did not have an option to start in the last session's current working directory.
-- On Windows Vista and above, the command requires running Stata as administrator, or it will fail due to a [system restriction](http://www.stata.com/support/faqs/windows/updating-on-vista/) in recent versions of Windows.
+
+- On Windows Vista and above, the command requires running Stata as administrator, or it will fail due to a [system restriction][windows-admin-restriction] in recent versions of Windows.
+
+[windows-admin-restriction]: http://www.stata.com/support/faqs/windows/updating-on-vista/
 
 ## `srqm_pkgs`
 
@@ -170,7 +173,9 @@ Notes:
 
 ## `srqm_scan`
 
-Checks whether the `data` and `code` folders exist in the `SRQM` folder, and restores the course datasets from their `ZIP` archives if they have been deleted.
+__[TODO] old text, rewrite__
+
+Checks whether the `data/` and `code/` folders exist in the `SRQM` folder, and restores the course datasets from their `ZIP` archives if they have been deleted.
 
 Folder-by-folder details:
 
@@ -183,23 +188,63 @@ Folder-by-folder details:
 
 ## `srqm_wipe`
 
-A very short wrapper around `wipe` that cleans up the `SRQM` root and `code` folders by erasing temporary files produced by the course do-files (log files and plaintext tables).
+A very short wrapper around `wipe` that cleans up the `SRQM` root and `code/` folders by erasing temporary files produced by the course do-files (log files and plaintext tables).
+
+Notes:
+
+- The command relies on the `wipe` utility located in [`utils.ado`][utils].
+
+# 'Simple' utilities
+
+The following utilities were written to help students with doing very basic things that can end up being painful to code in Stata.
+
+## `sbar`
+
+Produces categorical plots that use coloured gradients to draw the bars.
+
+Notes:
+
+- Experimental, not currently used in the course material.
+- Relies on (and mostly wraps around) [Nick Cox's `catplot` command][catplot].
+- Type `sbar_demo` for an example, or see [this blog post from 2013][srqm-sbar].
+
+[catplot]: https://ideas.repec.org/c/boc/bocode/s431501.html
+[srqm-sbar]: http://srqm.tumblr.com/post/44705634349/plotting-survey-data-a-wrapper-for-catplot
 
 ## `stab`
 
-Produces summary statistics and correlation matrix tables in plaintext format, for maximum compatibility with external editors like Google Documents. Relies on Ben Jann's `estout` command.
+Produces summary statistics tables in plaintext format, for maximum compatibility with external editors like Google Documents.
 
-Type `stab_demo` for an example, or see [this blog post from 2013][srqm-sbar].
+Notes:
 
+- __Used in the course do-files for Weeks 5, 9, 10, 11 and 12.__
+- Relies on [Ben Jann's `estout` command][estout].
+- Type `stab_demo` for an example, or see [this blog post from 2013][srqm-sbar].
+- A [much older version][stabold] of this utility used to also produce correlation matrices.
+
+[estout]: http://repec.sowi.unibe.ch/stata/estout/
 [srqm-sbar]: http://srqm.tumblr.com/post/52045763465/one-line-summary-statistics-table-a-wrapper-for
+[stabold]: https://gist.github.com/briatte/17ba14f384a8b694c6b46edc404bbdc8
 
-# `utils.ado`
+# Other utilities
+
+## `debug.do`
+
+A do-file that produces a log file named `debug.log` in the `SRQM` folder, containing useful information to understand the machine on which it was executed.
+
+This do-file is intended to help students report issues with their setup. It is very rarely used in practice, as most issues with running the course material boil down to either working directory issues or to insufficient hard drive space, which produces trickier issues like missing content and copy/write errors.
+
+## `require.do`
+
+A very simple wrapper around [`srqm_pkgs`][srqm_pkgs] that is used in the course do-files.
+
+## `utils.ado`
 
 Mostly undocumented short commands:
 
 - `find`: a quicker `lookfor` command
 - `load`: a quicker `use` command
 - `pkgs`: determines whether a folder can be used to install Stata packages
-- `science`: Easter egg
+- `science`: a Viennese Easter egg
 - `updates`: updates all installed packages
 - `wipe`: clean up temporary files
