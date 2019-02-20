@@ -1,11 +1,14 @@
-* 0.7.0: data updates and utilities rewrite (Winter 2019)
-  * updated GSS to 1972-2016
+* 0.7.1: reworked `srqm` course utilities, minor code fixes.
+* 0.7.0: data updates (Winter 2019)
+  * updated ESS to Rounds 4 (2008-9) and 8 (2016-7)
+  * updated GSS to 1972-2016 (selected years)
   * updated QOG to January 2019 release
-  * updated NHIS to 2010 and 2017
-* 0.6.3: added workaround for rare issue while unzipping datasets
+  * updated NHIS to years 2010 and 2017
+  * updated WVS to most recent file for Wave 4 (1999-2004)
+* 0.6.3: added workaround for rare issue while unzipping datasets.
 * 0.6.2: added LICENSE and some README details.
 * 0.6.1: small fixes here and there.
-* 0.6.0: checked with Stata 13 and 14, further improvements and fixes to come (Fall 2018).
+* 0.6.0: checked code compatibility with Stata 13 and 14 (Fall 2018).
 * 0.5.1: data updates: added ESS Rounds 6 and 7.
 * 0.5.0: reworked `srqm` course utilities (Spring 2017).
 * 0.4.9: data updates (Fall 2016) and minor code fixes
