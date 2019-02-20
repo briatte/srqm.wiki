@@ -56,6 +56,8 @@ Notes:
 
 ## `profile.do`
 
+__Note:__ this section is about the `profile.do` file found in the `SRQM` root folder. The `profile.do` file found in the [`setup/`][setup] is a different file: see [`srqm_link`][srqm_link].
+
 In the first week of class, students are instructed to type `run profile` after setting the working directory to the `SRQM` folder. This executes the `profile.do` file located in the `SRQM` folder, which does the following:
 
 1. Set the [global macros used by the course][course-macros]
