@@ -1,11 +1,13 @@
-> __Note:__ this page is my attempt to document as precisely as possible the codebase of the SRQM course. Developing the course utilities documented below has taught me a fair share of Stata programming, and has allowed me (and others) to run the course rather smoothly [over the years](course-history). You should probably not be reading this page, unless you are interested in adapting the course to your own needs. Please do not report the insane amount of technical details below to my employer, parents or psychiatrist.
+> __Note:__ this page is my attempt to document as precisely as possible the codebase of the SRQM course. Developing the course utilities documented below has taught me a fair share of Stata programming, and has allowed me (and others) to run the course rather smoothly [over the years](course-history), using many different versions of Stata on a vast array of student and university machines. You should probably not be reading this page, unless you are interested in adapting the course to your own needs. Please do not report the insane amount of technical details below to my employer, parents or psychiatrist.
+
+# Contents
 
 The SRQM course relies on the [`profile.do`][profile] file located at the root of the `SRQM` folder, which itself relies on a set of ado-files located in the [`setup/`][setup] folder.
 
 [profile]: #profile.do
 [setup]: /briatte/srqm/tree/master/setup
 
-The following 'core' utilities, used to set up Stata for the course:
+The following 'core' utilities are used to set up Stata for the course:
 
 - [`srqm`][srqm]: check the integrity of the course utilities
 - [`srqm_data`][srqm_data]: restore and/or prepare the course datasets
@@ -21,7 +23,7 @@ The following 'core' utilities, used to set up Stata for the course:
 [srqm_pkgs]: #srqm_pkgs
 [srqm_scan]: #srqm_scan
 
-List of additional utilities, used for testing the course material:
+Some additional utilities are used for testing the course material:
 
 - [`srqm_demo`][srqm_demo]: run the course do-files
 - [`srqm_wipe`][srqm_wipe]: clean up common temporary files
@@ -29,28 +31,48 @@ List of additional utilities, used for testing the course material:
 [srqm_demo]: #srqm_demo
 [srqm_wipe]: #srqm_wipe
 
-And last, some shorter utilities are grouped in the [`utils.ado`][utils] file.
+The [`setup/`][setup] folder also contains some utilities that are not prefixed with `srqm_*`:
 
+- [`debug.do`][debug]: a do-file to help students report issues with their setup
+- [`require.do`][require]: a do-file to check whether specific Stata packages are installed
+- [`utils.ado`][utils]: various short utilities, some of which are used by other course utilities
+- [`sbar`][sbar] and [`stab`][stab]: 'simple' utilities targeted at students
+
+[debug]: #debug.do
+[require]: #require.do
 [utils]: #utils.ado
+[sbar]: #sbar
+[stab]: #stab
 
-All commands above should be run from the `SRQM` folder.
+Last, the [`setup/dev/`][setup-dev] folder contains even more work-in-progress code, most of which is completely undocumented and will probably never leave that folder.
 
-In Stata, use `which` to get descriptions of each utility, including common usage and optional arguments. Alternatively, type `srqm, v` or `srqm, verbose` to get descriptions for all utilities located in the [`setup`][setup] folder.
+[setup-dev]: /briatte/srqm/tree/master/setup/dev
 
-## `profile.do`
+Notes:
 
-When students type `run profile` after setting the working directory to the `SRQM` folder, the `profile.do` file located in the `SRQM` folder will do the following:
+- All commands above are intended to be run from the `SRQM` folder, within the context of the SRQM course. Some of the utilities not prefixed with `srqm_*` might also be useful outside of the course.
 
-1. Set the [global variables (macros) used by the course][course-macros]
+- In Stata, use `which` to get descriptions of each utility, including common usage and optional arguments. Alternatively, type `srqm, v` or `srqm, verbose` to get descriptions for all utilities located in the [`setup`][setup] folder.
+
+# `profile.do`
+
+In the first week of class, students are instructed to type `run profile` after setting the working directory to the `SRQM` folder. This executes the `profile.do` file located in the `SRQM` folder, which does the following:
+
+1. Set the [global macros used by the course][course-macros]
 2. Open a log file at `srqm.log`
-3. Set some Stata system parameters -- `memory` (Stata < 12), `maxvars`, `more`, etc.
+3. Set some Stata system parameters: `memory` (on Stata 11-), `maxvars`, `more`, etc.
 4. Run [`srqm_scan`][srqm_scan] to check the integrity of the [`setup/`][setup], `code/` and `data/` course folders
 5. Run [`srqm_link`][srqm_link] to check or create a link to the `SRQM` folder from the Stata application folder
 6. Run [`srqm_pkgs`][srqm_pkgs] to check that all course-required packages are installed
+7. Print a 'hello' message to welcome students to the course
 
 [course-macros]: #course-macros
 
-The code in `profile.do` and in [`srqm_scan`][srqm_scan] will generate 'fatal' errors when the course material is incomplete and could not be restored one way or another. This happens from time to time when students try to install the course on a saturated hard drive, which results in only part of the course material being copied.
+Notes:
+
+- The code in `profile.do` is executed on every startup, which ensures that the course material stays complete and functional throughout the semester. If something goes missing at any point, the code will try to restore the files; see [`srqm_scan`][srqm_scan] in particular.
+
+- The code in `profile.do` and in [`srqm_scan`][srqm_scan] will generate 'fatal' errors when the course material is incomplete and could not be restored one way or another. This happens from time to time when students try to install the course on a saturated hard drive, which results in only part of the course material being copied.
 
 ## Course macros
 
@@ -70,13 +92,11 @@ The following (global) macros/variables are set in [`profile.do`][profile]:
 - __`$SRQM_PACKAGES`__: names of the Stata packages used by the course do-files
   - used by [`srqm`][srqm] and [`srqm_pkgs`][srqm_pkgs]
 
-# COMMANDS
-
 ## `sbar`
 
-__Experimental.__ Produces categorical plots that use colored gradients to draw the bars. Relies on Nick Cox's `catplot` command.
+__Experimental.__ Produces categorical plots that use coloured gradients to draw the bars. Relies on Nick Cox's `catplot` command.
 
-Type `sbar_demo` for an example, or see [this blog post][srqm-sbar].
+Type `sbar_demo` for an example, or see [this blog post from 2013][srqm-sbar].
 
 [srqm-sbar]: http://srqm.tumblr.com/post/44705634349/plotting-survey-data-a-wrapper-for-catplot
 
