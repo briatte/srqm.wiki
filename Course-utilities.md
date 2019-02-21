@@ -61,7 +61,7 @@ __Note:__ this section is about the `profile.do` file found in the `SRQM` root f
 In the first week of class, students are instructed to type `run profile` after setting the working directory to the `SRQM` folder. This executes the `profile.do` file located in the `SRQM` folder, which does the following:
 
 1. Set the [global macros used by the course][course-macros]
-2. Open a log file at `srqm.log`
+2. Open a log file at `srqm.log` (see `$SRQM_LOGFILE` in the [course macros][course-macros])
 3. Set some Stata system parameters: `memory` (on Stata 11-), `maxvars`, `more`, etc.
 4. Run [`srqm_scan`][srqm_scan] to check the integrity of the [`setup/`][setup], `code/` and `data/` course folders
 5. Run [`srqm_link`][srqm_link] to check or create a link to the `SRQM` folder from the Stata application folder
@@ -76,9 +76,11 @@ Notes:
 
 - The code in `profile.do` and in [`srqm_scan`][srqm_scan] will generate 'fatal' errors when the course material is incomplete and could not be restored one way or another. This happens from time to time when students try to install the course on a saturated hard drive, which results in only part of the course material being copied.
 
-### Course macros
+## Course macros
 
-The following (global) macros/variables are set in [`profile.do`][profile]:
+The following (global) macros/variables are set in [`profile.do`][profile].
+
+### Course folders
 
 - __`$SRQM_WD`__: path to the `SRQM` folder
   - used by [`srqm_link`][srqm_link] to set the working directory at startup
@@ -89,10 +91,27 @@ The following (global) macros/variables are set in [`profile.do`][profile]:
     - __`$SRQM_CODE`__, used by [`srqm_scan`][srqm_scan]
     - __`$SRQM_DATA`__, used by [`srqm_scan`][srqm_scan]
     - __`$SRQM_SETUP`__, used by [`srqm`][srqm], [`srqm_link`][srqm_link] and [`srqm_scan`][srqm_scan]
+
+### Course contents
+
 - __`$SRQM_DATASETS`__: names of the datasets stored in the `data/` folder and used by the course do-files
   - used by [`srqm`][srqm], [`srqm_data`][srqm_data] and [`srqm_scan`][srqm_scan]
 - __`$SRQM_PACKAGES`__: names of the Stata packages used by the course do-files
   - used by [`srqm`][srqm] and [`srqm_pkgs`][srqm_pkgs]
+
+### Course utilities
+
+- __`$SRQM_ADOFILES`__: paths to all course ado-files
+  - used by [`srqm`][srqm]
+- __`$SRQM_DOFILES`__: paths to all course do-files
+  - used by [`srqm`][srqm]
+
+### Course log files
+
+- __`$SRQM_LOGFILE`__: relative path to the course log file (opens at startup)
+- __`$SRQM_LOGNAME`__: name of the course log file
+
+Those macros are not currently used outside of [`profile.do`][profile].
 
 # SRQM course utilities
 
@@ -106,13 +125,42 @@ Notes:
 
 ## `srqm_data`
 
-__[TODO] old text, rewrite__
+Checks that the [course datasets][srqm-data] exist in the [`data/`][data] folder.
 
-Prepares the [course datasets][srqm-data] from the original ones (if available). All datasets are saved in Stata 9/10 format for backward compatibility.
+[srqm-data]: https://github.com/briatte/srqm/wiki/Data
+[data]: /briatte/srqm/tree/master/data
 
-Uses the `srqm_datamake` and `srqm_datatrim` subroutines.
+If a dataset is missing, `srqm_data` tries to restore it by looking for a zipped backup copy in that same folder. If no backup is found, it instead looks (in the same folder) for a 'data preparation' do-file named after the dataset, and runs it if it exists.
 
-[srqm-data]: https://github.com/briatte/srqm/blob/master/data/README.md
+The 'data preparation' do-files in the [`data/`][data] folder either download the raw data directly from the source, or do so from a [personal access point][access-point] – using [`srqm_grab`][srqm_grab] – when that is not possible. The do-files also download selected data codebooks and perform some minimal data preparation tasks, which vary from one dataset to another.
+
+After running a 'data preparation' do-file, `srqm_data` will label and annotate the resulting dataset, remove any empty variables from it, and save it to the [`data/`][data] folder, along with a zipped backup.
+
+[access-point]: https://f.briatte.org/stata
+
+See the [course datasets][srqm-data] page for further details.
+
+Compatibility:
+
+- All datasets are currently saved in Stata 12+ (`.dta-format 115`) format.
+- The command requires an Internet connexion.
+
+Notes:
+
+- See the following pages for information on the Stata `.dta-format`:
+  - https://www.loc.gov/preservation/digital/formats/fdd/fdd000471.shtml
+  - http://www.radyakin.org/transfer/saveto9/cs/index.htm
+  - https://www.stata.com/help.cgi?dtaversion (Stata 15)
+  - https://www.stata.com/help.cgi?saveold (Stata 15; can save in Stata 11, 12, 13 or 14) format)
+  - https://www.stata.com/help14.cgi?dtaversion
+  - https://www.stata.com/help14.cgi?saveold (can save in Stata 11, 12 or 13 format)
+  - https://www.stata.com/help13.cgi?dtaversion
+  - https://www.stata.com/help13.cgi?saveold – saves in Stata 12 format
+  - https://www.stata.com/help12.cgi?saveold – saves in Stata "9/10" (?) format
+  - https://www.stata.com/help11.cgi?saveold – saves in Stata 8/9 format
+- [TODO] Save the course datasets in Stata 10/11 (`.dta-format 114`) format for better backward compatibility?
+- [TODO] Save the course datasets in Stata 8/9 (`.dta-format 113`) format for _maximum_ backward compatibility?
+- [TODO] Also download the dataset `_readme.txt` files if they are missing.
 
 ## `srqm_demo`
 
@@ -131,7 +179,7 @@ Downloads files from an online access point to the course folders. Sometimes use
 
 Compatibility:
 
-- The [default access point](https://f.briatte.org/stata) is set to allow HTTP connexions only, which means that this utility should work with older versions of Stata (12-).
+- The [default access point][access-point] is set to allow HTTP connexions only, which means that this utility should work with older versions of Stata (12-).
 - I was not able to support HTTPS connexions due to my server using an AES encryption scheme that is not supported by Stata 13.
 
 Notes:
