@@ -143,6 +143,7 @@ See the [course datasets][srqm-data] page for further details.
 Compatibility:
 
 - All datasets are currently saved in Stata 12+ (`.dta-format 115`) format.
+- Some datasets might contain more than 2,047 or 2,048 variables, which might be an issue with older versions and/or restricted ["flavours" of Stata](https://www.stata.com/products/which-stata-is-right-for-me/).
 - The command requires an Internet connexion.
 
 Notes:
@@ -151,9 +152,9 @@ Notes:
   - https://www.loc.gov/preservation/digital/formats/fdd/fdd000471.shtml
   - http://www.radyakin.org/transfer/saveto9/cs/index.htm
   - https://www.stata.com/help.cgi?dtaversion (Stata 15)
-  - https://www.stata.com/help.cgi?saveold (Stata 15; can save in Stata 11, 12, 13 or 14) format)
+  - https://www.stata.com/help.cgi?saveold (Stata 15; can save in Stata 11-14) format)
   - https://www.stata.com/help14.cgi?dtaversion
-  - https://www.stata.com/help14.cgi?saveold (can save in Stata 11, 12 or 13 format)
+  - https://www.stata.com/help14.cgi?saveold (can save in Stata 11-13 format)
   - https://www.stata.com/help13.cgi?dtaversion
   - https://www.stata.com/help13.cgi?saveold – saves in Stata 12 format
   - https://www.stata.com/help12.cgi?saveold – saves in Stata "9/10" (?) format
