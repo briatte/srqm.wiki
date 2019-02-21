@@ -2,10 +2,10 @@
 
 ## Contents
 
-The SRQM course relies on the [`profile.do`][profile] file located at the root of the `SRQM` folder, which itself relies on a set of ado-files located in the [`setup/`][setup] folder.
+The SRQM course relies on the [`profile.do`][profile] file located at the root of the `SRQM` folder, which itself relies on a set of ado-files located in the [`setup/`][repo-setup] folder.
 
 [profile]: #profile.do
-[setup]: /briatte/srqm/tree/master/setup
+[repo-setup]: /briatte/srqm/tree/master/setup
 
 The following 'core' utilities are used to set up Stata for the course:
 
@@ -44,9 +44,9 @@ The [`setup/`][setup] folder also contains some utilities that are not prefixed 
 [sbar]: #sbar
 [stab]: #stab
 
-Last, the [`setup/dev/`][setup-dev] folder contains even more work-in-progress code, most of which is completely undocumented and will probably never leave that folder.
+Last, the [`setup/dev/`][repo-setup-dev] folder contains even more work-in-progress code, most of which is completely undocumented and will probably never leave that folder.
 
-[setup-dev]: /briatte/srqm/tree/master/setup/dev
+[repo-setup-dev]: /briatte/srqm/tree/master/setup/dev
 
 Notes:
 
@@ -125,10 +125,10 @@ Notes:
 
 ## `srqm_data`
 
-Checks that the [course datasets][srqm-data] exist in the [`data/`][data] folder.
+Checks that the [course datasets][srqm-data] exist in the [`data/`][repo-data] folder.
 
 [srqm-data]: /briatte/srqm/wiki/Data
-[data]: /briatte/srqm/tree/master/data
+[repo-data]: /briatte/srqm/tree/master/data
 
 If a dataset is missing, `srqm_data` tries to restore it by looking for a zipped backup copy in that same folder. If no backup is found, it instead looks (in the same folder) for a 'data preparation' do-file named after the dataset, and runs it if it exists.
 
