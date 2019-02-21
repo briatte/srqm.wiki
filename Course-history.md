@@ -1,5 +1,6 @@
 * __0.7.x__: gradual update of all course material.
   * __WORK-IN-PROGRESS__, things might break for a while, sorry!
+  * rewritten course README and wiki pages
   * weekly do-files soon to be updated
   * course slides and _Stata Guide_ are next
 * 0.7.1: reworked `srqm` course utilities, minor code fixes.
