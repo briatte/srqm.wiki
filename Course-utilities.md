@@ -127,7 +127,7 @@ Notes:
 
 Checks that the [course datasets][srqm-data] exist in the [`data/`][data] folder.
 
-[srqm-data]: https://github.com/briatte/srqm/wiki/Data
+[srqm-data]: /briatte/srqm/wiki/Data
 [data]: /briatte/srqm/tree/master/data
 
 If a dataset is missing, `srqm_data` tries to restore it by looking for a zipped backup copy in that same folder. If no backup is found, it instead looks (in the same folder) for a 'data preparation' do-file named after the dataset, and runs it if it exists.
