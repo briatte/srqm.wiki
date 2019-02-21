@@ -1,6 +1,6 @@
-The following teaching datasets are included in the [`data/`][data] folder, in zipped Stata [`.dta` format](#stata-compatibility).
+The following teaching datasets are included in the [`data/`][repo-data] folder, in zipped Stata [`.dta` format](#stata-compatibility).
 
-[data]: /briatte/srqm/tree/master/data
+[repo-data]: /briatte/srqm/tree/master/data
 
 | Filename       | Dataset                                 | Year(s)                         |
 |:---------------|:----------------------------------------|:--------------------------------|
