@@ -132,9 +132,9 @@ Checks that the [course datasets][srqm-data] exist in the [`data/`][repo-data] f
 
 If a dataset is missing, `srqm_data` tries to restore it by looking for a zipped backup copy in that same folder. If no backup is found, it instead looks (in the same folder) for a 'data preparation' do-file named after the dataset, and runs it if it exists.
 
-The 'data preparation' do-files in the [`data/`][data] folder either download the raw data directly from the source, or do so from a [personal access point][access-point] – using [`srqm_grab`][srqm_grab] – when that is not possible. The do-files also download selected data codebooks and perform some minimal data preparation tasks, which vary from one dataset to another.
+The 'data preparation' do-files in the [`data/`][repo-data] folder either download the raw data directly from the source, or do so from a [personal access point][access-point] – using [`srqm_grab`][srqm_grab] – when that is not possible. The do-files also download selected data codebooks and perform some minimal data preparation tasks, which vary from one dataset to another.
 
-After running a 'data preparation' do-file, `srqm_data` will label and annotate the resulting dataset, remove any empty variables from it, and save it to the [`data/`][data] folder, along with a zipped backup.
+After running a 'data preparation' do-file, `srqm_data` will label and annotate the resulting dataset, remove any empty variables from it, and save it to the [`data/`][repo-data] folder, along with a zipped backup.
 
 [access-point]: https://f.briatte.org/stata
 
