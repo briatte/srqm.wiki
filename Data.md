@@ -14,9 +14,7 @@ The following teaching datasets are included in this repository, in zipped Stata
 [qog]: http://www.qog.pol.gu.se/data/datadownloads/qogstandarddata/
 [wvs]: http://www.worldvaluessurvey.org/
 
-The QOG dataset compiles variables from several high-quality country-level datasets; all other datasets are single-country or cross-country individual-level surveys.
-
-All datasets are used in class _and_ for student research projects, except for the NHIS dataset, which is "for class only".
+The QOG dataset compiles variables from several high-quality country-level datasets; all other datasets are single-country or cross-country individual-level surveys. All datasets are used in class and in student research projects, except for the NHIS dataset, which is "for class only".
 
 # Important notes
 
@@ -24,11 +22,11 @@ All datasets are used in class _and_ for student research projects, except for t
 
 - Please also make sure to __cite the datasets__ appropriately. Citation templates can be found in the __technical documentation__ of the datasets, as well as in the `_readme.txt` files present in the `data` folder, which contain more detailed information on each dataset.
 
-## Compatibility
+# Stata compatibility
 
-All datasets are provided in [`.dta-format 115`](https://www.stata.com/help13.cgi?dtaversion) and should therefore be readable with Stata 12+. The plan is to make them available in Stata 8/9+ format soon.
+- All datasets are provided in [`.dta-format 115`](https://www.stata.com/help13.cgi?dtaversion) and should therefore be readable with Stata 12+. The plan is to make them available in Stata 8/9+ format soon.
 
-Some datasets might contain more than 2,047 variables, which might be an issue with older versions of Stata.
+- Some datasets might contain more than 2,047 variables, which might be an issue with older versions and/or restricted flavours of Stata.
 
 # Additional data sources
 
