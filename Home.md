@@ -1,6 +1,6 @@
 Welcome to the SRQM wiki!
 
-The pages below are mostly additional bibliographies and technical documentation. Your best shot for more entertaining random trivia might be the [course blog](http://srqm.tumblr.com/), although it has not been updated for a while.
+The pages below are mostly additional bibliographies and technical documentation.
 
 ## Contents
 
@@ -11,7 +11,7 @@ The pages below are mostly additional bibliographies and technical documentation
 
 ## Links
 
-* [[Links: Mathematics]] courses and links
+* [Mathematics](Links%3A-Mathematics) courses and links
 * [[Links: Software]] for data analysis
 * [[Links: Statistics]] courses
 * [[Links: Stata]] books and links
@@ -19,6 +19,7 @@ The pages below are mostly additional bibliographies and technical documentation
 
 ## Legacy
 
+* [Course blog, active mostly from 2011 to 2014](http://srqm.tumblr.com/)
 * [CSS stylesheet for the `README` files](https://gist.github.com/briatte/3336283)
 * [Deprecated course bash script](https://gist.github.com/briatte/2992623)
 * [Very old version of the `tsst` / `stab` utility](https://gist.github.com/briatte/17ba14f384a8b694c6b46edc404bbdc8)
