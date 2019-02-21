@@ -4,10 +4,14 @@ The pages below are mostly additional bibliographies and technical documentation
 
 ## Contents
 
-* [[Code]]: contents of the `code/` folder
-* [[Data]]: contents of the `data/` folder
+* [[Code]]: contents of the [`code/`][repo-code] folder
+* [[Data]]: contents of the [`data/`][repo-data] folder
 * [[Course history]]: changes made to the course material since 2011
-* [[Course utilities]]: contents of the `setup/` folder
+* [[Course utilities]]: contents of the [`setup/`][repo-setup] folder
+
+[repo-code]: /briatte/srqm/tree/master/code
+[repo-data]: /briatte/srqm/tree/master/data
+[repo-setup]: /briatte/srqm/tree/master/setup
 
 ## Links
 
