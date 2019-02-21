@@ -148,6 +148,15 @@ Compatibility:
 
 Notes:
 
+- [TODO] Also download the dataset `_readme.txt` files if they are missing.
+- See the following pages on variable restrictions in Small Stata and Stata IC:
+  - https://www.stata.com/help.cgi?maxvar (Stata 15, max 2,048 for IC)
+  - https://www.stata.com/help14.cgi?maxvar (max 2,047 for IC)
+  - https://www.stata.com/help13.cgi?maxvar (max 2,047 for IC, 99 for Small)
+  - https://www.stata.com/help12.cgi?maxvar (max 2,048 for IC)
+- [TODO] Save the course datasets in
+  - Stata 10/11 (`.dta-format 114`) format, for better backward compatibility?
+  - Stata 8/9 (`.dta-format 113`) format, for _maximum_ backward compatibility?
 - See the following pages for information on the Stata `.dta-format`:
   - https://www.loc.gov/preservation/digital/formats/fdd/fdd000471.shtml
   - http://www.radyakin.org/transfer/saveto9/cs/index.htm
@@ -159,9 +168,6 @@ Notes:
   - https://www.stata.com/help13.cgi?saveold – saves in Stata 12 format
   - https://www.stata.com/help12.cgi?saveold – saves in Stata "9/10" (?) format
   - https://www.stata.com/help11.cgi?saveold – saves in Stata 8/9 format
-- [TODO] Save the course datasets in Stata 10/11 (`.dta-format 114`) format for better backward compatibility?
-- [TODO] Save the course datasets in Stata 8/9 (`.dta-format 113`) format for _maximum_ backward compatibility?
-- [TODO] Also download the dataset `_readme.txt` files if they are missing.
 
 ## `srqm_demo`
 
