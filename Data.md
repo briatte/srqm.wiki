@@ -1,4 +1,6 @@
-The following teaching datasets are included in this repository, in zipped Stata [`.dta`](https://www.stata.com/help.cgi?dta) format:
+The following teaching datasets are included in the [`data/`][data] folder, in zipped Stata [`.dta` format](#stata-compatibility).
+
+[data]: /briatte/srqm/tree/master/data
 
 | Filename       | Dataset                                 | Year(s)                         |
 |:---------------|:----------------------------------------|:--------------------------------|
@@ -18,15 +20,15 @@ The QOG dataset compiles variables from several high-quality country-level datas
 
 # Important notes
 
-- The zipped versions of the datasets available in this repository are those used in class. They are __teaching versions__ that contain only a selection of the original variables. Please do not redistribute the datasets, and do not use them for any other purpose than instruction.
+- All datasets available in this repository are __teaching versions__ that contain only a selection of the original variables. Please do not redistribute the datasets, and do not use them for any other purpose than instruction.
 
-- Please also make sure to __cite the datasets__ appropriately. Citation templates can be found in the __technical documentation__ of the datasets, as well as in the `_readme.txt` files present in the `data` folder, which contain more detailed information on each dataset.
+- Please also make sure to __cite the datasets__ appropriately. Citation templates can be found in the technical documentation of the datasets, as well as in the `_readme.txt` files present in the [`data/`][data] folder, which contain more detailed information on each dataset.
 
 # Stata compatibility
 
-- All datasets are provided in [`.dta-format 115`](https://www.stata.com/help13.cgi?dtaversion) and should therefore be readable with Stata 12+. The plan is to make them available in Stata 8/9+ format soon.
+All datasets are provided in [`.dta-format 115`](https://www.stata.com/help13.cgi?dtaversion) and should therefore be readable with Stata 12+.
 
-- Some datasets might contain more than 2,047 variables, which might be an issue with older versions and/or restricted flavours of Stata.
+See the documentation for the [`srqm_data`](/briatte/srqm/wiki/Course-utilities#srqm_data) course utility for further details on how the course datasets were produced.
 
 # Additional data sources
 
