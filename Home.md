@@ -8,6 +8,7 @@ The pages below are mostly additional bibliographies and technical documentation
 * [[Data]]: contents of the [`data/`][repo-data] folder
 * [[Course history]]: changes made to the course material since 2011
 * [[Course utilities]]: contents of the [`setup/`][repo-setup] folder
+* [[Why Stata]] (draft notes)
 
 [repo-code]: /briatte/srqm/tree/master/code
 [repo-data]: /briatte/srqm/tree/master/data
