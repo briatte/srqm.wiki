@@ -21,7 +21,7 @@ For more content, see [/r/DataIsBeautiful](https://www.reddit.com/r/DataIsBeauti
 * Noah Iliinsky and Julie Steele, *[Designing Data Visualizations](http://www.amazon.com/Designing-Data-Visualizations-Noah-Iliinsky/dp/1449312284/)*
 * Tamara Munzner, *[Visualization Analysis and Design](http://www.cs.ubc.ca/~tmm/courses/533-11/book/)*
 * [Edward Tufte](http://www.edwardtufte.com/tufte/), *[The Visual Display of Quantitative Information](http://www.edwardtufte.com/tufte/books_vdqi)*
-* [Claus Wilke](http://serialmentor.com/], _[Fundamentals of Data Visualization](http://serialmentor.com/dataviz)_ (2019)
+* [Claus Wilke](http://serialmentor.com/), _[Fundamentals of Data Visualization](http://serialmentor.com/dataviz)_ (2019)
 * [Nathan Yau](http://flowingdata.com/), *[Visualize This](http://book.flowingdata.com/)*
 
 There's [many](http://www.thefunctionalart.com/2012/06/information-graphics-and-visualization.html), [many](http://visualopolis.com/en/articles-and-publications/112-infographics-bibliography.html) more out there on infographics and the like.
